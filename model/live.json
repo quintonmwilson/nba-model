@@ -299,9 +299,34 @@
    "h1_line": "GS 44 \u2013 67 POR",
    "markets": [],
    "picks": []
+  },
+  "401910046": {
+   "game_id": "401910046",
+   "date": "2026-11-28",
+   "start_utc": "2026-11-28T22:00Z",
+   "home": "WSH",
+   "away": "ORL",
+   "priced_at": "2026-11-28T18:05:27-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 38.0,
+   "h1_away": 68.0,
+   "pre_2h": 109.50018612078628,
+   "pre_2hm": 1.265410601123314,
+   "mu_2h": 108.13386056018355,
+   "sd_2h": 13.916244288020117,
+   "mu_2hm": 4.768654078865236,
+   "sd_2hm": 10.985894300462625,
+   "p_home_win": 0.011091848812810098,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "ORL 68 \u2013 38 WSH",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-11-27",
  "halftime_fitted": true,
- "updated_at": "2026-11-28T14:30:37-05:00"
+ "updated_at": "2026-11-28T18:05:27-05:00"
 }

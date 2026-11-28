@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-11-28T12:00:48-05:00",
- "official_report": "2026-11-28T12:00:00-05:00",
+ "fetched_at": "2026-11-28T18:15:45-05:00",
+ "official_report": "2026-11-28T18:15:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -78,11 +78,11 @@
    "team": "BKN",
    "player_id": "3150844",
    "name": "Moritz Wagner",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Left Leg Knee",
-   "return_date": "2026-11-28",
-   "comment": "Wagner (knee) won't be available for Friday's game against Toronto.",
-   "status": "Day-To-Day",
+   "return_date": "2026-11-30",
+   "comment": "Wagner (knee) won't play against the Hornets on Saturday, Erik Slater of ClutchPoints.com reports.",
+   "status": "Out",
    "official_status": null,
    "reason": "Left Leg Knee"
   },
@@ -100,6 +100,18 @@
   },
   {
    "team": "CHA",
+   "player_id": "4433249",
+   "name": "Moussa Diabate",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Illness",
+   "return_date": "2026-11-28",
+   "comment": "Diabate (illness) is questionable to play Saturday's game against the Nets.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Other Illness"
+  },
+  {
+   "team": "CHA",
    "player_id": "5176517",
    "name": "Michael Ajayi",
    "espn_status": "Day-To-Day",
@@ -109,30 +121,6 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Leg Lower Leg"
-  },
-  {
-   "team": "CHA",
-   "player_id": "3135045",
-   "name": "Grayson Allen",
-   "espn_status": "Out",
-   "detail": "Head Concussion",
-   "return_date": "2026-11-28",
-   "comment": "Allen (concussion) is questionable for Saturday's game against the Nets.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Head Concussion"
-  },
-  {
-   "team": "CHA",
-   "player_id": "4576060",
-   "name": "Ryan Kalkbrenner",
-   "espn_status": "Day-To-Day",
-   "detail": "Left Torso Hip",
-   "return_date": "2026-11-28",
-   "comment": "Kalkbrenner (hip) is probable for Saturday's matchup with Brooklyn.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Left Torso Hip"
   },
   {
    "team": "CHA",
@@ -157,6 +145,18 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Hamstring"
+  },
+  {
+   "team": "CHI",
+   "player_id": "4871145",
+   "name": "Josh Giddey",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Ankle",
+   "return_date": "2026-11-28",
+   "comment": "Giddey is listed as questionable for Saturday's game against the Pacers due to right ankle soreness, Joel Lorenzi of The Athletic reports.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Ankle"
   },
   {
    "team": "CHI",
@@ -426,13 +426,49 @@
    "team": "HOU",
    "player_id": "2991235",
    "name": "Steven Adams",
-   "espn_status": "Day-To-Day",
-   "detail": "Leg Knee",
-   "return_date": "2026-11-28",
-   "comment": "Adams (knee) is questionable for Saturday's game against the 76ers.",
-   "status": "Day-To-Day",
+   "espn_status": "Out",
+   "detail": "Right Leg Knee",
+   "return_date": "2026-11-30",
+   "comment": "Adams (knee) has been ruled out for Saturday's game against the 76ers.",
+   "status": "Out",
    "official_status": null,
-   "reason": "Leg Knee"
+   "reason": "Right Leg Knee"
+  },
+  {
+   "team": "IND",
+   "player_id": "5157066",
+   "name": "Johnny Furphy",
+   "espn_status": "Out",
+   "detail": "Right Leg Knee",
+   "return_date": "2026-12-13",
+   "comment": "The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Knee"
+  },
+  {
+   "team": "IND",
+   "player_id": "4592829",
+   "name": "Quenton Jackson",
+   "espn_status": "Out",
+   "detail": "Other Personal",
+   "return_date": "2026-12-01",
+   "comment": "Jackson has been ruled out for Saturday's game against the Bulls due to personal reasons.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Other Personal"
+  },
+  {
+   "team": "IND",
+   "player_id": "2530530",
+   "name": "T.J. McConnell",
+   "espn_status": "Out",
+   "detail": "Left Leg Hamstring",
+   "return_date": "2026-11-28",
+   "comment": "McConnell (hamstring) is listed as questionable for Saturday's game against Chicago.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Hamstring"
   },
   {
    "team": "IND",
@@ -442,18 +478,6 @@
    "detail": "Left Leg Hamstring",
    "return_date": "2026-12-13",
    "comment": "The Pacers recalled Haliburton (hamstring) from the G League's Noblesville Boom on Friday, per the NBA G League transaction report.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Hamstring"
-  },
-  {
-   "team": "IND",
-   "player_id": "2530530",
-   "name": "T.J. McConnell",
-   "espn_status": "Out",
-   "detail": "Left Leg Hamstring",
-   "return_date": "2026-11-28",
-   "comment": "McConnell (hamstring) has been ruled out for Friday's game against the 76ers, Alex Golden of SI.com reports.",
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Hamstring"
@@ -582,13 +606,49 @@
    "team": "MIL",
    "player_id": "5214640",
    "name": "Kasparas Jakucionis",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Left Leg Ankle",
-   "return_date": "2026-11-28",
-   "comment": "Jakucionis (ankle) won't play Friday's game against the Pistons.",
-   "status": "Day-To-Day",
+   "return_date": "2026-11-30",
+   "comment": "Jakucionis (ankle) is out for Saturday's game against the Thunder.",
+   "status": "Out",
    "official_status": null,
    "reason": "Left Leg Ankle"
+  },
+  {
+   "team": "MIL",
+   "player_id": "4432848",
+   "name": "Jaime Jaquez Jr.",
+   "espn_status": "Out",
+   "detail": "Right Leg Ankle",
+   "return_date": "2026-11-30",
+   "comment": "Jaquez has been ruled out for Saturday's game against Oklahoma City due to a right ankle impingement.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Ankle"
+  },
+  {
+   "team": "MIL",
+   "player_id": "4395725",
+   "name": "Tyler Herro",
+   "espn_status": "Out",
+   "detail": "Right Leg Foot",
+   "return_date": "2026-11-30",
+   "comment": "Herro (foot) has been ruled out for Saturday's game against the Thunder.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Foot"
+  },
+  {
+   "team": "MIL",
+   "player_id": "3134907",
+   "name": "Kyle Kuzma",
+   "espn_status": "Out",
+   "detail": "Left Leg Foot",
+   "return_date": "2026-11-30",
+   "comment": "Kuzma has been ruled out for Saturday's game against the Thunder due to left foot soreness.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Foot"
   },
   {
    "team": "MIN",
@@ -676,12 +736,48 @@
   },
   {
    "team": "NY",
+   "player_id": "6585",
+   "name": "Andre Drummond",
+   "espn_status": "Out",
+   "detail": "Head Concussion",
+   "return_date": "2026-12-01",
+   "comment": "Drummond (concussion) has been ruled out for Sunday's game against the Hawks.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Head Concussion"
+  },
+  {
+   "team": "NY",
+   "player_id": "2528426",
+   "name": "Jordan Clarkson",
+   "espn_status": "Out",
+   "detail": "Right Leg Foot",
+   "return_date": "2026-11-29",
+   "comment": "Clarkson (foot) is questionable for Sunday's game versus Atlanta.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Foot"
+  },
+  {
+   "team": "NY",
+   "player_id": "3062679",
+   "name": "Josh Hart",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Leg Calf",
+   "return_date": "2026-11-29",
+   "comment": "Hart (calf) is questionable for Sunday's game against the Hawks.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Leg Calf"
+  },
+  {
+   "team": "NY",
    "player_id": "4431823",
    "name": "Miles McBride",
    "espn_status": "Out",
    "detail": "Left Groin Groin",
    "return_date": "2026-11-29",
-   "comment": "McBride (groin) is out for Friday's game against the Heat.",
+   "comment": "McBride (groin) is questionable for Sunday's game against the Hawks.",
    "status": "Out",
    "official_status": null,
    "reason": "Left Groin Groin"
@@ -699,28 +795,16 @@
    "reason": "Left Leg Calf"
   },
   {
-   "team": "NY",
-   "player_id": "2528426",
-   "name": "Jordan Clarkson",
+   "team": "OKC",
+   "player_id": "4432823",
+   "name": "Jaylin Williams",
    "espn_status": "Out",
-   "detail": "Right Leg Foot",
-   "return_date": "2026-11-29",
-   "comment": "Clarkson (foot) is out for Friday's game against the Heat.",
+   "detail": "Torso Back",
+   "return_date": "2026-11-30",
+   "comment": "Williams (back) is listed as out for Saturday's game against Milwaukee.",
    "status": "Out",
    "official_status": null,
-   "reason": "Right Leg Foot"
-  },
-  {
-   "team": "NY",
-   "player_id": "6585",
-   "name": "Andre Drummond",
-   "espn_status": "Out",
-   "detail": "Head Concussion",
-   "return_date": "2026-11-29",
-   "comment": "Drummond (concussion) has been ruled out for Friday's game against the Heat.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Head Concussion"
+   "reason": "Torso Back"
   },
   {
    "team": "OKC",
@@ -745,18 +829,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Lower Leg"
-  },
-  {
-   "team": "OKC",
-   "player_id": "4432823",
-   "name": "Jaylin Williams",
-   "espn_status": "Out",
-   "detail": "Torso Back",
-   "return_date": "2026-11-28",
-   "comment": "Williams (back) is listed as out for Wednesday's game against Minnesota.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Torso Back"
   },
   {
    "team": "OKC",
@@ -808,15 +880,15 @@
   },
   {
    "team": "ORL",
-   "player_id": "4397204",
-   "name": "Colin Castleton",
+   "player_id": "4712849",
+   "name": "Anthony Black",
    "espn_status": "Out",
-   "detail": "Leg Calf",
+   "detail": "Torso Back",
    "return_date": "2026-11-29",
-   "comment": "Castleton totaled five points (2-4 FG, 1-1 3Pt) and four rebounds in seven minutes during Tuesday's 132-116 preseason win over the Cavaliers.",
+   "comment": "Black (back soreness) has been ruled out for Saturday's game at Washington, Jason Beede of the Orlando Sentinel reports.",
    "status": "Out",
    "official_status": null,
-   "reason": "Leg Calf"
+   "reason": "Torso Back"
   },
   {
    "team": "ORL",
@@ -829,18 +901,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Not Injury Related"
-  },
-  {
-   "team": "ORL",
-   "player_id": "4712849",
-   "name": "Anthony Black",
-   "espn_status": "Day-To-Day",
-   "detail": "Torso Back",
-   "return_date": "2026-11-28",
-   "comment": "Black (back) is questionable for Saturday's game against the Wizards.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Torso Back"
   },
   {
    "team": "ORL",
@@ -894,13 +954,37 @@
    "team": "PHI",
    "player_id": "3912848",
    "name": "Dean Wade",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Leg Hamstring",
-   "return_date": "2026-11-28",
-   "comment": "Wade (hamstring) is out for Friday's game against the Pacers, Austin Krell of Vertical 76 reports.",
-   "status": "Day-To-Day",
+   "return_date": "2026-12-01",
+   "comment": "Wade (hamstring) has been ruled out for Saturday's game against Houston.",
+   "status": "Out",
    "official_status": null,
    "reason": "Leg Hamstring"
+  },
+  {
+   "team": "PHI",
+   "player_id": "2581018",
+   "name": "Kentavious Caldwell-Pope",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Arm Hand",
+   "return_date": "2026-11-28",
+   "comment": "Caldwell-Pope (hand) is listed as questionable for Saturday's game against the Rockets.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Arm Hand"
+  },
+  {
+   "team": "PHI",
+   "player_id": "4870562",
+   "name": "Dominick Barlow",
+   "espn_status": "Out",
+   "detail": "Torso Back",
+   "return_date": "2026-12-01",
+   "comment": "Barlow is out for Saturday's game against the Rockets due to lower-back injury management.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Torso Back"
   },
   {
    "team": "PHI",
@@ -909,7 +993,7 @@
    "espn_status": "Out",
    "detail": "Right Leg Foot",
    "return_date": "2026-12-01",
-   "comment": "Embiid has been ruled out for Saturday's game against the Rockets due to right foot plantar fasciitis management, Kris Rhim of ESPN.com reports.",
+   "comment": "Embiid (foot) chipped in 14 points (5-14 FG, 1-3 3Pt, 3-4 FT), 11 rebounds, three assists and three steals in 28 minutes during Friday's 111-87 victory over the Pacers.",
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Foot"
@@ -1153,6 +1237,18 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Knee"
+  },
+  {
+   "team": "WSH",
+   "player_id": "6583",
+   "name": "Anthony Davis",
+   "espn_status": "Out",
+   "detail": "Other Illness",
+   "return_date": "2026-11-30",
+   "comment": "Davis (illness) has been ruled out for Saturday's game against Orlando.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Other Illness"
   },
   {
    "team": "WSH",

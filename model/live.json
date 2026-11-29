@@ -384,9 +384,34 @@
    "h1_line": "IND 58 \u2013 50 CHI",
    "markets": [],
    "picks": []
+  },
+  "401910049": {
+   "game_id": "401910049",
+   "date": "2026-11-28",
+   "start_utc": "2026-11-29T01:00Z",
+   "home": "MIL",
+   "away": "OKC",
+   "priced_at": "2026-11-28T21:02:02-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 58.0,
+   "h1_away": 64.0,
+   "pre_2h": 124.08014078059466,
+   "pre_2hm": -5.261492849335212,
+   "mu_2h": 124.30554006409238,
+   "sd_2h": 13.916244288020112,
+   "mu_2hm": -6.439569802352853,
+   "sd_2hm": 10.985894300462627,
+   "p_home_win": 0.13051110253639384,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "OKC 64 \u2013 58 MIL",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-11-27",
  "halftime_fitted": true,
- "updated_at": "2026-11-28T21:00:30-05:00"
+ "updated_at": "2026-11-28T21:02:02-05:00"
 }

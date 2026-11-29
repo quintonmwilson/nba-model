@@ -199,9 +199,34 @@
    "h1_line": "LAL 58 \u2013 40 MEM",
    "markets": [],
    "picks": []
+  },
+  "401910052": {
+   "game_id": "401910052",
+   "date": "2026-11-29",
+   "start_utc": "2026-11-29T21:00Z",
+   "home": "SA",
+   "away": "BOS",
+   "priced_at": "2026-11-29T17:11:37-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 60.0,
+   "h1_away": 59.0,
+   "pre_2h": 103.6868847699083,
+   "pre_2hm": 7.375707438557178,
+   "mu_2h": 103.43784528834,
+   "sd_2h": 13.904184385586822,
+   "mu_2hm": 6.8668478072558194,
+   "sd_2hm": 11.008062119604663,
+   "p_home_win": 0.7645810985005617,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "BOS 59 \u2013 60 SA",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-11-28",
  "halftime_fitted": true,
- "updated_at": "2026-11-29T17:05:34-05:00"
+ "updated_at": "2026-11-29T17:11:37-05:00"
 }

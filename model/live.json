@@ -409,9 +409,34 @@
    "h1_line": "OKC 64 \u2013 58 MIL",
    "markets": [],
    "picks": []
+  },
+  "401910050": {
+   "game_id": "401910050",
+   "date": "2026-11-28",
+   "start_utc": "2026-11-29T01:30Z",
+   "home": "HOU",
+   "away": "PHI",
+   "priced_at": "2026-11-28T21:35:07-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 62.0,
+   "h1_away": 50.0,
+   "pre_2h": 118.21792766168258,
+   "pre_2hm": 4.232221717199472,
+   "mu_2h": 117.24992681639193,
+   "sd_2h": 13.916244288020112,
+   "mu_2hm": 4.628674125739091,
+   "sd_2hm": 10.985894300462627,
+   "p_home_win": 0.9356575834869449,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "PHI 50 \u2013 62 HOU",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-11-27",
  "halftime_fitted": true,
- "updated_at": "2026-11-28T21:02:02-05:00"
+ "updated_at": "2026-11-28T21:35:07-05:00"
 }

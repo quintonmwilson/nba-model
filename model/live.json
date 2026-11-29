@@ -224,9 +224,34 @@
    "h1_line": "BOS 59 \u2013 60 SA",
    "markets": [],
    "picks": []
+  },
+  "401910053": {
+   "game_id": "401910053",
+   "date": "2026-11-29",
+   "start_utc": "2026-11-29T22:00Z",
+   "home": "UTAH",
+   "away": "PHX",
+   "priced_at": "2026-11-29T18:05:43-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 53.0,
+   "h1_away": 52.0,
+   "pre_2h": 111.61219130702325,
+   "pre_2hm": 0.7551803066932408,
+   "mu_2h": 110.19451086118822,
+   "sd_2h": 13.904184385586822,
+   "mu_2hm": 0.1947827776970512,
+   "sd_2hm": 11.008062119604663,
+   "p_home_win": 0.5460235199608814,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "PHX 52 \u2013 53 UTAH",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-11-28",
  "halftime_fitted": true,
- "updated_at": "2026-11-29T17:11:37-05:00"
+ "updated_at": "2026-11-29T18:05:43-05:00"
 }

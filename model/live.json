@@ -174,9 +174,34 @@
    "h1_line": "MIA 56 \u2013 58 CLE",
    "markets": [],
    "picks": []
+  },
+  "401910051": {
+   "game_id": "401910051",
+   "date": "2026-11-29",
+   "start_utc": "2026-11-29T21:00Z",
+   "home": "MEM",
+   "away": "LAL",
+   "priced_at": "2026-11-29T17:05:34-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 40.0,
+   "h1_away": 58.0,
+   "pre_2h": 114.80551009993421,
+   "pre_2hm": 6.147569100733783,
+   "mu_2h": 112.57111847295984,
+   "sd_2h": 13.904184385586822,
+   "mu_2hm": 8.046584128892883,
+   "sd_2hm": 11.008062119604663,
+   "p_home_win": 0.1851008651932891,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "LAL 58 \u2013 40 MEM",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-11-28",
  "halftime_fitted": true,
- "updated_at": "2026-11-29T16:41:31-05:00"
+ "updated_at": "2026-11-29T17:05:34-05:00"
 }

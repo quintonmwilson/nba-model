@@ -173,7 +173,12 @@
    "book": null,
    "h1_line": "MIA 56 \u2013 58 CLE",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 119.0,
+    "away": 124.0
+   },
+   "act_2h": 129.0
   },
   "401910051": {
    "game_id": "401910051",
@@ -198,7 +203,12 @@
    "book": null,
    "h1_line": "LAL 58 \u2013 40 MEM",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 95.0,
+    "away": 103.0
+   },
+   "act_2h": 100.0
   },
   "401910052": {
    "game_id": "401910052",
@@ -223,7 +233,12 @@
    "book": null,
    "h1_line": "BOS 59 \u2013 60 SA",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 126.0,
+    "away": 105.0
+   },
+   "act_2h": 112.0
   },
   "401910053": {
    "game_id": "401910053",
@@ -249,9 +264,59 @@
    "h1_line": "PHX 52 \u2013 53 UTAH",
    "markets": [],
    "picks": []
+  },
+  "401910055": {
+   "game_id": "401910055",
+   "date": "2026-11-29",
+   "start_utc": "2026-11-29T23:00Z",
+   "home": "DET",
+   "away": "ORL",
+   "priced_at": "2026-11-29T19:07:28-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 52.0,
+   "h1_away": 52.0,
+   "pre_2h": 109.50380876288484,
+   "pre_2hm": 7.477129903313433,
+   "mu_2h": 108.40414071038919,
+   "sd_2h": 13.904184385586822,
+   "mu_2hm": 8.046391260909866,
+   "sd_2hm": 11.008062119604663,
+   "p_home_win": 0.7695635445250287,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "ORL 52 \u2013 52 DET",
+   "markets": [],
+   "picks": []
+  },
+  "401910056": {
+   "game_id": "401910056",
+   "date": "2026-11-29",
+   "start_utc": "2026-11-29T23:00Z",
+   "home": "NY",
+   "away": "ATL",
+   "priced_at": "2026-11-29T19:07:28-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 52.0,
+   "h1_away": 71.0,
+   "pre_2h": 103.84049735583444,
+   "pre_2hm": 2.3441673191242884,
+   "mu_2h": 103.72322378942356,
+   "sd_2h": 13.904184385586822,
+   "mu_2hm": 6.027284650136268,
+   "sd_2hm": 11.008062119604663,
+   "p_home_win": 0.12097963287075336,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "ATL 71 \u2013 52 NY",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-11-28",
  "halftime_fitted": true,
- "updated_at": "2026-11-29T18:05:43-05:00"
+ "updated_at": "2026-11-29T19:07:28-05:00"
 }

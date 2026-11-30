@@ -9,8 +9,8 @@
   "away_team": "WSH",
   "total_line": 213.5,
   "spread_home": -3.5,
-  "ml_home": -155.0,
-  "ml_away": 131.0,
+  "ml_home": -161.0,
+  "ml_away": 136.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -21,10 +21,10 @@
   "neutral": false,
   "home_team": "DET",
   "away_team": "DEN",
-  "total_line": 220.5,
-  "spread_home": -2.5,
-  "ml_home": -125.0,
-  "ml_away": 105.0,
+  "total_line": 218.5,
+  "spread_home": -4.5,
+  "ml_home": -173.0,
+  "ml_away": 146.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -36,7 +36,7 @@
   "home_team": "BKN",
   "away_team": "OKC",
   "total_line": 225.5,
-  "spread_home": 8.5,
+  "spread_home": 9.5,
   "ml_home": 270.0,
   "ml_away": -336.0,
   "odds_provider": "DraftKings"
@@ -50,9 +50,9 @@
   "home_team": "HOU",
   "away_team": "LAL",
   "total_line": 221.5,
-  "spread_home": -7.5,
-  "ml_home": -244.0,
-  "ml_away": 201.0,
+  "spread_home": -5.5,
+  "ml_home": -205.0,
+  "ml_away": 171.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -63,10 +63,10 @@
   "neutral": false,
   "home_team": "DAL",
   "away_team": "BOS",
-  "total_line": 219.5,
+  "total_line": 218.5,
   "spread_home": 2.5,
-  "ml_home": 120.0,
-  "ml_away": -142.0,
+  "ml_home": 114.0,
+  "ml_away": -135.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -78,9 +78,9 @@
   "home_team": "MIL",
   "away_team": "SA",
   "total_line": 228.5,
-  "spread_home": 13.5,
-  "ml_home": 505.0,
-  "ml_away": -700.0,
+  "spread_home": 7.5,
+  "ml_home": 290.0,
+  "ml_away": -364.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -91,10 +91,10 @@
   "neutral": false,
   "home_team": "SAC",
   "away_team": "NO",
-  "total_line": 227.5,
-  "spread_home": 2.5,
-  "ml_home": 120.0,
-  "ml_away": -142.0,
+  "total_line": 230.5,
+  "spread_home": 1.5,
+  "ml_home": 105.0,
+  "ml_away": -125.0,
   "odds_provider": "DraftKings"
  },
  {

@@ -1,155 +1,5 @@
 {
  "games": {
-  "401910046": {
-   "game_id": "401910046",
-   "date": "2026-11-28",
-   "start_utc": "2026-11-28T22:00Z",
-   "home": "WSH",
-   "away": "ORL",
-   "priced_at": "2026-11-28T18:05:27-05:00",
-   "late": false,
-   "pre_source": "prediction log",
-   "h1_home": 38.0,
-   "h1_away": 68.0,
-   "pre_2h": 109.50018612078628,
-   "pre_2hm": 1.265410601123314,
-   "mu_2h": 108.13386056018355,
-   "sd_2h": 13.916244288020117,
-   "mu_2hm": 4.768654078865236,
-   "sd_2hm": 10.985894300462625,
-   "p_home_win": 0.011091848812810098,
-   "h2_total_line": null,
-   "h2_spread_home": null,
-   "book": null,
-   "h1_line": "ORL 68 \u2013 38 WSH",
-   "markets": [],
-   "picks": [],
-   "final": {
-    "home": 91.0,
-    "away": 116.0
-   },
-   "act_2h": 101.0
-  },
-  "401910047": {
-   "game_id": "401910047",
-   "date": "2026-11-28",
-   "start_utc": "2026-11-28T23:00Z",
-   "home": "CHA",
-   "away": "BKN",
-   "priced_at": "2026-11-28T19:07:03-05:00",
-   "late": false,
-   "pre_source": "prediction log",
-   "h1_home": 50.0,
-   "h1_away": 73.0,
-   "pre_2h": 106.23438310414568,
-   "pre_2hm": -1.7712350295197652,
-   "mu_2h": 106.01500096417584,
-   "sd_2h": 13.916244288020117,
-   "mu_2hm": 2.904216178860392,
-   "sd_2hm": 10.985894300462625,
-   "p_home_win": 0.03436430538558343,
-   "h2_total_line": null,
-   "h2_spread_home": null,
-   "book": null,
-   "h1_line": "BKN 73 \u2013 50 CHA",
-   "markets": [],
-   "picks": [],
-   "final": {
-    "home": 116.0,
-    "away": 118.0
-   },
-   "act_2h": 111.0
-  },
-  "401910048": {
-   "game_id": "401910048",
-   "date": "2026-11-28",
-   "start_utc": "2026-11-29T01:00Z",
-   "home": "CHI",
-   "away": "IND",
-   "priced_at": "2026-11-28T21:00:30-05:00",
-   "late": false,
-   "pre_source": "prediction log",
-   "h1_home": 50.0,
-   "h1_away": 58.0,
-   "pre_2h": 122.7123389218756,
-   "pre_2hm": -0.9400722619829409,
-   "mu_2h": 121.28994773833473,
-   "sd_2h": 13.916244288020112,
-   "mu_2hm": 1.0917012159646018,
-   "sd_2hm": 10.985894300462627,
-   "p_home_win": 0.26730199681662964,
-   "h2_total_line": null,
-   "h2_spread_home": null,
-   "book": null,
-   "h1_line": "IND 58 \u2013 50 CHI",
-   "markets": [],
-   "picks": [],
-   "final": {
-    "home": 108.0,
-    "away": 107.0
-   },
-   "act_2h": 107.0
-  },
-  "401910049": {
-   "game_id": "401910049",
-   "date": "2026-11-28",
-   "start_utc": "2026-11-29T01:00Z",
-   "home": "MIL",
-   "away": "OKC",
-   "priced_at": "2026-11-28T21:02:02-05:00",
-   "late": false,
-   "pre_source": "prediction log",
-   "h1_home": 58.0,
-   "h1_away": 64.0,
-   "pre_2h": 124.08014078059466,
-   "pre_2hm": -5.261492849335212,
-   "mu_2h": 124.30554006409238,
-   "sd_2h": 13.916244288020112,
-   "mu_2hm": -6.439569802352853,
-   "sd_2hm": 10.985894300462627,
-   "p_home_win": 0.13051110253639384,
-   "h2_total_line": null,
-   "h2_spread_home": null,
-   "book": null,
-   "h1_line": "OKC 64 \u2013 58 MIL",
-   "markets": [],
-   "picks": [],
-   "final": {
-    "home": 119.0,
-    "away": 111.0
-   },
-   "act_2h": 108.0
-  },
-  "401910050": {
-   "game_id": "401910050",
-   "date": "2026-11-28",
-   "start_utc": "2026-11-29T01:30Z",
-   "home": "HOU",
-   "away": "PHI",
-   "priced_at": "2026-11-28T21:35:07-05:00",
-   "late": false,
-   "pre_source": "prediction log",
-   "h1_home": 62.0,
-   "h1_away": 50.0,
-   "pre_2h": 118.21792766168258,
-   "pre_2hm": 4.232221717199472,
-   "mu_2h": 117.24992681639193,
-   "sd_2h": 13.916244288020112,
-   "mu_2hm": 4.628674125739091,
-   "sd_2hm": 10.985894300462627,
-   "p_home_win": 0.9356575834869449,
-   "h2_total_line": null,
-   "h2_spread_home": null,
-   "book": null,
-   "h1_line": "PHI 50 \u2013 62 HOU",
-   "markets": [],
-   "picks": [],
-   "final": {
-    "home": 131.0,
-    "away": 93.0
-   },
-   "act_2h": 112.0
-  },
   "401910054": {
    "game_id": "401910054",
    "date": "2026-11-29",
@@ -413,7 +263,12 @@
    "book": null,
    "h1_line": "LAC 59 \u2013 50 GS",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 105.0,
+    "away": 103.0
+   },
+   "act_2h": 99.0
   },
   "401910060": {
    "game_id": "401910060",
@@ -438,10 +293,15 @@
    "book": null,
    "h1_line": "MIN 61 \u2013 47 SAC",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 98.0,
+    "away": 116.0
+   },
+   "act_2h": 106.0
   }
  },
  "model_through": "2026-11-29",
  "halftime_fitted": true,
- "updated_at": "2026-11-29T22:11:33-05:00"
+ "updated_at": "2026-11-30T05:35:39-05:00"
 }

@@ -293,7 +293,12 @@
    "book": null,
    "h1_line": "ORL 52 \u2013 52 DET",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 101.0,
+    "away": 108.0
+   },
+   "act_2h": 105.0
   },
   "401910056": {
    "game_id": "401910056",
@@ -318,7 +323,12 @@
    "book": null,
    "h1_line": "ATL 71 \u2013 52 NY",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 108.0,
+    "away": 132.0
+   },
+   "act_2h": 117.0
   },
   "401910057": {
    "game_id": "401910057",
@@ -343,7 +353,12 @@
    "book": null,
    "h1_line": "DEN 52 \u2013 52 TOR",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 118.0,
+    "away": 105.0
+   },
+   "act_2h": 119.0
   },
   "401910058": {
    "game_id": "401910058",
@@ -368,10 +383,40 @@
    "book": null,
    "h1_line": "NO 54 \u2013 50 POR",
    "markets": [],
+   "picks": [],
+   "final": {
+    "home": 112.0,
+    "away": 109.0
+   },
+   "act_2h": 117.0
+  },
+  "401910059": {
+   "game_id": "401910059",
+   "date": "2026-11-29",
+   "start_utc": "2026-11-30T01:30Z",
+   "home": "GS",
+   "away": "LAC",
+   "priced_at": "2026-11-29T21:30:55-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 50.0,
+   "h1_away": 59.0,
+   "pre_2h": 119.00312242871154,
+   "pre_2hm": 7.805365362559506,
+   "mu_2h": 118.2949326605993,
+   "sd_2h": 13.853244978917958,
+   "mu_2hm": 9.334446724636015,
+   "sd_2hm": 11.003454297504932,
+   "p_home_win": 0.514980815959962,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "LAC 59 \u2013 50 GS",
+   "markets": [],
    "picks": []
   }
  },
  "model_through": "2026-11-29",
  "halftime_fitted": true,
- "updated_at": "2026-11-29T20:15:39-05:00"
+ "updated_at": "2026-11-29T21:30:55-05:00"
 }

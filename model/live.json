@@ -414,9 +414,34 @@
    "h1_line": "LAC 59 \u2013 50 GS",
    "markets": [],
    "picks": []
+  },
+  "401910060": {
+   "game_id": "401910060",
+   "date": "2026-11-29",
+   "start_utc": "2026-11-30T02:00Z",
+   "home": "SAC",
+   "away": "MIN",
+   "priced_at": "2026-11-29T22:11:33-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 47.0,
+   "h1_away": 61.0,
+   "pre_2h": 109.64273379977134,
+   "pre_2hm": -7.714413568867506,
+   "mu_2h": 108.30826860972033,
+   "sd_2h": 13.853244978917958,
+   "mu_2hm": -7.444615609154023,
+   "sd_2hm": 11.003454297504932,
+   "p_home_win": 0.02620428147518397,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "MIN 61 \u2013 47 SAC",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-11-29",
  "halftime_fitted": true,
- "updated_at": "2026-11-29T21:30:55-05:00"
+ "updated_at": "2026-11-29T22:11:33-05:00"
 }

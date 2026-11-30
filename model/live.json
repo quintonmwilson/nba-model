@@ -263,7 +263,12 @@
    "book": null,
    "h1_line": "PHX 52 \u2013 53 UTAH",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 112.0,
+    "away": 105.0
+   },
+   "act_2h": 112.0
   },
   "401910055": {
    "game_id": "401910055",
@@ -366,7 +371,7 @@
    "picks": []
   }
  },
- "model_through": "2026-11-28",
+ "model_through": "2026-11-29",
  "halftime_fitted": true,
- "updated_at": "2026-11-29T19:21:03-05:00"
+ "updated_at": "2026-11-29T20:15:39-05:00"
 }

@@ -314,9 +314,34 @@
    "h1_line": "ATL 71 \u2013 52 NY",
    "markets": [],
    "picks": []
+  },
+  "401910057": {
+   "game_id": "401910057",
+   "date": "2026-11-29",
+   "start_utc": "2026-11-29T23:00Z",
+   "home": "TOR",
+   "away": "DEN",
+   "priced_at": "2026-11-29T19:09:00-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 52.0,
+   "h1_away": 52.0,
+   "pre_2h": 114.63982099879733,
+   "pre_2hm": 1.0552014017520008,
+   "mu_2h": 113.1481506891837,
+   "sd_2h": 13.904184385586822,
+   "mu_2hm": 1.3157670490490387,
+   "sd_2hm": 11.008062119604663,
+   "p_home_win": 0.5503716612909161,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "DEN 52 \u2013 52 TOR",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-11-28",
  "halftime_fitted": true,
- "updated_at": "2026-11-29T19:07:28-05:00"
+ "updated_at": "2026-11-29T19:09:00-05:00"
 }

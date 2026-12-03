@@ -7,11 +7,11 @@
   "neutral": false,
   "home_team": "MIA",
   "away_team": "WSH",
-  "total_line": 231.5,
+  "total_line": 232.5,
   "spread_home": -10.5,
-  "ml_home": -467.0,
-  "ml_away": 360.0,
-  "odds_provider": "DraftKings"
+  "ml_home": -449.0,
+  "ml_away": 348.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910087",
@@ -21,11 +21,11 @@
   "neutral": false,
   "home_team": "CHI",
   "away_team": "CLE",
-  "total_line": 236.5,
-  "spread_home": 3.5,
-  "ml_home": 136.0,
-  "ml_away": -162.0,
-  "odds_provider": "DraftKings"
+  "total_line": 235.5,
+  "spread_home": 4.5,
+  "ml_home": 150.0,
+  "ml_away": -179.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910089",
@@ -35,11 +35,11 @@
   "neutral": false,
   "home_team": "POR",
   "away_team": "UTAH",
-  "total_line": 225.5,
+  "total_line": 226.5,
   "spread_home": -10.5,
-  "ml_home": -423.0,
-  "ml_away": 331.0,
-  "odds_provider": "DraftKings"
+  "ml_home": -440.0,
+  "ml_away": 342.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401909450",
@@ -49,11 +49,11 @@
   "neutral": false,
   "home_team": "ATL",
   "away_team": "PHI",
-  "total_line": 226.5,
-  "spread_home": 2.5,
-  "ml_home": 105.0,
-  "ml_away": -125.0,
-  "odds_provider": "DraftKings"
+  "total_line": 227.5,
+  "spread_home": 1.5,
+  "ml_home": -101.0,
+  "ml_away": -117.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401909451",
@@ -63,11 +63,11 @@
   "neutral": false,
   "home_team": "DAL",
   "away_team": "SA",
-  "total_line": 221.5,
+  "total_line": 222.5,
   "spread_home": 8.5,
-  "ml_home": 271.0,
-  "ml_away": -337.0,
-  "odds_provider": "DraftKings"
+  "ml_home": 276.0,
+  "ml_away": -345.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401909452",
@@ -81,7 +81,7 @@
   "spread_home": 2.5,
   "ml_home": 124.0,
   "ml_away": -148.0,
-  "odds_provider": "DraftKings"
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401909453",
@@ -95,7 +95,7 @@
   "spread_home": -4.5,
   "ml_home": -205.0,
   "ml_away": 171.0,
-  "odds_provider": "DraftKings"
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401937096",

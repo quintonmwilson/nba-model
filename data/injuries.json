@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-03T12:00:56-05:00",
- "official_report": "2026-12-03T12:00:00-05:00",
+ "fetched_at": "2026-12-03T18:15:46-05:00",
+ "official_report": "2026-12-03T18:15:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -100,18 +100,6 @@
   },
   {
    "team": "CHI",
-   "player_id": "5044385",
-   "name": "Leonard Miller",
-   "espn_status": "Day-To-Day",
-   "detail": "Right Leg Hamstring",
-   "return_date": "2026-12-03",
-   "comment": "Miller (hamstring) is questionable for Thursday's game against the Cavaliers.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Right Leg Hamstring"
-  },
-  {
-   "team": "CHI",
    "player_id": "2595516",
    "name": "Norman Powell",
    "espn_status": "Out",
@@ -189,7 +177,7 @@
    "espn_status": "Day-To-Day",
    "detail": "Left Leg Leg",
    "return_date": "2026-12-04",
-   "comment": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
+   "comment": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Leg Leg"
@@ -201,7 +189,7 @@
    "espn_status": "Day-To-Day",
    "detail": "Left Leg Ankle",
    "return_date": "2026-12-04",
-   "comment": "Martin (ankle) has been ruled out for Wednesday's game against the Magic.",
+   "comment": "Martin (ankle) is doubtful for Friday's game against the Spurs.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Leg Ankle"
@@ -212,8 +200,8 @@
    "name": "Tobi Lawal",
    "espn_status": "Out",
    "detail": "Right Groin Groin",
-   "return_date": "2026-12-14",
-   "comment": "Lawal (groin) won't play Wednesday versus the Magic.",
+   "return_date": "2026-12-04",
+   "comment": "Lawal (groin) is questionable for Friday's game against San Antonio.",
    "status": "Out",
    "official_status": null,
    "reason": "Right Groin Groin"
@@ -724,18 +712,6 @@
   },
   {
    "team": "NO",
-   "player_id": "4712862",
-   "name": "Malik Dia",
-   "espn_status": "Day-To-Day",
-   "detail": "Left Torso Hip",
-   "return_date": "2026-12-02",
-   "comment": "Dia was transferred Monday from the G League's Laketown Squadron to New Orleans.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Left Torso Hip"
-  },
-  {
-   "team": "NO",
    "player_id": "4683742",
    "name": "Julian Reese",
    "espn_status": "Day-To-Day",
@@ -904,48 +880,12 @@
   },
   {
    "team": "PHI",
-   "player_id": "3059318",
-   "name": "Joel Embiid",
-   "espn_status": "Day-To-Day",
-   "detail": "Leg Foot",
-   "return_date": "2026-12-04",
-   "comment": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Leg Foot"
-  },
-  {
-   "team": "PHI",
-   "player_id": "4870562",
-   "name": "Dominick Barlow",
-   "espn_status": "Day-To-Day",
-   "detail": "Torso Back",
-   "return_date": "2026-12-04",
-   "comment": "Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Torso Back"
-  },
-  {
-   "team": "PHI",
-   "player_id": "1966",
-   "name": "LeBron James",
-   "espn_status": "Day-To-Day",
-   "detail": "Torso Back",
-   "return_date": "2026-12-04",
-   "comment": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Torso Back"
-  },
-  {
-   "team": "PHI",
    "player_id": "3912848",
    "name": "Dean Wade",
    "espn_status": "Out",
    "detail": "Left Leg Hamstring",
-   "return_date": "2026-12-04",
-   "comment": "Wade (hamstring) has been ruled out for Wednesday's game against Denver.",
+   "return_date": "2026-12-08",
+   "comment": "Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Hamstring"
@@ -956,8 +896,8 @@
    "name": "Jaylen Brown",
    "espn_status": "Out",
    "detail": "Left Leg Hamstring",
-   "return_date": "2026-12-04",
-   "comment": "Brown (hamstring) has been ruled out for Wednesday's game against Denver,",
+   "return_date": "2026-12-08",
+   "comment": "Brown (hamstring) is out for Friday's game against Atlanta.",
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Hamstring"
@@ -1000,25 +940,13 @@
   },
   {
    "team": "POR",
-   "player_id": "4706557",
-   "name": "Chris Youngblood",
-   "espn_status": "Out",
-   "detail": "Right Leg Heel",
-   "return_date": "2026-12-03",
-   "comment": "Youngblood (heel) is listed as questionable for Thursday's game against the Jazz.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Heel"
-  },
-  {
-   "team": "POR",
    "player_id": "4066211",
    "name": "Robert Williams III",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Other Illness",
-   "return_date": "2026-12-03",
-   "comment": "Williams (illness) is questionable for Thursday's game against the Jazz.",
-   "status": "Day-To-Day",
+   "return_date": "2026-12-05",
+   "comment": "Williams (illness) has been ruled out for Thursday's game against the Jazz.",
+   "status": "Out",
    "official_status": null,
    "reason": "Other Illness"
   },

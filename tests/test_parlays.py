@@ -85,3 +85,50 @@ def test_grading_and_merge():
     after = datetime(2026, 12, 4, 1, 30, tzinfo=timezone.utc)                                # game 0 has tipped
     merged = npl.merge_parlays(rows, new, now=after)
     assert not merged["label"].str.endswith("(new)").any()                                    # locked: kept
+
+
+def test_hard_rock_ladder_limits_lines_and_prices():
+    game = _game()
+    game["lines"] = {"spread_home_price": -110, "spread_away_price": -110, "total_over_price": -112,
+                     "total_under_price": -108, "ml_home": -230, "ml_away": 190,
+                     "alt_spreads": [{"side": "home", "point": -1.5, "price": -175},
+                                     {"side": "away", "point": 9.5, "price": -320}],
+                     "alt_totals": [{"side": "under", "point": 232.5, "price": -250},
+                                    {"side": "over", "point": 216.5, "price": -270}]}
+    legs, _ = _legs(game)
+    sp = legs[legs["market"] == "Spread"]
+    assert set(zip(sp["side"], sp["line"])) == {("home", -5.5), ("away", 5.5), ("home", -1.5), ("away", 9.5)}
+    tot = legs[legs["market"] == "Total"]
+    assert set(tot["line"]) == {224.5, 232.5, 216.5}              # nothing deeper than Hard Rock posts
+    assert legs.set_index("label").loc["NY +9.5", "price"] == -320
+    assert legs["hard_rock_ladder"].all()
+    rows = npl.parlay_rows({"2026-12-03": {2: legs[legs["label"].isin(["NY +9.5", "BOS ML"])]}})
+    assert rows["book_parlay_dec"].iloc[0] == pytest.approx((1 + 100 / 320) * (1 + 100 / 230))
+
+
+def test_fallback_range_and_offered_only_suggestions():
+    plain, _ = _legs(_game(gid="2"))
+    tot = plain[plain["market"] == "Total"]["line"]
+    assert tot.max() - 224.5 <= npl.TOTAL_ALT + 0.5 and 224.5 - tot.min() <= npl.TOTAL_ALT + 0.5
+    assert plain.loc[plain["alt"], "price"].isna().all()
+    laddered = _game(gid="1")
+    laddered["lines"] = {"alt_totals": [{"side": "under", "point": 236.5, "price": -300}]}
+    board = pd.concat([_legs(laddered)[0], plain], ignore_index=True)
+    best = npl.best_legs(board, max_p=0.9)
+    other = best[best["game_id"] == "2"]
+    assert (~other["alt"]).all()                       # no made-up alternates once a ladder is loaded
+
+
+def test_parse_hard_rock_alts():
+    import nba_odds
+    ev = {"home_team": "Boston Celtics", "away_team": "New York Knicks", "bookmakers": [
+        {"key": "draftkings", "markets": [{"key": "alternate_totals", "outcomes": [
+            {"name": "Over", "point": 200.5, "price": -900}]}]},
+        {"key": "hardrockbet", "markets": [
+            {"key": "alternate_spreads", "outcomes": [{"name": "New York Knicks", "point": 10.5, "price": -300},
+                                                      {"name": "Boston Celtics", "point": -2.5, "price": -160}]},
+            {"key": "alternate_totals", "outcomes": [{"name": "Under", "point": 235.5, "price": -280}]}]}]}
+    a = nba_odds.parse_alts(ev)
+    assert a["alt_book"] == "hardrockbet"
+    assert {"side": "away", "point": 10.5, "price": -300} in a["alt_spreads"]
+    assert a["alt_totals"] == [{"side": "under", "point": 235.5, "price": -280}]

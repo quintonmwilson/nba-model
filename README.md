@@ -74,9 +74,14 @@ The main tab. Built for parlays: every leg gets a win chance you can trust, and 
 
 - **Leg probabilities are market-anchored.** Each game's final-score distribution is centred on the posted spread and
   total, nudged 10 % toward the model (`MODEL_WEIGHT`), with the model's out-of-sample score spreads and real overtime.
-  Moneylines, posted lines and alternate spreads (±12 pts) and totals (±18 pts) are all read off it. On the 322 logged
+  Moneylines, posted lines and alternate spreads and totals are all read off it. On the 322 logged
   games of 2026-27 legs rated 60 / 70 / 80 % won 61 / 72 / 80 %. The model alone was less accurate than the line,
   so it gets a small weight; raise it once the market gate (below) shows it beating the line.
+- **Only lines Hard Rock posts.** With an Odds API key, `nba_odds.py` buys Hard Rock's alternate spread and total
+  ladders (with prices) for today's games once a day from 11 AM ET (2 credits per game; `ALT_ODDS=off|daily|every`,
+  skipped below `ALT_RESERVE` credits). Legs then use only those lines, show Hard Rock's price, and each parlay card
+  shows Hard Rock's price (legs multiplied) and its EV. A game without a ladder falls back to the posted line
+  ±10 pts (`SPREAD_ALT`, `TOTAL_ALT`), flagged in the app, and suggestions skip its alternates once any game has a ladder.
 - **Suggested parlays:** one leg per game (different games are close to independent), the most likely leg in each game
   up to `LEG_MAX_PROB` (80 %, about −400 fair; deeper alternates pay almost nothing), then the most likely legs across
   the day. The 2-, 3- and 4-leg parlays share their top legs. Small slates may only get a 2- or 3-leg parlay.
@@ -191,7 +196,8 @@ You can also start it by hand: repo → Actions → Halftime pricing → Run wor
 
 ## 4. Optional: sportsbook lines (The Odds API)
 
-ESPN only posts spread, total and moneyline. For prices, **team totals and 1H/2H lines**, get a key at the-odds-api.com and set `ODDS_API_KEY` (shell for local runs; repo → Settings → Secrets → Actions for the workflow). Cost: 3 credits per run for spread/total/moneyline on every game; `--period-odds` adds ~3 credits per game today. Evening-only `--period-odds` is ~1,000 credits/month in season — above the free 500, so on the free tier drop `--period-odds` from the workflow. Without period lines, those markets still show projections, and you can price them by hand in **Game Markets**.
+Books are requested by name with Hard Rock first (`hardrockbet_fl`, then `hardrockbet`; they're in The Odds API's
+`us2` region, which the old `regions=us` request never returned, so earlier lines were DraftKings'). ESPN only posts spread, total and moneyline. For prices, **team totals and 1H/2H lines**, get a key at the-odds-api.com and set `ODDS_API_KEY` (shell for local runs; repo → Settings → Secrets → Actions for the workflow). Cost: 3 credits per run for spread/total/moneyline on every game; `--period-odds` adds ~3 credits per game today. Evening-only `--period-odds` is ~1,000 credits/month in season — above the free 500, so on the free tier drop `--period-odds` from the workflow. Without period lines, those markets still show projections, and you can price them by hand in **Game Markets**.
 
 ## 5. Deploy
 

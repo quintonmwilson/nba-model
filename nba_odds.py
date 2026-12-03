@@ -7,6 +7,12 @@ ESPN's posted line (spread, total, moneyline only).
 
   featured markets (moneyline, spread, total) for every upcoming game: 3 credits per run
   --period: team totals + 1H/2H totals for TODAY's games: ~3 credits per game
+  alt ladders: Hard Rock's alternate spreads + totals (the lines the Parlay Picks tab may use) for TODAY's
+               games, 2 credits per game, once a day from 11 AM ET (ALT_ODDS=off / daily / every run),
+               skipped when fewer than ALT_RESERVE credits are left so the main lines never run out
+
+Books are requested by name (BOOKS: up to 10 cost the same as one region). Hard Rock is in The Odds API's
+us2 region, so the old regions=us request never returned it and every line came from DraftKings.
 
 Usage:
   python nba_odds.py            # featured markets
@@ -23,14 +29,51 @@ import requests
 from nba_common import ODDS_PATH, TEAM_NAME_TO_ABBR as NAME_TO_ABBR, TZ, today_et
 
 API = "https://api.the-odds-api.com/v4/sports/basketball_nba"
-BOOK_PRIORITY = ["hardrockbet", "draftkings", "caesars", "espnbet", "betrivers", "bovada"]
+# hardrockbet_fl is only filled in when Florida's odds differ from hardrockbet's, so it goes first
+HARD_ROCK = ["hardrockbet_fl", "hardrockbet"]
+BOOK_PRIORITY = HARD_ROCK + ["draftkings", "fanduel", "betmgm", "caesars", "espnbet", "betrivers"]
+BOOKS = ",".join(BOOK_PRIORITY[:10])
+ALT_ODDS = os.environ.get("ALT_ODDS", "daily").lower()   # off | daily | every
+ALT_RESERVE = 100            # don't buy alt ladders when fewer credits than this are left
+ALT_FROM_HOUR_ET = 11        # daily mode: first run at/after this hour buys them (the noon refresh)
+_remaining = {"n": None}
 
 
-def _get(url, key, **params):
-    r = requests.get(url, params={"apiKey": key, "regions": "us", "oddsFormat": "american", **params}, timeout=20)
+def _get(url, key, books=BOOKS, **params):
+    r = requests.get(url, params={"apiKey": key, "bookmakers": books, "oddsFormat": "american", **params}, timeout=20)
     r.raise_for_status()
-    print(f"  odds api: {r.headers.get('x-requests-remaining', '?')} credits left")
+    left = r.headers.get("x-requests-remaining")
+    _remaining["n"] = int(float(left)) if left not in (None, "") else None
+    print(f"  odds api: {left or '?'} credits left")
     return r.json()
+
+
+def parse_alts(ev):
+    """Hard Rock's alternate spreads and totals for one event: lists of {side, point, price}."""
+    hf, af = ev["home_team"], ev["away_team"]
+    by = {b["key"]: b for b in ev.get("bookmakers", [])}
+    for k in HARD_ROCK:
+        if k not in by:
+            continue
+        mk = {m["key"]: m.get("outcomes") or [] for m in by[k].get("markets", [])}
+        spreads = [{"side": "home" if o["name"] == hf else "away", "point": float(o["point"]), "price": o["price"]}
+                   for o in mk.get("alternate_spreads", []) if o.get("name") in (hf, af) and o.get("point") is not None]
+        totals = [{"side": o["name"].lower(), "point": float(o["point"]), "price": o["price"]}
+                  for o in mk.get("alternate_totals", []) if o.get("name") in ("Over", "Under") and o.get("point") is not None]
+        if spreads or totals:
+            return {"alt_book": k, "alt_spreads": spreads, "alt_totals": totals}
+    return {}
+
+
+def _want_alts(prev, today):
+    if ALT_ODDS == "off":
+        return False
+    if _remaining["n"] is not None and _remaining["n"] < ALT_RESERVE:
+        print(f"  alt ladders: skipped, only {_remaining['n']} credits left (reserve {ALT_RESERVE})")
+        return False
+    if ALT_ODDS == "every":
+        return True
+    return dt.datetime.now(TZ).hour >= ALT_FROM_HOUR_ET and prev.get("alt_fetched") != today
 
 
 def _market(books, key):
@@ -96,6 +139,12 @@ def main():
     except requests.RequestException as e:
         print(f"  [warn] Odds API unavailable ({e}) - keeping ESPN lines")
         return
+    prev = json.loads(ODDS_PATH.read_text()) if ODDS_PATH.exists() else {}
+    prev_alts = {(g.get("home_team"), g.get("away_team"), g.get("game_date")): g for g in prev.get("games", [])
+                 if g.get("alt_spreads") or g.get("alt_totals")}
+    today = today_et().isoformat()
+    buy_alts = _want_alts(prev, today)
+    alt_fetched = today if buy_alts else prev.get("alt_fetched")
     rows = []
     for ev in events:
         if args.period:
@@ -111,10 +160,24 @@ def main():
                             ev.setdefault("bookmakers", []).append(b)
                 except requests.HTTPError:
                     pass
-        rows.append(parse_event(ev))
+        row = parse_event(ev)
+        start_dt = dt.datetime.fromisoformat(ev["commence_time"].replace("Z", "+00:00"))
+        if buy_alts and start_dt.astimezone(TZ).date() == today_et() and start_dt > dt.datetime.now(dt.timezone.utc):
+            try:
+                row.update(parse_alts(_get(f"{API}/events/{ev['id']}/odds", key, books=",".join(HARD_ROCK),
+                                           markets="alternate_spreads,alternate_totals")))
+            except requests.HTTPError:
+                pass
+        if "alt_spreads" not in row:      # keep today's earlier ladder when this run doesn't buy one
+            old = prev_alts.get((row["home_team"], row["away_team"], row["game_date"]))
+            if old:
+                row.update({k: old[k] for k in ("alt_book", "alt_spreads", "alt_totals") if k in old})
+        rows.append(row)
     rows = [r for r in rows if r["home_team"] and r["away_team"]]
-    ODDS_PATH.write_text(json.dumps({"fetched_at": dt.datetime.now(TZ).isoformat(timespec="seconds"), "games": rows}, indent=1))
-    print(f"  saved lines for {len(rows)} games -> {ODDS_PATH.name}")
+    ODDS_PATH.write_text(json.dumps({"fetched_at": dt.datetime.now(TZ).isoformat(timespec="seconds"),
+                                     "alt_fetched": alt_fetched, "games": rows}, indent=1))
+    n_alt = sum(1 for r in rows if r.get("alt_spreads") or r.get("alt_totals"))
+    print(f"  saved lines for {len(rows)} games -> {ODDS_PATH.name} | Hard Rock alt ladders for {n_alt}")
 
 
 if __name__ == "__main__":

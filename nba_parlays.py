@@ -31,8 +31,11 @@ MODEL_WEIGHT = 0.10          # share of the game's projected margin/total that c
 LEG_MIN_PROB = 0.60          # legs board: hide legs below this
 LEG_MAX_PROB = 0.80          # suggested parlays: legs at most this likely (~-400 fair)
 AGREE_TOL = None             # e.g. 0.05: suggested legs only where the model alone is at most 5 pts less sure
-SPREAD_ALT = 12              # alternate spreads: posted spread +/- this many points, every point
-TOTAL_ALT = 18               # alternate totals: posted total +/- this many points, every point
+# Which lines a leg can use. With Hard Rock's alternate ladders (nba_odds.py, lines["alt_spreads"/"alt_totals"])
+# only the lines Hard Rock posts are used, with its prices. Without them: posted line +/- these many points,
+# kept inside what books usually post, and those legs carry no price.
+SPREAD_ALT = 10
+TOTAL_ALT = 10
 PARLAY_SIZES = (2, 3, 4)
 
 
@@ -70,33 +73,74 @@ def leg_probs(gd):
 
 
 # ------------------------------------------------------------------ legs
+def _num(x):
+    try:
+        x = float(x)
+    except (TypeError, ValueError):
+        return None
+    return None if np.isnan(x) else x
+
+
+def offered_lines(game, spread_alt=SPREAD_ALT, total_alt=TOTAL_ALT):
+    """{("Spread"|"Total", side, line): price or None} - the lines legs may use, with the book's price.
+    Hard Rock's ladder when the game has one (plus the posted lines), else a range around the posted lines."""
+    L = game.get("lines") or {}
+    sh, tl = float(game["spread_home"]), float(game["total_line"])
+    out = {("Spread", "home", sh): _num(L.get("spread_home_price")), ("Spread", "away", -sh): _num(L.get("spread_away_price")),
+           ("Total", "over", tl): _num(L.get("total_over_price")), ("Total", "under", tl): _num(L.get("total_under_price"))}
+    if L.get("alt_spreads"):
+        for o in L["alt_spreads"]:
+            out[("Spread", o["side"], float(o["point"]))] = _num(o.get("price"))
+    else:
+        for hl in {float(_half(sh) + k) for k in range(-spread_alt, spread_alt + 1)}:
+            out.setdefault(("Spread", "home", hl), None)
+            out.setdefault(("Spread", "away", -hl), None)
+    if L.get("alt_totals"):
+        for o in L["alt_totals"]:
+            out[("Total", o["side"], float(o["point"]))] = _num(o.get("price"))
+    else:
+        for ln in {float(_half(tl) + k) for k in range(-total_alt, total_alt + 1)}:
+            out.setdefault(("Total", "over", ln), None)
+            out.setdefault(("Total", "under", ln), None)
+    return out
+
+
 def game_legs(game, gd_anchor, gd_model, spread_alt=SPREAD_ALT, total_alt=TOTAL_ALT):
-    """Every leg for one game. game: dict with game_id, date, start_utc, home, away, spread_home, total_line."""
+    """Every leg for one game. game: dict with game_id, date, start_utc, home, away, spread_home, total_line and
+    optionally lines (prices, Hard Rock's alt ladders). price = the book's American price, NaN if unknown."""
     A, Mo = leg_probs(gd_anchor), leg_probs(gd_model)
     home, away = game["home"], game["away"]
+    L = game.get("lines") or {}
     base = {k: game.get(k) for k in ("game_id", "date", "start_utc", "home", "away")}
     base["matchup"] = f"{away} @ {home}"
+    sh, tl = float(game["spread_home"]), float(game["total_line"])
+    ladder = bool(L.get("alt_spreads") or L.get("alt_totals"))
     rows = []
-
-    def add(market, side, team, line, label, p, mp, alt):
+    for (market, side, line), price in sorted(offered_lines(game, spread_alt, total_alt).items(),
+                                              key=lambda x: (x[0][0], x[0][1], x[0][2])):
+        if market == "Spread":
+            team = home if side == "home" else away
+            label, f = f"{team} {line:+g}", "spread"
+            alt = line != (sh if side == "home" else -sh)
+        else:
+            team, label, f = None, f"{away}/{home} {side.title()} {line:g}", "total"
+            alt = line != tl
         rows.append({**base, "market": market, "side": side, "team": team, "line": line, "label": label,
-                     "p": p, "model_p": mp, "alt": alt})
-
-    sh = float(game["spread_home"])
-    for hl in sorted({sh} | {float(_half(sh) + k) for k in range(-spread_alt, spread_alt + 1)}):
-        add("Spread", "home", home, hl, f"{home} {hl:+g}", A["spread"]("home", hl), Mo["spread"]("home", hl),
-            hl != sh)
-        add("Spread", "away", away, -hl, f"{away} {-hl:+g}", A["spread"]("away", -hl), Mo["spread"]("away", -hl),
-            hl != sh)
-    tl = float(game["total_line"])
-    for ln in sorted({tl} | {float(_half(tl) + k) for k in range(-total_alt, total_alt + 1)}):
-        add("Total", "over", None, ln, f"{away}/{home} Over {ln:g}", A["total"]("over", ln),
-            Mo["total"]("over", ln), ln != tl)
-        add("Total", "under", None, ln, f"{away}/{home} Under {ln:g}", A["total"]("under", ln),
-            Mo["total"]("under", ln), ln != tl)
+                     "p": A[f](side, line), "model_p": Mo[f](side, line), "alt": alt,
+                     "price": price if price is not None else np.nan, "hard_rock_ladder": ladder})
     for side, team in (("home", home), ("away", away)):
-        add("Moneyline", side, team, None, f"{team} ML", A["ml"](side), Mo["ml"](side), False)
+        price = _num(L.get(f"ml_{side}"))
+        rows.append({**base, "market": "Moneyline", "side": side, "team": team, "line": None, "label": f"{team} ML",
+                     "p": A["ml"](side), "model_p": Mo["ml"](side), "alt": False,
+                     "price": price if price is not None else np.nan, "hard_rock_ladder": ladder})
     return pd.DataFrame(rows)
+
+
+def to_decimal(us):
+    us = _num(us)
+    if us is None or abs(us) < 100:
+        return np.nan
+    return 1 + (us / 100 if us > 0 else 100 / -us)
 
 
 def slate_board(pred, slate=None, now=None, weight=MODEL_WEIGHT):
@@ -117,7 +161,7 @@ def slate_board(pred, slate=None, now=None, weight=MODEL_WEIGHT):
             continue
         ga = anchored_dist(pred.art, r, L["spread_home"], L["total_line"], weight)
         game = {"game_id": str(g["game_id"]), "date": g["date"], "start_utc": g.get("start_utc"), "home": g["home"],
-                "away": g["away"], "spread_home": L["spread_home"], "total_line": L["total_line"]}
+                "away": g["away"], "spread_home": L["spread_home"], "total_line": L["total_line"], "lines": L}
         frames.append(game_legs(game, ga, model_dist(pred.art, r)))
     return pd.concat(frames, ignore_index=True) if frames else pd.DataFrame()
 
@@ -138,6 +182,9 @@ def best_legs(board, max_p=LEG_MAX_PROB, agree_tol=AGREE_TOL):
     if board.empty:
         return board
     c = board[board["p"] <= max_p]
+    if "hard_rock_ladder" in c and c["hard_rock_ladder"].any():
+        # once Hard Rock's ladder is loaded, games without one only use their posted lines and moneylines
+        c = c[c["hard_rock_ladder"] | ~c["alt"]]
     if agree_tol is not None:
         c = c[c["model_p"] >= c["p"] - agree_tol]
     return (c.sort_values(["p", "model_p"], ascending=False).drop_duplicates("game_id")
@@ -193,12 +240,15 @@ def parlay_rows(sugg, logged_at=None):
     for date, by_size in sugg.items():
         for k, legs in by_size.items():
             pp = float(np.prod(legs["p"].values))
+            decs = [to_decimal(x) for x in legs.get("price", pd.Series(np.nan, index=legs.index))]
+            book_dec = float(np.prod(decs)) if decs and not any(np.isnan(decs)) else np.nan
             for i, (_, l) in enumerate(legs.iterrows(), 1):
                 rows.append({"parlay_id": f"{date}|{k}", "date": date, "n_legs": k, "leg_no": i,
                              "game_id": str(l["game_id"]), "start_utc": l["start_utc"], "matchup": l["matchup"],
                              "market": l["market"], "side": l["side"], "team": l["team"], "line": l["line"],
                              "label": l["label"], "p": float(l["p"]), "model_p": float(l["model_p"]),
                              "p_parlay": pp, "fair_parlay_dec": 1 / pp if pp > 0 else np.nan,
+                             "price": l.get("price", np.nan), "book_parlay_dec": book_dec,
                              "leg_status": "pending", "status": "pending", "logged_at": logged_at})
     return pd.DataFrame(rows)
 

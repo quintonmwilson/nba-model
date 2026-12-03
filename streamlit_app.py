@@ -304,15 +304,22 @@ with tab_sel:
         for c, (pid, legs) in zip(pcols, todays.groupby("parlay_id", sort=False)):
             legs = legs.sort_values("leg_no")
             pp = float(legs["p_parlay"].iloc[0])
+            bdec = legs["book_parlay_dec"].iloc[0] if "book_parlay_dec" in legs else np.nan
             rows_html = "".join(
-                f'<div style="margin-top:7px"><b>{l["label"]}</b> <span class="muted">· {pct(l["p"])}</span><br>'
+                f'<div style="margin-top:7px"><b>{l["label"]}</b> <span class="muted">· {pct(l["p"])}'
+                f'{" · " + price_txt(l["price"]) if "price" in l and pd.notna(l["price"]) else ""}</span><br>'
                 f'<span class="muted">{l["matchup"]} · {tip(l["start_utc"])}</span></div>' for _, l in legs.iterrows())
+            book_html = ""
+            if pd.notna(bdec) and bdec > 1:
+                ev_b = pp * bdec - 1
+                book_html = (f'<div class="muted" style="margin-top:4px">Hard Rock ≈ <b>{american(1 / bdec)}</b> '
+                             f'(legs multiplied) · {"🟢" if ev_b > 0 else "🔴"} EV {100 * ev_b:+.1f}%</div>')
             c.markdown(f"""
             <div class="card">
               <div class="head"><span class="chip mk">{len(legs)}-leg parlay</span>
                 <span class="chip">fair {american(pp)}</span></div>
               <div class="sel">{pct(pp)} to hit</div>
-              <div class="muted">fair payout {1 / pp:.2f}× stake</div>
+              <div class="muted">fair payout {1 / pp:.2f}× stake</div>{book_html}
               {rows_html}
             </div>""", unsafe_allow_html=True)
             offered = c.number_input("Hard Rock odds", value=None, step=5, placeholder="e.g. +150",
@@ -341,7 +348,13 @@ with tab_sel:
         shown = pd.DataFrame({"Day": pd.to_datetime(v["date"]).dt.strftime("%a"), "Game": v["matchup"],
                               "Leg": v["label"], "Type": np.where(v["alt"], v["market"] + " (alt)", v["market"]),
                               "Win %": v["p"], "Fair odds": v["p"].map(american),
+                              "Hard Rock": v["price"].map(price_txt) if "price" in v else "—",
                               "Model alone": v["model_p"]})
+        no_ladder = sorted(v.loc[~v["hard_rock_ladder"], "matchup"].unique()) if "hard_rock_ladder" in v else []
+        if no_ladder:
+            st.caption(f"⚠ Hard Rock's alternate lines aren't loaded for {', '.join(no_ladder)}: those games show "
+                       f"lines within ±{npl.SPREAD_ALT} pts of the posted spread and ±{npl.TOTAL_ALT} of the total, "
+                       "and some may not be offered.")
         st.caption("Tick legs to combine them. Legs from the same game are priced together on that game's score grid "
                    "(an alt spread and the Over aren't independent).")
         ev_ = st.dataframe(shown, hide_index=True, width="stretch", height=380, on_select="rerun",
@@ -358,7 +371,13 @@ with tab_sel:
             m1.metric(f"{len(picked)}-leg win chance", pct(pp),
                       delta=(f"{100 * (pp - naive):+.1f} pts vs independent" if abs(pp - naive) > 0.002 else None),
                       delta_color="off")
-            m2.metric("Fair odds", american(pp), help=f"Fair payout {1 / pp:.2f}× stake" if pp > 0 else None)
+            decs = [npl.to_decimal(x) for x in picked["price"]] if "price" in picked else [np.nan]
+            if len(multi) == len(picked) and not any(np.isnan(decs)):
+                bd = float(np.prod(decs))
+                m2.metric("Fair odds", american(pp), delta=f"Hard Rock ≈ {american(1 / bd)}", delta_color="off",
+                          help="Hard Rock estimate = the legs' prices multiplied (different games)")
+            else:
+                m2.metric("Fair odds", american(pp), help=f"Fair payout {1 / pp:.2f}× stake" if pp > 0 else None)
             offered = m3.number_input("Book odds", value=None, step=5, placeholder="e.g. +250", key="own_odds")
             if offered and abs(offered) >= 100:
                 dec = 1 + (offered / 100 if offered > 0 else 100 / -offered)

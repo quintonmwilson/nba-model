@@ -796,7 +796,7 @@ def _lines_for(g, odds_rows):
     lines["book"] = g.get("odds_provider")
     o = odds_rows.get((g["home_team"], g["away_team"], g["game_date"]))
     if o:
-        for k in keys + ["book"]:
+        for k in keys + ["book", "alt_book", "alt_spreads", "alt_totals"]:   # alt_*: Hard Rock's alternate ladders
             if o.get(k) is not None:
                 lines[k] = o[k]
     return lines

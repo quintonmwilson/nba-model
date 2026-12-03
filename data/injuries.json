@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-03T07:00:57-05:00",
- "official_report": "2026-12-03T07:00:00-05:00",
+ "fetched_at": "2026-12-03T12:00:56-05:00",
+ "official_report": "2026-12-03T12:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -388,6 +388,18 @@
   },
   {
    "team": "IND",
+   "player_id": "4592829",
+   "name": "Quenton Jackson",
+   "espn_status": "Day-To-Day",
+   "detail": "Leg Foot",
+   "return_date": "2026-12-07",
+   "comment": "Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Leg Foot"
+  },
+  {
+   "team": "IND",
    "player_id": "2530530",
    "name": "T.J. McConnell",
    "espn_status": "Day-To-Day",
@@ -397,18 +409,6 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Leg Hamstring"
-  },
-  {
-   "team": "IND",
-   "player_id": "4592829",
-   "name": "Quenton Jackson",
-   "espn_status": "Day-To-Day",
-   "detail": "Leg Foot",
-   "return_date": "2026-12-02",
-   "comment": "Jackson (foot) is questionable to return to Wednesday's game against Atlanta.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Leg Foot"
   },
   {
    "team": "IND",
@@ -448,6 +448,18 @@
   },
   {
    "team": "LAC",
+   "player_id": "4396907",
+   "name": "Darius Garland",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Groin Groin",
+   "return_date": "2026-12-06",
+   "comment": "Garland did not return to Wednesday's 124-122 loss to Minnesota due to right groin soreness, finishing with eight points, three rebounds and eight assists in 20 minutes.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Groin Groin"
+  },
+  {
+   "team": "LAC",
    "player_id": "3913176",
    "name": "Brandon Ingram",
    "espn_status": "Day-To-Day",
@@ -469,18 +481,6 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Leg Hamstring"
-  },
-  {
-   "team": "LAC",
-   "player_id": "4396907",
-   "name": "Darius Garland",
-   "espn_status": "Day-To-Day",
-   "detail": "Right Groin Groin",
-   "return_date": "2026-12-02",
-   "comment": "Garland (groin) is questionable to return to Wednesday's game against Minnesota, Ohm Youngmisuk of ESPN.com reports.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Right Groin Groin"
   },
   {
    "team": "LAC",
@@ -597,7 +597,7 @@
    "espn_status": "Out",
    "detail": "Other Coach's Decision",
    "return_date": "2026-12-06",
-   "comment": "Jakucionis (ankle) is starting the Wisconsin Herd's game against the Cleveland Charge on Wednesday.",
+   "comment": "Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Wednesday.",
    "status": "Out",
    "official_status": null,
    "reason": "Other Coach's Decision"
@@ -608,7 +608,7 @@
    "name": "Cormac Ryan",
    "espn_status": "Day-To-Day",
    "detail": "Left Leg Ankle",
-   "return_date": "2026-12-02",
+   "return_date": "2026-12-05",
    "comment": "Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls.",
    "status": "Day-To-Day",
    "official_status": null,
@@ -800,7 +800,7 @@
    "name": "Jaylin Williams",
    "espn_status": "Out",
    "detail": "Torso Back",
-   "return_date": "2026-12-09",
+   "return_date": "2026-12-10",
    "comment": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
    "status": "Out",
    "official_status": null,

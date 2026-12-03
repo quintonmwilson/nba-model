@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-03T18:15:46-05:00",
- "official_report": "2026-12-03T18:15:00-05:00",
+ "fetched_at": "2026-12-03T18:37:18-05:00",
+ "official_report": "2026-12-03T18:30:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -1024,15 +1024,15 @@
   },
   {
    "team": "SA",
-   "player_id": "4845367",
-   "name": "Stephon Castle",
-   "espn_status": "Day-To-Day",
-   "detail": "Right Torso Hip",
-   "return_date": "2026-12-04",
-   "comment": "Castle (hip) is listed as out for Wednesday's game against the Raptors.",
-   "status": "Day-To-Day",
+   "player_id": "5101845",
+   "name": "Jayden Quaintance",
+   "espn_status": "Out",
+   "detail": "Right Leg Knee",
+   "return_date": "2026-12-13",
+   "comment": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
+   "status": "Out",
    "official_status": null,
-   "reason": "Right Torso Hip"
+   "reason": "Right Leg Knee"
   },
   {
    "team": "SA",
@@ -1040,23 +1040,11 @@
    "name": "Tobias Harris",
    "espn_status": "Out",
    "detail": "Left Leg Calf",
-   "return_date": "2026-12-04",
-   "comment": "Head coach Mitch Johnson said Sunday that Harris (calf) has been ramping up with live reps, and the coach expects him to return to game action \"soon,\" NBA reporter Matthew Tynan reports.",
+   "return_date": "2026-12-13",
+   "comment": "Harris (calf) is out for Friday's game against the Mavericks.",
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Calf"
-  },
-  {
-   "team": "SA",
-   "player_id": "5101845",
-   "name": "Jayden Quaintance",
-   "espn_status": "Out",
-   "detail": "Right Leg Knee",
-   "return_date": "2026-12-04",
-   "comment": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Knee"
   },
   {
    "team": "TOR",

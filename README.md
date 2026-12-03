@@ -3,7 +3,7 @@
 Same design as the NHL predictor: a local (or scheduled) `refresh.py` fetches data, retrains, and writes one small model file plus logs. The Streamlit app reads only those files — no API calls — so it loads fast on phone and desktop.
 
 **Markets:** full-game total · team totals · 1H total · 2H total · spread · moneyline (plus alt spreads) · **2H total and 2H spread at halftime**.
-**App tabs:** 🎯 Selections · 📅 Today's Slate · 🧮 Game Markets (enter your odds → edge, EV, ¼ Kelly) · ⏱ Halftime · 📈 Track Record · 📊 Model.
+**App tabs:** 🎲 Parlay Picks · 📅 Today's Slate · 🧮 Game Markets (enter your odds → edge, EV, ¼ Kelly) · ⏱ Halftime · 📈 Track Record · 📊 Model.
 
 ## How it maps to the NHL version
 
@@ -33,6 +33,7 @@ Only **regular season, play-in and playoff** games count. **Preseason** (ESPN se
 - **Recency half-life**, **season carryover** and a **ridge prior worth N games of league-average play**: ratings regress toward average when there's little current-season data, never toward a reference team.
 - **Regulation target + real overtime.** A tie after 48 minutes is settled with the league's actual OT scoring, so totals, team totals, spread and moneyline all come from one joint final-score grid with correct push probabilities.
 - **Margin calibration.** Normal margins under-predict regulation ties and close-game margins; the grid is re-weighted by |margin| with factors fitted to out-of-sample games (same idea as your NHL margin/total weights).
+- **Scoring level.** The ratings lean on last season and lag when league scoring moves, so the projected total gets a correction: the recency-weighted average miss on this season's out-of-sample games (10-day half-life, shrunk by 30 games), split evenly between the teams. `LEVEL_HALF_LIFE` / `LEVEL_PRIOR_GAMES` in `nba_model.py`.
 - **Uncertainty from out-of-sample errors only.** Score spreads (SDs) are measured on the last year of walk-forward predictions, refit every 14 days.
 - **1H / 2H:** 1H from its own ratings; 2H = full game − 1H, including OT (how books grade it).
 
@@ -66,9 +67,40 @@ Works like the NHL "usual goalie mix", except it's automatic and only shows what
 - **In the app:** slate cards get one line, e.g. `🩹 Injury adj: BOS −4.2 · Tatum out · Holiday Q (55% plays)`, naming only players worth ≥ 0.5 pts. Game Markets has an Auto / Plays / Sits switch for each of those players, and everything recalculates. A selection that only clears the edge threshold in one outcome of a questionable player says **⚠ depends on Holiday sitting**.
 - **Backtest:** "with known availability" re-scores the backtest using who actually played, with effects fitted on the other test season. It's the ceiling for what injury news is worth.
 
-## Selections
+## Parlay picks
 
-For every slate game with a posted line, each market's sides are priced with the posted odds (−110 when a spread/total has no price). The book's margin is removed (no-vig), pushes are excluded from the model's win chance, and a side is selected when **edge ≥ 4 pts (5 for team totals and halves), EV > 0 and edge < 25 pts** (bigger "edges" are almost always stale lines or injury news). Stars: ★ 4+, ★★ 7+, ★★★ 10+ pts. Each card shows ¼ Kelly. Picks stay live until tip-off, then lock and are graded at the stored price.
+The main tab. Built for parlays: every leg gets a win chance you can trust, and the app suggests the most likely
+2-, 3- and 4-leg parlays each day (`nba_parlays.py`).
+
+- **Leg probabilities are market-anchored.** Each game's final-score distribution is centred on the posted spread and
+  total, nudged 10 % toward the model (`MODEL_WEIGHT`), with the model's out-of-sample score spreads and real overtime.
+  Moneylines, posted lines and alternate spreads (±12 pts) and totals (±18 pts) are all read off it. On the 322 logged
+  games of 2026-27 legs rated 60 / 70 / 80 % won 61 / 72 / 80 %. The model alone was less accurate than the line,
+  so it gets a small weight; raise it once the market gate (below) shows it beating the line.
+- **Suggested parlays:** one leg per game (different games are close to independent), the most likely leg in each game
+  up to `LEG_MAX_PROB` (80 %, about −400 fair; deeper alternates pay almost nothing), then the most likely legs across
+  the day. The 2-, 3- and 4-leg parlays share their top legs. Small slates may only get a 2- or 3-leg parlay.
+  The **Leg strength** slider explores other caps (not tracked). Backtest, 2026-27 (37–42 nights each):
+  2 legs expected 64 % / hit 74 %, 3 legs 51 % / 55 %, 4 legs 41 % / 41 %. Letting the model choose among
+  near-equal legs did worse, so it doesn't (`AGREE_TOL = None`).
+- **Build your own:** filter the legs board, tick legs, get the combined win chance and fair odds. Legs from the
+  same game are priced together on that game's score grid. Type the book's parlay price to see if it beats fair.
+- **Logged and graded** in `model/parlays.csv` (one row per leg). A parlay is graded **win or fail** only: any
+  losing leg fails it; a pushed leg doesn't, so a push with the rest winning is a win. Suggestions are replaced on each refresh until a
+  leg's game tips, then locked. **Track Record** shows hit % vs expected hit % and whether the leg probabilities
+  held up. Payouts aren't graded, since the book's parlay price isn't logged.
+- `python backtest_parlays.py` replays legs and parlays on every settled logged game.
+
+## Selections (single bets)
+
+Now a collapsed section under Parlay Picks; halftime selections show there too.
+
+
+For every slate game with a posted line, each market's sides are priced with the posted odds (−110 when a spread/total has no price). The book's margin is removed (no-vig), pushes are excluded, and the model's win chance is **blended with the market** (50/50; moneylines 25/75), because the line has been more accurate than the model. A side is selected when the **blended edge ≥ 4 pts (5 for team totals and halves), EV > 0 and edge < 12.5 pts** (bigger "edges" are almost always stale lines or injury news). Stars: ★ 4+, ★★ 6+, ★★★ 8+ pts. Each card shows ¼ Kelly. Picks stay live until tip-off, then lock and are graded at the stored price.
+
+**Market gate.** A pre-game market only produces selections while the model beats the posted line on its last 300 out-of-sample games (MAE for totals and spread, Brier for moneyline; at least 150 games with lines). Team totals and halves follow Total. The log line `market gate: …` after each retrain and a note on the 🎯 Selections tab show which are paused; Game Markets still prices everything. Turn it off with `USE_MARKET_GATE = False` in `nba_picks.py`. Halftime selections aren't gated.
+
+`python backtest_logged.py` replays every settled logged game under the old rules and each change (level fix, thresholds, gate).
 
 ### Correlated exposure
 

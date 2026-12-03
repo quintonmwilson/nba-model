@@ -74,6 +74,17 @@ LO, HI = 40, 220             # regulation points grid per team
 MARGIN_BUCKETS = 16          # |regulation margin| 0..14, 15+
 CALIBRATION_DAYS = 365       # out-of-sample window used for score spread + margin weights
 REFIT_DAYS = 14
+# Scoring level. The ratings lean on last season (carryover) and a 90-day half-life, so when league scoring
+# moves the projected TOTAL lags it (2026-27: ~3 pts too high through November, ~6 too low in Oct 2025).
+# Fix: add the recency-weighted mean of this season's out-of-sample misses, shrunk toward 0 by
+# LEVEL_PRIOR_GAMES pseudo-games. Chosen on 2025-26 + 2026-27 walk-forward games (best total MAE).
+LEVEL_HALF_LIFE = 10         # days
+LEVEL_PRIOR_GAMES = 30
+# Market gate: a market only produces selections when, over its last GATE_GAMES out-of-sample games with a
+# posted line, the model's error beats the line's (MAE for totals/spread, Brier for moneyline) by GATE_MARGIN.
+GATE_GAMES = 300
+GATE_MIN_GAMES = 150         # fewer games with lines than this -> closed (not enough evidence)
+GATE_MARGIN = 0.0
 
 
 # ======================================================================================
@@ -537,6 +548,73 @@ def calibrate(r, as_of=None, half_life=DEFAULT_HALF_LIFE):
     return sig, mw
 
 
+def level_correction(r, as_of, half_life=LEVEL_HALF_LIFE, prior_games=LEVEL_PRIOR_GAMES):
+    """Points to add to the projected regulation total as of `as_of`, from this season's regular-season
+    out-of-sample misses strictly before that date (never looks ahead)."""
+    as_of = pd.Timestamp(as_of)
+    out = {"total": 0.0, "n": 0, "half_life": half_life, "prior_games": prior_games}
+    if r is None or len(r) == 0:
+        return out
+    cur = r[(r["season"].astype(int) == season_of(as_of)) & (r["game_type"].astype(int) == 2)
+            & (r["game_date"] < as_of)]
+    if cur.empty:
+        return out
+    w = 0.5 ** ((as_of - cur["game_date"]).dt.days / half_life)
+    out.update(total=float((w * (cur["act_tot_reg"] - cur["mu_tot"])).sum() / (w.sum() + prior_games)),
+               n=int(len(cur)))
+    return out
+
+
+def with_level(r, **kw):
+    """Copy of out-of-sample projections with each game's level correction (as known the day it was played)."""
+    r = r.copy()
+    adj = {d: level_correction(r, d, **kw)["total"] for d in r["game_date"].unique()}
+    r["level"] = r["game_date"].map(adj).astype(float)
+    return r
+
+
+# Markets without their own line history follow the closest market that has one.
+GATE_FOLLOWS = {"Team Total": "Total", "1H Total": "Total", "2H Total": "Total"}
+
+
+def market_gate(r, as_of, sig, mw, home_ot_win, ot_extra, n=GATE_GAMES, min_n=GATE_MIN_GAMES, margin=GATE_MARGIN):
+    """Does the model beat the posted line, per market, on its last `n` out-of-sample games before as_of?
+    `r` needs a `level` column (with_level). ot_extra = average OT points per game (regulation -> final)."""
+    as_of = pd.Timestamp(as_of)
+    gate = {}
+    if r is None or len(r) == 0:
+        r = pd.DataFrame(columns=["game_date"])
+    r = r[r["game_date"] < as_of].sort_values("game_date")
+
+    def entry(model_err, line_err, metric):
+        k = int(len(model_err))
+        e = {"n": k, "metric": metric, "model": float(model_err.mean()) if k else None,
+             "line": float(line_err.mean()) if k else None}
+        e["open"] = bool(k >= min_n and e["model"] < e["line"] - margin)
+        return e
+
+    t = r.dropna(subset=["total_line"]).tail(n) if "total_line" in r else r.iloc[:0]
+    act = t["home_score"] + t["away_score"] if len(t) else pd.Series(dtype=float)
+    gate["Total"] = entry((t.get("mu_tot", 0) + t.get("level", 0) + ot_extra - act).abs(),
+                          (t.get("total_line", 0) - act).abs(), "MAE")
+    s = r.dropna(subset=["spread_home"]).tail(n) if "spread_home" in r else r.iloc[:0]
+    m = s["home_score"] - s["away_score"] if len(s) else pd.Series(dtype=float)
+    gate["Spread"] = entry((s.get("mu_m", 0) - m).abs(), (-s.get("spread_home", 0) - m).abs(), "MAE")
+    ml = r.dropna(subset=["ml_home", "ml_away"]).tail(n) if "ml_home" in r else r.iloc[:0]
+    if len(ml):
+        imp = lambda us: np.where(us > 0, 100 / (us + 100), -us / (-us + 100))  # noqa: E731
+        ih, ia = imp(ml["ml_home"].astype(float).values), imp(ml["ml_away"].astype(float).values)
+        book = ih / (ih + ia)
+        y = (ml["home_score"] > ml["away_score"]).astype(float).values
+        pm = p_home_win_fast(ml["mu_m"].values, sig["margin_reg"], mw, home_ot_win)
+        gate["Moneyline"] = entry(pd.Series((pm - y) ** 2), pd.Series((book - y) ** 2), "Brier")
+    else:
+        gate["Moneyline"] = entry(pd.Series(dtype=float), pd.Series(dtype=float), "Brier")
+    for mtype, src in GATE_FOLLOWS.items():
+        gate[mtype] = {**gate[src], "follows": src}
+    return gate
+
+
 HALFTIME_MIN_GAMES = 300
 
 
@@ -783,6 +861,15 @@ def train_artifact(data_dir=DATA_DIR, half_life_days=DEFAULT_HALF_LIFE, prior_ga
     log("sd: " + " | ".join(f"{k} {v:.1f}" for k, v in sig.items()) + f"  ({len(r):,} out-of-sample games)")
     if mw:
         log("margin weights |m| 0..15+: " + ", ".join(f"{x:.2f}" for x in mw))
+    level = level_correction(r, as_of)
+    log(f"scoring level: {level['total']:+.2f} pts on the projected total "
+        f"({level['n']} games this season, half-life {LEVEL_HALF_LIFE}d, prior {LEVEL_PRIOR_GAMES} games)")
+    gate = market_gate(with_level(r) if len(r) else r, as_of, sig, mw, D["home_ot_win"],
+                       D["ot_rate"] * D["ot_mean_total"])
+    log("market gate: " + " | ".join(
+        f"{k} {'OPEN' if v['open'] else 'closed'} ({v['metric']} model {v['model'] if v['model'] is None else round(v['model'], 3)}"
+        f" vs line {v['line'] if v['line'] is None else round(v['line'], 3)}, {v['n']} games)"
+        for k, v in gate.items() if "follows" not in v))
     halftime = fit_halftime(r if len(r) else None, sig)
     ct, cm = halftime["total"]["coef"], halftime["margin"]["coef"]
     log(f"halftime: 2H total {ct[1]:+.2f} x 1H surprise {ct[2]:+.2f} x |1H margin| (sd {halftime['total']['sd']:.1f}) | "
@@ -829,7 +916,7 @@ def train_artifact(data_dir=DATA_DIR, half_life_days=DEFAULT_HALF_LIFE, prior_ga
         "ot_pmf": D["ot_pmf"], "home_ot_win": D["home_ot_win"], "ot_rate": D["ot_rate"],
         "ot_mean_total": D["ot_mean_total"], "last_played": last_played,
         "slate": build_slate(upcoming, last_played, odds_rows, fin),
-        "availability": availability, "halftime": halftime,
+        "availability": availability, "halftime": halftime, "level": level, "market_gate": gate,
     }
     return _clean(art)
 
@@ -893,6 +980,12 @@ class Predictor:
             for f in TRAVEL_FEATS:
                 g[f"{side}_{f}"] = float(((travel or {}).get(side) or {}).get(f, 0.0))
         e = project(self.betas, self.teams, g, self.box_on).iloc[0].copy()
+        lv = float((self.art.get("level") or {}).get("total", 0.0))
+        if lv:   # scoring-level correction, split evenly; 1st half keeps its share of each team's points
+            for side in ("h", "a"):
+                base = e[f"mu_{side}"]
+                e[f"mu_{side}"] = base + lv / 2
+                e[f"h1_{side}"] = e[f"h1_{side}"] * (base + lv / 2) / base
         if use_av and self.av.get("on"):
             mh = nav.team_lost_value(self.roster(home), overrides)
             ma = nav.team_lost_value(self.roster(away), overrides)

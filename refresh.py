@@ -29,6 +29,7 @@ ROOT = Path(__file__).resolve().parent
 ARTIFACT = ROOT / "model" / "model_artifact.json"
 PRED_LOG = ROOT / "model" / "prediction_log.csv"
 PICKS_LOG = ROOT / "model" / "picks.csv"
+PARLAYS_LOG = ROOT / "model" / "parlays.csv"
 VOLATILE_META = {"fitted_at", "as_of", "odds_fetched_at"}
 PUBLISH = ["model", "data/games.parquet", "data/game_team_box.parquet", "data/game_players.parquet",
            "data/upcoming.json", "data/odds.json", "data/injuries.json", "data/injury_snapshots.parquet"]
@@ -171,6 +172,18 @@ def update_logs(art):
         done = picks[picks["status"].isin(["W", "L", "P"])]
         print(f"  selections: {len(fresh)} open today | record {(done['status'] == 'W').sum()}-"
               f"{(done['status'] == 'L').sum()}-{(done['status'] == 'P').sum()}, {done['profit'].sum():+.2f} units")
+
+    # ---- parlay suggestions: replace ones whose games haven't started, grade finished ones ----
+    import nba_parlays as npl
+    board = npl.slate_board(pred)
+    new_parlays = npl.parlay_rows(npl.suggest(board)) if not board.empty else pd.DataFrame()
+    parlays = npl.merge_parlays(_read(PARLAYS_LOG), new_parlays)
+    if parlays is not None and not parlays.empty:
+        parlays = npl.grade_parlays(parlays, fin)
+        parlays.to_csv(PARLAYS_LOG, index=False)
+        done = parlays[parlays["status"].isin(["W", "L", "P"])].drop_duplicates("parlay_id")
+        print(f"  parlays: {new_parlays['parlay_id'].nunique() if not new_parlays.empty else 0} suggested | "
+              f"record {(done['status'] == 'W').sum()}-{(done['status'] == 'L').sum()}")
 
 
 def backtest_summary(**kw):

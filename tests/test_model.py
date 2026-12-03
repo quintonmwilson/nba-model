@@ -141,8 +141,12 @@ def test_availability_recovers_absence_effects(tmp_path):
     assert wa["win_brier"] < wa["baseline_same_games"]["win_brier"]
 
 
-def test_depends_on_flag(tmp_path):
+def test_depends_on_flag(tmp_path, monkeypatch):
+    import nba_picks
     from nba_picks import select
+    # this checks the depends-on logic, not the thresholds or the gate: keep the edge it was built around
+    monkeypatch.setitem(nba_picks.MIN_EDGE, "Spread", 0.02)
+    monkeypatch.setattr(nba_picks, "USE_MARKET_GATE", False)
     make_league(tmp_path)
     inj = {"fetched_at": "t", "rosters": {}, "players": [
         {"team": "BOS", "player_id": "BOS0", "name": "BOS Player0", "status": "Questionable"}]}

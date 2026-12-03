@@ -2,7 +2,7 @@
 streamlit_app.py - NBA game predictor
 
 Reads only files in model/ (written by refresh.py and nba_live.py): model_artifact.json,
-prediction_log.csv, picks.csv, live.json, halftime_log.csv, live_picks.csv.
+prediction_log.csv, picks.csv, live.json, halftime_log.csv, live_picks.csv, parlays.csv.
 No raw data, no API calls.  Run locally:  streamlit run streamlit_app.py
 """
 
@@ -20,6 +20,7 @@ import requests
 import streamlit as st
 
 from nba_availability import player_impacts
+import nba_parlays as npl
 from nba_model import TRAVEL_SHOW, Predictor, load_artifact
 from nba_picks import MAX_GAME_EXPOSURE, game_lines_args, halftime_rows, market_rows, price, size_together
 
@@ -29,7 +30,7 @@ LOCAL_MODEL_DIR = ROOT / "model"
 # fetches model/ straight from GitHub. Local runs: set NBA_MODEL_SOURCE=local to read your own files.
 RAW_BASE = "https://raw.githubusercontent.com/quintonmwilson/nba-model/main/model/"
 MODEL_FILES = ["model_artifact.json", "prediction_log.csv", "picks.csv", "live.json",
-               "halftime_log.csv", "live_picks.csv"]
+               "halftime_log.csv", "live_picks.csv", "parlays.csv"]
 SYNC_TTL = 120          # seconds between GitHub checks (raw.githubusercontent.com itself caches ~5 min)
 USE_REMOTE = os.environ.get("NBA_MODEL_SOURCE", "github").lower() != "local"
 MODEL_DIR = Path(tempfile.gettempdir()) / "nba_model_synced" if USE_REMOTE else LOCAL_MODEL_DIR
@@ -68,6 +69,7 @@ PICKS_PATH = MODEL_DIR / "picks.csv"
 LIVE_PATH = MODEL_DIR / "live.json"
 HT_LOG_PATH = MODEL_DIR / "halftime_log.csv"
 LIVE_PICKS_PATH = MODEL_DIR / "live_picks.csv"
+PARLAYS_PATH = MODEL_DIR / "parlays.csv"
 CUSTOM = "Custom matchup"
 EARLY_GP = 10
 MARKETS = ["Spread", "Moneyline", "Total", "Team Total", "1H Total", "2H Total", "Live 2H Total", "Live 2H Spread"]
@@ -130,6 +132,29 @@ def slate_predictions(mtime: float) -> list[dict]:
             continue
         out.append({"g": g, "r": r})
     return out
+
+
+def now_bucket():
+    """Changes every 10 minutes, so the legs board drops games as they tip off."""
+    return int(datetime.now().timestamp() // 600)
+
+
+@st.cache_data(show_spinner=False)
+def leg_board(mtime: float, bucket: int) -> pd.DataFrame:
+    return npl.slate_board(get_predictor(mtime))
+
+
+@st.cache_resource(show_spinner=False)
+def game_dist(mtime: float, game_id: str):
+    """Market-anchored score grid for one slate game (same-game legs in Build your own)."""
+    pred = get_predictor(mtime)
+    for g in pred.slate:
+        L = g.get("lines") or {}
+        if str(g["game_id"]) == str(game_id) and L.get("spread_home") is not None and L.get("total_line") is not None:
+            r = pred.predict_game(g["home"], g["away"], g.get("home_b2b", False), g.get("away_b2b", False),
+                                  g.get("neutral", False), **game_lines_args(L), travel=g.get("travel"))
+            return npl.anchored_dist(pred.art, r, L["spread_home"], L["total_line"])
+    return None
 
 
 @st.cache_data(show_spinner=False)
@@ -233,6 +258,9 @@ slate = slate_predictions(mtime)
 picks = pd.concat([csv_or_empty(PICKS_PATH), csv_or_empty(LIVE_PICKS_PATH)], ignore_index=True)
 plog = csv_or_empty(LOG_PATH)
 htlog = csv_or_empty(HT_LOG_PATH)
+parlays = csv_or_empty(PARLAYS_PATH)
+if not parlays.empty:
+    parlays["parlay_id"] = parlays["parlay_id"].astype(str)
 live = get_json(str(LIVE_PATH), LIVE_PATH.stat().st_mtime) if LIVE_PATH.exists() else {"games": {}}
 
 st.title("🏀 NBA Game Predictor")
@@ -245,67 +273,179 @@ st.caption(f"Model trained through **{meta['trained_through']}** · {meta['n_gam
            f"box scores **{'ON' if meta['box_on'] else 'OFF'}**{inj_note}{odds_note}")
 
 tab_sel, tab_slate, tab_game, tab_half, tab_track, tab_model = st.tabs(
-    ["🎯 Selections", "📅 Today's Slate", "🧮 Game Markets", "⏱ Halftime", "📈 Track Record", "📊 Model"])
+    ["🎲 Parlay Picks", "📅 Today's Slate", "🧮 Game Markets", "⏱ Halftime", "📈 Track Record", "📊 Model"])
 
-# ================================================================== Selections
+# ================================================================== Parlay picks
 with tab_sel:
-    view = st.segmented_control("View", ["Open", "Recent results"], default="Open", label_visibility="collapsed")
-    c1, c2 = st.columns([3, 2])
-    chosen = c1.pills("Markets", MARKETS, selection_mode="multi", default=MARKETS, label_visibility="collapsed")
-    min_stars = c2.select_slider("Minimum confidence", [1, 2, 3], 1, format_func=lambda s: "★" * s)
-    if picks.empty:
-        st.info("No selections yet. They're written by refresh.py when the slate has games with posted lines.")
+    board = leg_board(mtime, now_bucket())
+    st.markdown("#### 🎲 Today's parlays")
+    st.caption("Each leg's win chance is read off a score distribution centred on the posted line (the model "
+               f"adds {npl.MODEL_WEIGHT:.0%}), so a 75% leg should win about 75% of the time. Suggested parlays take "
+               "the most likely leg in each game, one leg per game, capped so legs still pay something.")
+    cap = st.select_slider("Leg strength", options=[0.65, 0.70, 0.75, 0.80, 0.85], value=npl.LEG_MAX_PROB,
+                           format_func=lambda x: f"legs up to {x:.0%}",
+                           help="Higher = safer legs, shorter odds. The tracked parlays use "
+                                f"{npl.LEG_MAX_PROB:.0%}; other settings are for exploring and aren't tracked.")
+    tracked = cap == npl.LEG_MAX_PROB
+    open_p = parlays[parlays["status"] == "pending"] if not parlays.empty and tracked else pd.DataFrame()
+    if open_p.empty and not board.empty:            # nothing logged yet (or a custom cap): build from the board
+        sugg = npl.suggest(board, max_p=cap)
+        open_p = npl.parlay_rows(sugg)
+        if not tracked and not open_p.empty:
+            st.caption("Custom leg strength: these parlays aren't logged or graded.")
+    if open_p.empty:
+        st.info("No parlays yet: they need at least two games today with a posted spread and total that haven't tipped.")
     else:
-        if view == "Open":
-            pk = picks[picks["status"] == "pending"]
+        days = sorted(open_p["date"].unique())
+        day = st.segmented_control("Parlay day", days, default=days[0], label_visibility="collapsed",
+                                   format_func=lambda d: pd.Timestamp(d).strftime("%a %b %-d"), key="parlay_day")
+        todays = open_p[open_p["date"] == (day or days[0])]
+        pcols = st.columns(max(1, todays["parlay_id"].nunique()))
+        for c, (pid, legs) in zip(pcols, todays.groupby("parlay_id", sort=False)):
+            legs = legs.sort_values("leg_no")
+            pp = float(legs["p_parlay"].iloc[0])
+            rows_html = "".join(
+                f'<div style="margin-top:7px"><b>{l["label"]}</b> <span class="muted">· {pct(l["p"])}</span><br>'
+                f'<span class="muted">{l["matchup"]} · {tip(l["start_utc"])}</span></div>' for _, l in legs.iterrows())
+            c.markdown(f"""
+            <div class="card">
+              <div class="head"><span class="chip mk">{len(legs)}-leg parlay</span>
+                <span class="chip">fair {american(pp)}</span></div>
+              <div class="sel">{pct(pp)} to hit</div>
+              <div class="muted">fair payout {1 / pp:.2f}× stake</div>
+              {rows_html}
+            </div>""", unsafe_allow_html=True)
+            offered = c.number_input("Hard Rock odds", value=None, step=5, placeholder="e.g. +150",
+                                     key=f"odds_{pid}_{cap}", help="American odds the book offers for this parlay")
+            if offered and abs(offered) >= 100:
+                dec = 1 + (offered / 100 if offered > 0 else 100 / -offered)
+                ev = pp * dec - 1
+                c.markdown(f"{'🟢 better' if ev > 0 else '🔴 worse'} than fair · EV {100 * ev:+.1f}% per bet")
+
+    st.markdown("#### 🧩 Build your own")
+    if board.empty:
+        st.info("No open games with a posted spread and total.")
+    else:
+        f1, f2, f3 = st.columns([3, 2, 2])
+        games = f1.multiselect("Games", sorted(board["matchup"].unique()), placeholder="All games")
+        mk_sel = f2.pills("Markets", ["Moneyline", "Spread", "Total"], selection_mode="multi",
+                          default=["Moneyline", "Spread", "Total"], key="leg_mk")
+        lo, hi = f3.slider("Leg win %", 0.50, 0.95, (0.65, 0.85), 0.01, format="%.2f")
+        main_only = st.toggle("Posted lines only (no alternates)", value=False)
+        v = board[board["p"].between(lo, hi) & board["market"].isin(mk_sel or ["Moneyline", "Spread", "Total"])]
+        if games:
+            v = v[v["matchup"].isin(games)]
+        if main_only:
+            v = v[~v["alt"]]
+        v = v.sort_values(["date", "start_utc", "matchup", "p"], ascending=[True, True, True, False]).reset_index(drop=True)
+        shown = pd.DataFrame({"Day": pd.to_datetime(v["date"]).dt.strftime("%a"), "Game": v["matchup"],
+                              "Leg": v["label"], "Type": np.where(v["alt"], v["market"] + " (alt)", v["market"]),
+                              "Win %": v["p"], "Fair odds": v["p"].map(american),
+                              "Model alone": v["model_p"]})
+        st.caption("Tick legs to combine them. Legs from the same game are priced together on that game's score grid "
+                   "(an alt spread and the Over aren't independent).")
+        ev_ = st.dataframe(shown, hide_index=True, width="stretch", height=380, on_select="rerun",
+                           selection_mode="multi-row", key="legs_tbl", column_config={
+                               "Win %": st.column_config.ProgressColumn(format="percent", min_value=0, max_value=1),
+                               "Model alone": st.column_config.NumberColumn(format="percent")})
+        picked = v.iloc[ev_.selection.rows] if ev_.selection.rows else v.iloc[:0]
+        if len(picked):
+            multi = picked["game_id"].value_counts()
+            dists = {g: game_dist(mtime, g) for g in multi[multi > 1].index}
+            pp = npl.parlay_prob(picked, {k: d for k, d in dists.items() if d is not None})
+            naive = float(np.prod(picked["p"].values))
+            m1, m2, m3 = st.columns(3)
+            m1.metric(f"{len(picked)}-leg win chance", pct(pp),
+                      delta=(f"{100 * (pp - naive):+.1f} pts vs independent" if abs(pp - naive) > 0.002 else None),
+                      delta_color="off")
+            m2.metric("Fair odds", american(pp), help=f"Fair payout {1 / pp:.2f}× stake" if pp > 0 else None)
+            offered = m3.number_input("Book odds", value=None, step=5, placeholder="e.g. +250", key="own_odds")
+            if offered and abs(offered) >= 100:
+                dec = 1 + (offered / 100 if offered > 0 else 100 / -offered)
+                st.markdown(f"{'🟢 better' if pp * dec > 1 else '🔴 worse'} than fair · EV {100 * (pp * dec - 1):+.1f}% per bet")
+            if len(multi) < len(picked):
+                st.caption("Same-game legs: check the book allows them together (same-game parlay rules).")
+
+    done_p = parlays[parlays["status"].isin(["W", "L", "P"])] if not parlays.empty else pd.DataFrame()
+    if not done_p.empty:
+        st.markdown("#### Recent results")
+        recent = done_p[pd.to_datetime(done_p["date"]) >= pd.to_datetime(done_p["date"]).max() - pd.Timedelta(days=6)]
+        rc = st.columns(3)
+        for i, (pid, legs) in enumerate(sorted(recent.groupby("parlay_id"), key=lambda x: x[0], reverse=True)):
+            legs = legs.sort_values("leg_no")
+            mark = {"W": "✅", "L": "❌", "P": "➖", "pending": "•"}
+            rc[i % 3].markdown(f"""
+            <div class="card"><div class="head"><span class="chip mk">{len(legs)} legs · {pd.Timestamp(legs['date'].iloc[0]).strftime('%b %-d')}</span>
+            <span class="chip {legs['status'].iloc[0]}">{legs['status'].iloc[0]}</span></div>
+            <div class="muted" style="margin-top:6px">said {pct(legs['p_parlay'].iloc[0])}</div>
+            {''.join(f'<div>{mark.get(l["leg_status"], "•")} {l["label"]} <span class="muted">{pct(l["p"])}</span></div>' for _, l in legs.iterrows())}
+            </div>""", unsafe_allow_html=True)
+
+    with st.expander("Single-bet value selections (model vs book)"):
+        view = st.segmented_control("View", ["Open", "Recent results"], default="Open", label_visibility="collapsed")
+        c1, c2 = st.columns([3, 2])
+        chosen = c1.pills("Markets", MARKETS, selection_mode="multi", default=MARKETS, label_visibility="collapsed")
+        min_stars = c2.select_slider("Minimum confidence", [1, 2, 3], 1, format_func=lambda s: "★" * s)
+        gate = {k: v for k, v in (pred.art.get("market_gate") or {}).items() if "follows" not in v}
+        closed = [k for k, v in gate.items() if not v.get("open")]
+        if closed:
+            st.caption("⏸ Paused (model doesn't beat the posted line on its last games): " + " · ".join(
+                f"{k} ({v['metric']} {v['model']:.3g} vs line {v['line']:.3g}, {v['n']} games)" if v.get("model") is not None
+                else f"{k} (not enough games)" for k, v in gate.items() if not v.get("open"))
+                + ". Team totals and halves follow Total. Game Markets still prices everything.")
+        if picks.empty:
+            st.info("No selections yet. They're written by refresh.py when the slate has games with posted lines.")
         else:
-            pk = picks[picks["status"].isin(["W", "L", "P"])]
-            pk = pk[pd.to_datetime(pk["date"]) >= pd.to_datetime(pk["date"]).max() - pd.Timedelta(days=6)]
-        pk = pk[pk["market"].isin(chosen or MARKETS) & (pk["stars"] >= min_stars)]
-        if pk.empty:
-            st.info("Nothing clears the edge threshold here." if view == "Open" else "No graded selections in the last week.")
-        else:
-            pk = pk.sort_values(["date", "stars", "edge"], ascending=[view == "Open", False, False])
-            st.caption(f"{len(pk)} selection(s) · edge = model win chance (pushes excluded) minus the no-vig book "
-                       f"chance · stake is ¼ Kelly, with picks in the same game sized together (they share risk)")
-            cols = st.columns(2)
-            for i, (_, p) in enumerate(pk.iterrows()):
-                is_live = str(p["market"]).startswith("Live")
-                chip = (f'<span class="chip {p["status"]}">{p["status"]} · {p["profit"]:+.2f}u</span>'
-                        if p["status"] in ("W", "L", "P") else
-                        ('<span class="chip live">⏱ at halftime</span>' if is_live
-                         else f'<span class="chip">{tip(p["start_utc"])}</span>'))
-                if p["market"] == "Moneyline":
-                    proj = tile("Win prob", pct(p["model_proj"]), f"Fair {american(p['model_proj'])}")
-                elif p["market"] == "Spread":
-                    proj = tile("Proj margin", fmt(p["model_proj"], 1, True), f"Line {p['line']:+g}")
-                else:
-                    proj = tile("Projection", fmt(p["model_proj"]), f"Line {p['line']:g}")
-                push = f" · push {pct(p['push_prob'])}" if p.get("push_prob", 0) > 0.001 else ""
-                dep = p.get("depends_on")
-                dep = (f'<div style="margin-top:6px"><span class="chip warn">⚠ depends on {dep}</span></div>'
-                       if isinstance(dep, str) and dep else "")
-                cw = p.get("corr_with")
-                if isinstance(cw, str) and cw:
-                    dep += f'<div style="margin-top:6px"><span class="chip corr">📎 {cw}</span></div>'
-                solo = p.get("kelly_solo")
-                k_sub = "of bankroll"
-                if isinstance(solo, (int, float)) and not pd.isna(solo) and abs(solo - p["kelly"]) > 0.0005:
-                    n_other = int(p.get("n_same_game", 1) or 1) - 1
-                    k_sub = (f"solo {100 * solo:.1f}% · sized with {n_other} other pick{'s' if n_other != 1 else ''}"
-                             if n_other > 0 else f"solo {100 * solo:.1f}% · game cap")
-                cols[i % 2].markdown(f"""
-                <div class="card">
-                  <div class="head"><span class="chip mk">{p['market']}</span>{chip}</div>
-                  <div class="sel">{p['selection']} <span class="muted">({price_txt(p['price'])})</span></div>
-                  <div class="muted">{p['matchup']} · <span class="stars">{'★' * int(p['stars'])}</span>{push}</div>
-                  <div class="grid">
-                    {proj}
-                    {tile("Model / book", f"{pct(p['model_prob'])}", f"book {pct(p['book_prob'])}")}
-                    {tile("Edge", f"{100 * p['edge']:+.1f} pts", f"EV {100 * p['ev']:+.1f}%")}
-                    {tile("¼ Kelly", f"{100 * p['kelly']:.1f}%", k_sub)}
-                  </div>{dep}
-                </div>""", unsafe_allow_html=True)
+            if view == "Open":
+                pk = picks[picks["status"] == "pending"]
+            else:
+                pk = picks[picks["status"].isin(["W", "L", "P"])]
+                pk = pk[pd.to_datetime(pk["date"]) >= pd.to_datetime(pk["date"]).max() - pd.Timedelta(days=6)]
+            pk = pk[pk["market"].isin(chosen or MARKETS) & (pk["stars"] >= min_stars)]
+            if pk.empty:
+                st.info("Nothing clears the edge threshold here." if view == "Open" else "No graded selections in the last week.")
+            else:
+                pk = pk.sort_values(["date", "stars", "edge"], ascending=[view == "Open", False, False])
+                st.caption(f"{len(pk)} selection(s) · edge = model win chance (pushes excluded) minus the no-vig book "
+                           f"chance · stake is ¼ Kelly, with picks in the same game sized together (they share risk)")
+                cols = st.columns(2)
+                for i, (_, p) in enumerate(pk.iterrows()):
+                    is_live = str(p["market"]).startswith("Live")
+                    chip = (f'<span class="chip {p["status"]}">{p["status"]} · {p["profit"]:+.2f}u</span>'
+                            if p["status"] in ("W", "L", "P") else
+                            ('<span class="chip live">⏱ at halftime</span>' if is_live
+                             else f'<span class="chip">{tip(p["start_utc"])}</span>'))
+                    if p["market"] == "Moneyline":
+                        proj = tile("Win prob", pct(p["model_proj"]), f"Fair {american(p['model_proj'])}")
+                    elif p["market"] == "Spread":
+                        proj = tile("Proj margin", fmt(p["model_proj"], 1, True), f"Line {p['line']:+g}")
+                    else:
+                        proj = tile("Projection", fmt(p["model_proj"]), f"Line {p['line']:g}")
+                    push = f" · push {pct(p['push_prob'])}" if p.get("push_prob", 0) > 0.001 else ""
+                    dep = p.get("depends_on")
+                    dep = (f'<div style="margin-top:6px"><span class="chip warn">⚠ depends on {dep}</span></div>'
+                           if isinstance(dep, str) and dep else "")
+                    cw = p.get("corr_with")
+                    if isinstance(cw, str) and cw:
+                        dep += f'<div style="margin-top:6px"><span class="chip corr">📎 {cw}</span></div>'
+                    solo = p.get("kelly_solo")
+                    k_sub = "of bankroll"
+                    if isinstance(solo, (int, float)) and not pd.isna(solo) and abs(solo - p["kelly"]) > 0.0005:
+                        n_other = int(p.get("n_same_game", 1) or 1) - 1
+                        k_sub = (f"solo {100 * solo:.1f}% · sized with {n_other} other pick{'s' if n_other != 1 else ''}"
+                                 if n_other > 0 else f"solo {100 * solo:.1f}% · game cap")
+                    cols[i % 2].markdown(f"""
+                    <div class="card">
+                      <div class="head"><span class="chip mk">{p['market']}</span>{chip}</div>
+                      <div class="sel">{p['selection']} <span class="muted">({price_txt(p['price'])})</span></div>
+                      <div class="muted">{p['matchup']} · <span class="stars">{'★' * int(p['stars'])}</span>{push}</div>
+                      <div class="grid">
+                        {proj}
+                        {tile("Model / book", f"{pct(p['model_prob'])}", f"book {pct(p['book_prob'])}")}
+                        {tile("Edge", f"{100 * p['edge']:+.1f} pts", f"EV {100 * p['ev']:+.1f}%")}
+                        {tile("¼ Kelly", f"{100 * p['kelly']:.1f}%", k_sub)}
+                      </div>{dep}
+                    </div>""", unsafe_allow_html=True)
 
 # ================================================================== Slate
 with tab_slate:
@@ -616,6 +756,34 @@ with tab_half:
 
 # ================================================================== Track record
 with tab_track:
+    gp_ = parlays[parlays["status"].isin(["W", "L", "P"])] if not parlays.empty else pd.DataFrame()
+    st.markdown("#### Parlays")
+    if gp_.empty:
+        st.info("No graded parlays yet. They're logged by refresh.py and graded the morning after.")
+    else:
+        one = gp_.drop_duplicates("parlay_id")
+        rows = []
+        for k, d in [("All", one)] + [(f"{n} legs", one[one["n_legs"] == n]) for n in sorted(one["n_legs"].unique())]:
+            w, l = int((d["status"] == "W").sum()), int((d["status"] == "L").sum())
+            rows.append({"Parlays": k, "Record": f"{w}-{l}", "Hit %": w / (w + l) if w + l else np.nan,
+                         "Expected hit %": d["p_parlay"].mean(), "Count": len(d)})
+        st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch", column_config={
+            "Hit %": st.column_config.NumberColumn(format="percent"),
+            "Expected hit %": st.column_config.NumberColumn(format="percent")})
+        legs_ = gp_[gp_["leg_status"].isin(["W", "L"])].drop_duplicates(["date", "game_id", "label"])
+        if len(legs_):
+            cal = legs_.assign(won=(legs_["leg_status"] == "W").astype(float),
+                               band=pd.cut(legs_["p"], [0, .6, .7, .75, .8, .85, 1])).groupby("band", observed=True).agg(
+                Said=("p", "mean"), Won=("won", "mean"), Legs=("won", "size")).reset_index()
+            cal["band"] = cal["band"].astype(str)
+            st.markdown("**Are the leg probabilities right?** (each leg counted once)")
+            st.dataframe(cal.rename(columns={"band": "Leg win % band"}), hide_index=True, width="stretch", column_config={
+                "Said": st.column_config.NumberColumn(format="percent"),
+                "Won": st.column_config.NumberColumn(format="percent")})
+        st.caption("Parlays are graded on whether they hit, not units: the payout depends on the price the book "
+                   "offers, which isn't logged. A parlay hits less often than its legs, so compare Hit % with "
+                   "Expected hit %.")
+
     st.markdown("#### Selections")
     done = picks[picks["status"].isin(["W", "L", "P"])].copy() if not picks.empty else pd.DataFrame()
     if done.empty:

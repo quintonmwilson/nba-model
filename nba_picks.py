@@ -18,12 +18,16 @@ import pandas as pd
 from scipy.optimize import minimize
 
 DEFAULT_PRICE = -110          # assumed when a spread/total line has no price
-# A selection needs model win probability (pushes excluded) to beat the no-vig book probability by this much
-# Edges are measured AFTER blending with the market (MARKET_WEIGHT_MODEL = 0.5), so they are half the raw size:
-# these are the old 4 % / 5 % raw thresholds, i.e. the same selections as before, with honest edges and stakes.
-MIN_EDGE = {"Total": 0.02, "Spread": 0.02, "Moneyline": 0.02, "Team Total": 0.025, "1H Total": 0.025,
-            "2H Total": 0.025, "Live 2H Total": 0.025, "Live 2H Spread": 0.025}
-STAR_EDGES = (0.02, 0.035, 0.05)  # edge needed for 1, 2, 3 stars
+# A selection needs model win probability (pushes excluded) to beat the no-vig book probability by this much.
+# Edges are measured AFTER blending with the market (MARKET_WEIGHT_MODEL = 0.5). Dec 2026: the thresholds were
+# halved along with the blend, which kept exactly the same selections (534 graded, 47.8 %, -41.5u). They are now
+# 4 % / 5 % after blending, i.e. the model alone has to be ~8-10 pts away from the market (16-20 for moneylines).
+MIN_EDGE = {"Total": 0.04, "Spread": 0.04, "Moneyline": 0.04, "Team Total": 0.05, "1H Total": 0.05,
+            "2H Total": 0.05, "Live 2H Total": 0.05, "Live 2H Spread": 0.05}
+STAR_EDGES = (0.04, 0.06, 0.08)   # edge needed for 1, 2, 3 stars
+# Pre-game markets only produce selections while the model beats the posted line on recent games
+# (nba_model.market_gate, stored in the artifact). False = ignore the gate (Game Markets still prices everything).
+USE_MARKET_GATE = True
 MAX_EDGE = 0.125                  # (blended) bigger "edges" are almost always stale lines or injury news
 KELLY_FRACTION = 0.25
 # Share of the win probability that comes from the model; the rest is the no-vig book probability.
@@ -199,6 +203,14 @@ def game_lines_args(lines):
     return kw
 
 
+def market_open(art, mtype):
+    """Is this market allowed to produce selections? Markets with no gate entry (live 2H, old artifacts) are open."""
+    if not USE_MARKET_GATE:
+        return True
+    g = ((art or {}).get("market_gate") or {}).get(mtype)
+    return True if g is None else bool(g.get("open"))
+
+
 def _passes(m):
     if m["type"] == "Moneyline" and not (ML_PRICE_RANGE[0] <= m["price"] <= ML_PRICE_RANGE[1]):
         return False
@@ -227,6 +239,7 @@ def select(pred, slate_game):
     mk = price(mk).dropna(subset=["dec"])
     best = mk.sort_values("edge", ascending=False).groupby("group").head(1)
     best = best[best.apply(_passes, axis=1)] if not best.empty else best
+    best = best[[market_open(pred.art, t) for t in best["type"]]] if not best.empty else best
     depends = {i: [] for i in best.index}
     if not best.empty:
         for pl in uncertain_players(r):

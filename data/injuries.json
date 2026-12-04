@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-04T12:00:59-05:00",
- "official_report": "2026-12-04T12:00:00-05:00",
+ "fetched_at": "2026-12-04T18:15:38-05:00",
+ "official_report": "2026-12-04T18:15:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -244,6 +244,30 @@
   },
   {
    "team": "DET",
+   "player_id": "5258459",
+   "name": "Ebuka Okorie",
+   "espn_status": "Out",
+   "detail": "Left Torso Oblique",
+   "return_date": "2026-12-05",
+   "comment": "Okorie (oblique) is questionable for Saturday's game versus Boston.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Torso Oblique"
+  },
+  {
+   "team": "DET",
+   "player_id": "4432166",
+   "name": "Cade Cunningham",
+   "espn_status": "Out",
+   "detail": "Right Leg Knee",
+   "return_date": "2026-12-13",
+   "comment": "Cunningham (knee) won't play Saturday against the Celtics.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Knee"
+  },
+  {
+   "team": "DET",
    "player_id": "4433621",
    "name": "Jalen Duren",
    "espn_status": "Out",
@@ -253,30 +277,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Ankle"
-  },
-  {
-   "team": "DET",
-   "player_id": "4432166",
-   "name": "Cade Cunningham",
-   "espn_status": "Out",
-   "detail": "Right Leg Knee",
-   "return_date": "2026-12-05",
-   "comment": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Knee"
-  },
-  {
-   "team": "DET",
-   "player_id": "5258459",
-   "name": "Ebuka Okorie",
-   "espn_status": "Out",
-   "detail": "Left Torso Oblique",
-   "return_date": "2026-12-13",
-   "comment": "The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Torso Oblique"
   },
   {
    "team": "DET",
@@ -339,38 +339,14 @@
    "reason": "Right Leg Knee"
   },
   {
-   "team": "HOU",
-   "player_id": "2991230",
-   "name": "Fred VanVleet",
-   "espn_status": "Day-To-Day",
-   "detail": "Other Rest",
-   "return_date": "2026-12-06",
-   "comment": "VanVleet (rest) is out for Tuesday's game against Toronto.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Other Rest"
-  },
-  {
-   "team": "HOU",
-   "player_id": "4592857",
-   "name": "Isaiah Crawford",
-   "espn_status": "Day-To-Day",
-   "detail": "Left Leg Knee",
-   "return_date": "2026-12-06",
-   "comment": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Left Leg Knee"
-  },
-  {
    "team": "IND",
    "player_id": "4592829",
    "name": "Quenton Jackson",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Leg Foot",
-   "return_date": "2026-12-07",
-   "comment": "Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes.",
-   "status": "Day-To-Day",
+   "return_date": "2027-02-26",
+   "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
+   "status": "Out",
    "official_status": null,
    "reason": "Leg Foot"
   },
@@ -424,6 +400,18 @@
   },
   {
    "team": "LAC",
+   "player_id": "5108024",
+   "name": "Yanic Konan Niederhauser",
+   "espn_status": "Out",
+   "detail": "Right Leg Toe",
+   "return_date": "2026-12-10",
+   "comment": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Toe"
+  },
+  {
+   "team": "LAC",
    "player_id": "4396907",
    "name": "Darius Garland",
    "espn_status": "Day-To-Day",
@@ -457,18 +445,6 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Leg Hamstring"
-  },
-  {
-   "team": "LAC",
-   "player_id": "5108024",
-   "name": "Yanic Konan Niederhauser",
-   "espn_status": "Out",
-   "detail": "Right Leg Toe",
-   "return_date": "2026-12-06",
-   "comment": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Toe"
   },
   {
    "team": "LAC",
@@ -836,8 +812,8 @@
    "name": "Paolo Banchero",
    "espn_status": "Out",
    "detail": "Right Leg Ankle",
-   "return_date": "2026-12-06",
-   "comment": "Banchero (ankle) has been participating in on-court work and remains \"right on schedule,\" Jason Beede of the Orlando Sentinel reports.",
+   "return_date": "2026-12-14",
+   "comment": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Ankle"
@@ -1048,6 +1024,18 @@
   },
   {
    "team": "TOR",
+   "player_id": "6450",
+   "name": "Kawhi Leonard",
+   "espn_status": "Out",
+   "detail": "Left Leg Knee",
+   "return_date": "2026-12-13",
+   "comment": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Knee"
+  },
+  {
+   "team": "TOR",
    "player_id": "5093267",
    "name": "Collin Murray-Boyles",
    "espn_status": "Day-To-Day",
@@ -1093,18 +1081,6 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Foot"
-  },
-  {
-   "team": "TOR",
-   "player_id": "6450",
-   "name": "Kawhi Leonard",
-   "espn_status": "Out",
-   "detail": "Left Leg Knee",
-   "return_date": "2026-12-07",
-   "comment": "Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Knee"
   },
   {
    "team": "TOR",

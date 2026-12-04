@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-03T18:37:18-05:00",
- "official_report": "2026-12-03T18:30:00-05:00",
+ "fetched_at": "2026-12-04T07:00:55-05:00",
+ "official_report": "2026-12-04T07:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -121,18 +121,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Arm Hand"
-  },
-  {
-   "team": "CLE",
-   "player_id": "3992",
-   "name": "James Harden",
-   "espn_status": "Day-To-Day",
-   "detail": "Other Illness",
-   "return_date": "2026-12-03",
-   "comment": "Harden (illness) is questionable for Thursday's game against Chicago.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Other Illness"
   },
   {
    "team": "CLE",
@@ -577,6 +565,18 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Knee"
+  },
+  {
+   "team": "MIA",
+   "player_id": "4601025",
+   "name": "Pelle Larsson",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Ankle",
+   "return_date": "2026-12-07",
+   "comment": "Larsson (ankle) won't return to Thursday's game against the Wizards, Anthony Chiang of the Miami Herald reports.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Ankle"
   },
   {
    "team": "MIL",
@@ -1122,11 +1122,11 @@
    "team": "UTAH",
    "player_id": "4432811",
    "name": "Josh Green",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Right Leg Ankle",
    "return_date": "2026-12-06",
    "comment": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Ankle"
   },

@@ -796,10 +796,15 @@
    "picks": [
     "MIN 2H -7.5",
     "2H Over 112.5"
-   ]
+   ],
+   "final": {
+    "home": 122.0,
+    "away": 124.0
+   },
+   "act_2h": 123.0
   }
  },
- "model_through": "2026-12-01",
+ "model_through": "2026-12-02",
  "halftime_fitted": true,
- "updated_at": "2026-12-03T00:01:01-05:00"
+ "updated_at": "2026-12-03T19:31:03-05:00"
 }

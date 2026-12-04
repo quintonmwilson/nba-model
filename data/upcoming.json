@@ -9,9 +9,9 @@
   "away_team": "PHI",
   "total_line": 226.5,
   "spread_home": 1.5,
-  "ml_home": -101.0,
-  "ml_away": -117.0,
-  "odds_provider": "DraftKings"
+  "ml_home": 102.0,
+  "ml_away": -120.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401909451",
@@ -23,9 +23,9 @@
   "away_team": "SA",
   "total_line": 224.5,
   "spread_home": 8.5,
-  "ml_home": 276.0,
-  "ml_away": -345.0,
-  "odds_provider": "DraftKings"
+  "ml_home": 261.0,
+  "ml_away": -324.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401909452",
@@ -39,7 +39,7 @@
   "spread_home": 2.5,
   "ml_home": 124.0,
   "ml_away": -148.0,
-  "odds_provider": "DraftKings"
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401909453",
@@ -53,7 +53,7 @@
   "spread_home": -4.5,
   "ml_home": -205.0,
   "ml_away": 171.0,
-  "odds_provider": "DraftKings"
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401937096",

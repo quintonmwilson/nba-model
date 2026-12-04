@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-04T07:00:55-05:00",
- "official_report": "2026-12-04T07:00:00-05:00",
+ "fetched_at": "2026-12-04T12:00:59-05:00",
+ "official_report": "2026-12-04T12:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -320,7 +320,7 @@
    "name": "Moses Moody",
    "espn_status": "Out",
    "detail": "Left Leg Knee",
-   "return_date": "2026-12-07",
+   "return_date": "2026-12-30",
    "comment": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
    "status": "Out",
    "official_status": null,
@@ -724,6 +724,18 @@
   },
   {
    "team": "NY",
+   "player_id": "6585",
+   "name": "Andre Drummond",
+   "espn_status": "Out",
+   "detail": "Head Concussion",
+   "return_date": "2026-12-06",
+   "comment": "Drummond (concussion) was assigned to the G League's Westchester Knicks and recalled Thursday.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Head Concussion"
+  },
+  {
+   "team": "NY",
    "player_id": "3136195",
    "name": "Karl-Anthony Towns",
    "espn_status": "Day-To-Day",
@@ -745,18 +757,6 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Foot"
-  },
-  {
-   "team": "NY",
-   "player_id": "6585",
-   "name": "Andre Drummond",
-   "espn_status": "Out",
-   "detail": "Head Concussion",
-   "return_date": "2026-12-06",
-   "comment": "Drummond (concussion) has been ruled out for Wednesday's game against Milwaukee.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Head Concussion"
   },
   {
    "team": "OKC",
@@ -1024,6 +1024,18 @@
   },
   {
    "team": "SA",
+   "player_id": "6440",
+   "name": "Tobias Harris",
+   "espn_status": "Out",
+   "detail": "Left Leg Calf",
+   "return_date": "2026-12-13",
+   "comment": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Calf"
+  },
+  {
+   "team": "SA",
    "player_id": "5101845",
    "name": "Jayden Quaintance",
    "espn_status": "Out",
@@ -1033,18 +1045,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Knee"
-  },
-  {
-   "team": "SA",
-   "player_id": "6440",
-   "name": "Tobias Harris",
-   "espn_status": "Out",
-   "detail": "Left Leg Calf",
-   "return_date": "2026-12-13",
-   "comment": "Harris (calf) is out for Friday's game against the Mavericks.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Calf"
   },
   {
    "team": "TOR",

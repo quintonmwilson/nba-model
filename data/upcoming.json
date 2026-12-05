@@ -9,8 +9,8 @@
   "away_team": "BOS",
   "total_line": 207.5,
   "spread_home": 5.5,
-  "ml_home": 171.0,
-  "ml_away": -205.0,
+  "ml_home": 181.0,
+  "ml_away": -218.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -21,10 +21,10 @@
   "neutral": false,
   "home_team": "POR",
   "away_team": "MEM",
-  "total_line": 223.5,
+  "total_line": 224.5,
   "spread_home": -4.5,
-  "ml_home": -174.0,
-  "ml_away": 146.0,
+  "ml_home": -192.0,
+  "ml_away": 160.0,
   "odds_provider": "DraftKings"
  },
  {

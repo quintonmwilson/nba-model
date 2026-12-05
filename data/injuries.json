@@ -1,7 +1,19 @@
 {
- "fetched_at": "2026-12-04T18:15:38-05:00",
- "official_report": "2026-12-04T18:15:00-05:00",
+ "fetched_at": "2026-12-05T07:00:50-05:00",
+ "official_report": "2026-12-05T07:00:00-05:00",
  "players": [
+  {
+   "team": "ATL",
+   "player_id": "4397020",
+   "name": "Luguentz Dort",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Arm Shoulder",
+   "return_date": "2026-12-12",
+   "comment": "Dort (shoulder) won't return to Friday's game against the 76ers.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Arm Shoulder"
+  },
   {
    "team": "ATL",
    "player_id": "4873201",
@@ -162,11 +174,11 @@
    "team": "DAL",
    "player_id": "4432107",
    "name": "Marcus Sasser",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Left Leg Leg",
-   "return_date": "2026-12-04",
-   "comment": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
-   "status": "Day-To-Day",
+   "return_date": "2026-12-14",
+   "comment": "Sasser (leg) won't play Friday against the Spurs.",
+   "status": "Out",
    "official_status": null,
    "reason": "Left Leg Leg"
   },
@@ -174,25 +186,13 @@
    "team": "DAL",
    "player_id": "3138160",
    "name": "Caleb Martin",
-   "espn_status": "Day-To-Day",
-   "detail": "Left Leg Ankle",
-   "return_date": "2026-12-04",
-   "comment": "Martin (ankle) is doubtful for Friday's game against the Spurs.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Left Leg Ankle"
-  },
-  {
-   "team": "DAL",
-   "player_id": "5106040",
-   "name": "Tobi Lawal",
    "espn_status": "Out",
-   "detail": "Right Groin Groin",
-   "return_date": "2026-12-04",
-   "comment": "Lawal (groin) is questionable for Friday's game against San Antonio.",
+   "detail": "Left Leg Ankle",
+   "return_date": "2026-12-14",
+   "comment": "Martin (ankle) has been ruled out for Friday's game against the Spurs.",
    "status": "Out",
    "official_status": null,
-   "reason": "Right Groin Groin"
+   "reason": "Left Leg Ankle"
   },
   {
    "team": "DAL",
@@ -916,27 +916,39 @@
   },
   {
    "team": "POR",
+   "player_id": "5217746",
+   "name": "Yang Hansen",
+   "espn_status": "Out",
+   "detail": "Left Leg Ankle",
+   "return_date": "2026-12-12",
+   "comment": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Ankle"
+  },
+  {
+   "team": "POR",
    "player_id": "4066211",
    "name": "Robert Williams III",
    "espn_status": "Out",
    "detail": "Other Illness",
    "return_date": "2026-12-05",
-   "comment": "Williams (illness) has been ruled out for Thursday's game against the Jazz.",
+   "comment": "Williams (illness) is listed as questionable for Saturday's game against the Grizzlies.",
    "status": "Out",
    "official_status": null,
    "reason": "Other Illness"
   },
   {
    "team": "POR",
-   "player_id": "5217746",
-   "name": "Yang Hansen",
-   "espn_status": "Out",
-   "detail": "Left Leg Ankle",
+   "player_id": "3995",
+   "name": "Jrue Holiday",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Arm Shoulder",
    "return_date": "2026-12-05",
-   "comment": "Hansen (ankle) is listed as out for Thursday's game versus Utah.",
-   "status": "Out",
+   "comment": "Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness.",
+   "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Left Leg Ankle"
+   "reason": "Left Arm Shoulder"
   },
   {
    "team": "POR",
@@ -944,8 +956,8 @@
    "name": "Damian Lillard",
    "espn_status": "Out",
    "detail": "Right Leg Calf",
-   "return_date": "2026-12-05",
-   "comment": "Lillard (calf) is listed as out for Thursday's game against Utah.",
+   "return_date": "2026-12-12",
+   "comment": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Calf"

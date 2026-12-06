@@ -1,33 +1,5 @@
 [
  {
-  "game_id": "401909452",
-  "game_date": "2026-12-05",
-  "start_utc": "2026-12-06T00:30Z",
-  "game_type": 2,
-  "neutral": false,
-  "home_team": "DET",
-  "away_team": "BOS",
-  "total_line": 205.5,
-  "spread_home": 5.5,
-  "ml_home": 171.0,
-  "ml_away": -205.0,
-  "odds_provider": "Draft Kings"
- },
- {
-  "game_id": "401909453",
-  "game_date": "2026-12-05",
-  "start_utc": "2026-12-06T03:00Z",
-  "game_type": 2,
-  "neutral": false,
-  "home_team": "POR",
-  "away_team": "MEM",
-  "total_line": 223.5,
-  "spread_home": -3.5,
-  "ml_home": -170.0,
-  "ml_away": 142.0,
-  "odds_provider": "Draft Kings"
- },
- {
   "game_id": "401937096",
   "game_date": "2026-12-06",
   "start_utc": "2026-12-06T20:30Z",
@@ -37,8 +9,8 @@
   "away_team": "PHX",
   "total_line": 220.5,
   "spread_home": -9.5,
-  "ml_home": -410.0,
-  "ml_away": 322.0,
+  "ml_home": -440.0,
+  "ml_away": 343.0,
   "odds_provider": "Draft Kings"
  },
  {
@@ -49,10 +21,10 @@
   "neutral": false,
   "home_team": "UTAH",
   "away_team": "MIL",
-  "total_line": 229.5,
-  "spread_home": -3.5,
-  "ml_home": -162.0,
-  "ml_away": 136.0,
+  "total_line": 230.5,
+  "spread_home": -2.5,
+  "ml_home": -148.0,
+  "ml_away": 125.0,
   "odds_provider": "Draft Kings"
  },
  {
@@ -63,10 +35,10 @@
   "neutral": false,
   "home_team": "CLE",
   "away_team": "ORL",
-  "total_line": 221.5,
+  "total_line": 223.5,
   "spread_home": -1.5,
-  "ml_home": -134.0,
-  "ml_away": 113.0,
+  "ml_home": -125.0,
+  "ml_away": 106.0,
   "odds_provider": "Draft Kings"
  },
  {
@@ -77,10 +49,10 @@
   "neutral": false,
   "home_team": "NY",
   "away_team": "WSH",
-  "total_line": 216.5,
-  "spread_home": -11.5,
-  "ml_home": -600.0,
-  "ml_away": 445.0,
+  "total_line": 218.5,
+  "spread_home": -10.5,
+  "ml_home": -494.0,
+  "ml_away": 378.0,
   "odds_provider": "Draft Kings"
  },
  {
@@ -91,10 +63,10 @@
   "neutral": false,
   "home_team": "MIN",
   "away_team": "LAC",
-  "total_line": 219.5,
-  "spread_home": -6.5,
-  "ml_home": -277.0,
-  "ml_away": 227.0,
+  "total_line": 217.5,
+  "spread_home": -7.5,
+  "ml_home": -296.0,
+  "ml_away": 241.0,
   "odds_provider": "Draft Kings"
  },
  {
@@ -107,8 +79,8 @@
   "away_team": "LAL",
   "total_line": 224.5,
   "spread_home": 2.5,
-  "ml_home": 115.0,
-  "ml_away": -136.0,
+  "ml_home": 110.0,
+  "ml_away": -130.0,
   "odds_provider": "Draft Kings"
  },
  {
@@ -119,10 +91,10 @@
   "neutral": false,
   "home_team": "DEN",
   "away_team": "SAC",
-  "total_line": 228.5,
+  "total_line": 229.5,
   "spread_home": -14.5,
-  "ml_home": -790.0,
-  "ml_away": 554.0,
+  "ml_home": -980.0,
+  "ml_away": 650.0,
   "odds_provider": "Draft Kings"
  },
  {
@@ -180,5 +152,33 @@
   "ml_home": null,
   "ml_away": null,
   "odds_provider": null
+ },
+ {
+  "game_id": "401937079",
+  "game_date": "2026-12-08",
+  "start_utc": "2026-12-09T00:00Z",
+  "game_type": 2,
+  "neutral": false,
+  "home_team": "ATL",
+  "away_team": "BOS",
+  "total_line": 212.5,
+  "spread_home": 3.5,
+  "ml_home": 124.0,
+  "ml_away": -147.0,
+  "odds_provider": "Draft Kings"
+ },
+ {
+  "game_id": "401937080",
+  "game_date": "2026-12-08",
+  "start_utc": "2026-12-09T02:30Z",
+  "game_type": 2,
+  "neutral": false,
+  "home_team": "MEM",
+  "away_team": "SA",
+  "total_line": 220.5,
+  "spread_home": 6.5,
+  "ml_home": 234.0,
+  "ml_away": -287.0,
+  "odds_provider": "Draft Kings"
  }
 ]

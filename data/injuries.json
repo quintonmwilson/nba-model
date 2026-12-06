@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-05T18:15:43-05:00",
- "official_report": "2026-12-05T18:15:00-05:00",
+ "fetched_at": "2026-12-06T07:00:55-05:00",
+ "official_report": "2026-12-06T07:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -256,6 +256,30 @@
   },
   {
    "team": "DET",
+   "player_id": "4278562",
+   "name": "Paul Reed",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Ankle",
+   "return_date": "2026-12-10",
+   "comment": "Reed (ankle) did not return to Saturday's 117-103 loss to Boston. He finished with two points (1-3 FG), one rebound, two assists and one steal across 12 minutes.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Ankle"
+  },
+  {
+   "team": "DET",
+   "player_id": "2596112",
+   "name": "Javonte Green",
+   "espn_status": "Out",
+   "detail": "Left Groin Groin",
+   "return_date": "2026-12-13",
+   "comment": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Groin Groin"
+  },
+  {
+   "team": "DET",
    "player_id": "4432166",
    "name": "Cade Cunningham",
    "espn_status": "Out",
@@ -339,6 +363,30 @@
    "reason": "Right Leg Knee"
   },
   {
+   "team": "HOU",
+   "player_id": "4433192",
+   "name": "Tari Eason",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Illness",
+   "return_date": "2026-12-06",
+   "comment": "Eason (illness) is questionable for Sunday's game against the Suns.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Other Illness"
+  },
+  {
+   "team": "HOU",
+   "player_id": "4592857",
+   "name": "Isaiah Crawford",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Leg Knee",
+   "return_date": "2026-12-06",
+   "comment": "Crawford (knee) is listed as questionable Sunday's game against Phoenix.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Leg Knee"
+  },
+  {
    "team": "IND",
    "player_id": "4592829",
    "name": "Quenton Jackson",
@@ -400,47 +448,11 @@
   },
   {
    "team": "LAC",
-   "player_id": "4396907",
-   "name": "Darius Garland",
-   "espn_status": "Day-To-Day",
-   "detail": "Right Groin Groin",
-   "return_date": "2026-12-06",
-   "comment": "Garland did not return to Wednesday's 124-122 loss to Minnesota due to right groin soreness, finishing with eight points, three rebounds and eight assists in 20 minutes.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Right Groin Groin"
-  },
-  {
-   "team": "LAC",
-   "player_id": "3913176",
-   "name": "Brandon Ingram",
-   "espn_status": "Day-To-Day",
-   "detail": "Leg Achilles",
-   "return_date": "2026-12-06",
-   "comment": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Leg Achilles"
-  },
-  {
-   "team": "LAC",
-   "player_id": "4066648",
-   "name": "Rui Hachimura",
-   "espn_status": "Day-To-Day",
-   "detail": "Leg Hamstring",
-   "return_date": "2026-12-06",
-   "comment": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Leg Hamstring"
-  },
-  {
-   "team": "LAC",
    "player_id": "6580",
    "name": "Bradley Beal",
    "espn_status": "Out",
    "detail": "Right Leg Knee",
-   "return_date": "2026-12-06",
+   "return_date": "2026-12-10",
    "comment": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
    "status": "Out",
    "official_status": null,
@@ -537,22 +549,10 @@
    "espn_status": "Out",
    "detail": "Other Coach's Decision",
    "return_date": "2026-12-06",
-   "comment": "Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Wednesday.",
+   "comment": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
    "status": "Out",
    "official_status": null,
    "reason": "Other Coach's Decision"
-  },
-  {
-   "team": "MIL",
-   "player_id": "4397114",
-   "name": "Cormac Ryan",
-   "espn_status": "Day-To-Day",
-   "detail": "Left Leg Ankle",
-   "return_date": "2026-12-05",
-   "comment": "Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Left Leg Ankle"
   },
   {
    "team": "MIL",
@@ -847,12 +847,12 @@
    "player_id": "3907497",
    "name": "Dejounte Murray",
    "espn_status": "Out",
-   "detail": "Leg Ankle",
+   "detail": "Not Injury Related",
    "return_date": "2026-12-06",
-   "comment": "The Pelicans traded Murray (ankle), a second-round pick and a second-round pick swap to Phoenix in exchange for Jalen Green (illness), Shams Charania of ESPN reports.",
+   "comment": "Murray is questionable for Sunday's game against the Rockets due to return to competition reconditioning.",
    "status": "Out",
    "official_status": null,
-   "reason": "Leg Ankle"
+   "reason": "Not Injury Related"
   },
   {
    "team": "PHX",
@@ -1012,6 +1012,18 @@
   },
   {
    "team": "UTAH",
+   "player_id": "3133602",
+   "name": "Svi Mykhailiuk",
+   "espn_status": "Out",
+   "detail": "Left Leg Calf",
+   "return_date": "2026-12-10",
+   "comment": "Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Calf"
+  },
+  {
+   "team": "UTAH",
    "player_id": "4432811",
    "name": "Josh Green",
    "espn_status": "Out",
@@ -1021,18 +1033,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Ankle"
-  },
-  {
-   "team": "UTAH",
-   "player_id": "3133602",
-   "name": "Svi Mykhailiuk",
-   "espn_status": "Out",
-   "detail": "Left Leg Calf",
-   "return_date": "2026-12-06",
-   "comment": "Mykhailiuk (calf) has been ruled out for Thursday's game against Portland.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Calf"
   },
   {
    "team": "UTAH",

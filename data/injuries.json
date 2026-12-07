@@ -1,16 +1,16 @@
 {
- "fetched_at": "2026-12-07T07:00:58-05:00",
- "official_report": "2026-12-07T07:00:00-05:00",
+ "fetched_at": "2026-12-07T12:00:54-05:00",
+ "official_report": "2026-12-07T12:00:00-05:00",
  "players": [
   {
    "team": "ATL",
    "player_id": "4397020",
    "name": "Luguentz Dort",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Left Arm Shoulder",
-   "return_date": "2026-12-08",
-   "comment": "Dort (shoulder) won't return to Friday's game against the 76ers.",
-   "status": "Day-To-Day",
+   "return_date": "2026-12-17",
+   "comment": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days.",
+   "status": "Out",
    "official_status": null,
    "reason": "Left Arm Shoulder"
   },
@@ -196,6 +196,18 @@
   },
   {
    "team": "DAL",
+   "player_id": "4683688",
+   "name": "Dereck Lively II",
+   "espn_status": "Out",
+   "detail": "Right Leg Foot",
+   "return_date": "2026-12-22",
+   "comment": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Foot"
+  },
+  {
+   "team": "DAL",
    "player_id": "4432107",
    "name": "Marcus Sasser",
    "espn_status": "Day-To-Day",
@@ -229,18 +241,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Heel"
-  },
-  {
-   "team": "DAL",
-   "player_id": "4683688",
-   "name": "Dereck Lively II",
-   "espn_status": "Out",
-   "detail": "Right Leg Foot",
-   "return_date": "2026-12-14",
-   "comment": "Lively (foot) has been ruled out for Monday's game against Boston.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Foot"
   },
   {
    "team": "DAL",
@@ -325,6 +325,18 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Knee"
+  },
+  {
+   "team": "GS",
+   "player_id": "3134903",
+   "name": "Gary Payton II",
+   "espn_status": "Out",
+   "detail": "Left Leg Knee",
+   "return_date": "2026-12-10",
+   "comment": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Knee"
   },
   {
    "team": "GS",
@@ -428,7 +440,7 @@
    "name": "Bradley Beal",
    "espn_status": "Out",
    "detail": "Right Leg Knee",
-   "return_date": "2026-12-10",
+   "return_date": "2026-12-31",
    "comment": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
    "status": "Out",
    "official_status": null,
@@ -513,7 +525,7 @@
    "espn_status": "Day-To-Day",
    "detail": "Right Leg Ankle",
    "return_date": "2026-12-07",
-   "comment": "Larsson (ankle) is questionable for Monday's game against the Pacers.",
+   "comment": "Larsson (ankle) has been upgraded to probable for Monday's game against the Pacers.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Ankle"
@@ -632,11 +644,23 @@
    "name": "Julian Reese",
    "espn_status": "Day-To-Day",
    "detail": "Right Leg Knee",
-   "return_date": "2026-12-06",
+   "return_date": "2026-12-11",
    "comment": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Knee"
+  },
+  {
+   "team": "NY",
+   "player_id": "4897943",
+   "name": "Dalton Knecht",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Leg Knee",
+   "return_date": "2026-12-08",
+   "comment": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Leg Knee"
   },
   {
    "team": "NY",
@@ -956,8 +980,8 @@
    "name": "Trayce Jackson-Davis",
    "espn_status": "Out",
    "detail": "Left Leg Ankle",
-   "return_date": "2026-12-10",
-   "comment": "Jackson-Davis (ankle) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "return_date": "2026-12-22",
+   "comment": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Ankle"

@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-08T07:00:52-05:00",
- "official_report": "2026-12-08T07:00:00-05:00",
+ "fetched_at": "2026-12-08T12:00:53-05:00",
+ "official_report": "2026-12-08T12:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -330,11 +330,11 @@
    "team": "GS",
    "player_id": "3134903",
    "name": "Gary Payton II",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Left Leg Knee",
    "return_date": "2026-12-10",
    "comment": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Leg Knee"
   },
@@ -630,11 +630,11 @@
    "team": "NO",
    "player_id": "4997538",
    "name": "Karlo Matkovic",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Left Leg Achilles",
    "return_date": "2026-12-10",
    "comment": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Leg Achilles"
   },
@@ -642,11 +642,11 @@
    "team": "NO",
    "player_id": "4683634",
    "name": "Bennedict Mathurin",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Left Leg Foot",
    "return_date": "2026-12-10",
    "comment": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Leg Foot"
   },

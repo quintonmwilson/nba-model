@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-07T18:15:45-05:00",
- "official_report": "2026-12-07T18:15:00-05:00",
+ "fetched_at": "2026-12-08T07:00:52-05:00",
+ "official_report": "2026-12-08T07:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -88,18 +88,6 @@
   },
   {
    "team": "CHA",
-   "player_id": "4395651",
-   "name": "Coby White",
-   "espn_status": "Day-To-Day",
-   "detail": "Torso Back",
-   "return_date": "2026-12-07",
-   "comment": "White (back) is listed as questionable for Monday's game in Toronto.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Torso Back"
-  },
-  {
-   "team": "CHA",
    "player_id": "5061575",
    "name": "Kon Knueppel",
    "espn_status": "Out",
@@ -116,8 +104,8 @@
    "name": "Josh Giddey",
    "espn_status": "Day-To-Day",
    "detail": "Leg Hamstring",
-   "return_date": "2026-12-07",
-   "comment": "Giddey (hamstring) is questionable for Monday's game against the Nets.",
+   "return_date": "2026-12-10",
+   "comment": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Leg Hamstring"
@@ -352,18 +340,6 @@
   },
   {
    "team": "GS",
-   "player_id": "3975",
-   "name": "Stephen Curry",
-   "espn_status": "Out",
-   "detail": "Right Torso Abdomen",
-   "return_date": "2026-12-07",
-   "comment": "Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco Chronicle reports.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Torso Abdomen"
-  },
-  {
-   "team": "GS",
    "player_id": "3102531",
    "name": "Kristaps Porzingis",
    "espn_status": "Out",
@@ -477,7 +453,7 @@
    "espn_status": "Day-To-Day",
    "detail": "Right Leg Calf",
    "return_date": "2026-12-08",
-   "comment": "Coward amassed 12 points (4-12 FG, 2-8 3Pt, 2-2 FT), 10 rebounds and three assists in 32 minutes during Wednesday's 97-89 loss to the Pistons.",
+   "comment": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Calf"
@@ -558,13 +534,25 @@
    "team": "MIA",
    "player_id": "3032977",
    "name": "Giannis Antetokounmpo",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Left Leg Toe",
    "return_date": "2026-12-10",
-   "comment": "Antetokounmpo (toe) is listed as doubtful for Monday's game against the Pacers.",
-   "status": "Out",
+   "comment": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Leg Toe"
+  },
+  {
+   "team": "MIA",
+   "player_id": "6475",
+   "name": "Klay Thompson",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Leg Ankle",
+   "return_date": "2026-12-10",
+   "comment": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Leg Ankle"
   },
   {
    "team": "MIL",

@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-08T18:15:43-05:00",
- "official_report": "2026-12-08T18:15:00-05:00",
+ "fetched_at": "2026-12-09T07:00:59-05:00",
+ "official_report": "2026-12-09T07:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -474,25 +474,13 @@
    "team": "MEM",
    "player_id": "4065733",
    "name": "Ty Jerome",
-   "espn_status": "Out",
-   "detail": "Right Leg Hamstring",
-   "return_date": "2026-12-11",
-   "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Hamstring"
-  },
-  {
-   "team": "MEM",
-   "player_id": "4903027",
-   "name": "Cedric Coward",
    "espn_status": "Day-To-Day",
-   "detail": "Right Leg Calf",
-   "return_date": "2026-12-08",
-   "comment": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
+   "detail": "Right Leg Hamstring",
+   "return_date": "2026-12-12",
+   "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
    "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Right Leg Calf"
+   "reason": "Right Leg Hamstring"
   },
   {
    "team": "MEM",
@@ -500,23 +488,11 @@
    "name": "Jerami Grant",
    "espn_status": "Out",
    "detail": "Left Leg Calf",
-   "return_date": "2026-12-08",
-   "comment": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs.",
+   "return_date": "2026-12-12",
+   "comment": "Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Calf"
-  },
-  {
-   "team": "MEM",
-   "player_id": "4431785",
-   "name": "Scotty Pippen Jr.",
-   "espn_status": "Out",
-   "detail": "Torso Back",
-   "return_date": "2026-12-08",
-   "comment": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Torso Back"
   },
   {
    "team": "MEM",
@@ -704,7 +680,7 @@
    "name": "Dalton Knecht",
    "espn_status": "Day-To-Day",
    "detail": "Left Leg Knee",
-   "return_date": "2026-12-08",
+   "return_date": "2026-12-11",
    "comment": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
    "status": "Day-To-Day",
    "official_status": null,
@@ -978,13 +954,37 @@
    "team": "SA",
    "player_id": "3064560",
    "name": "Luke Kornet",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Other Personal",
-   "return_date": "2026-12-13",
+   "return_date": "2026-12-11",
    "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Other Personal"
+  },
+  {
+   "team": "SA",
+   "player_id": "4395723",
+   "name": "Keldon Johnson",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Hamstring",
+   "return_date": "2026-12-11",
+   "comment": "Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Hamstring"
+  },
+  {
+   "team": "SA",
+   "player_id": "5037871",
+   "name": "Dylan Harper",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Ankle",
+   "return_date": "2026-12-11",
+   "comment": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Ankle"
   },
   {
    "team": "SA",
@@ -992,7 +992,7 @@
    "name": "Tobias Harris",
    "espn_status": "Out",
    "detail": "Left Leg Calf",
-   "return_date": "2026-12-13",
+   "return_date": "2026-12-11",
    "comment": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
    "status": "Out",
    "official_status": null,
@@ -1646,11 +1646,6 @@
     "player_id": "4066757",
     "name": "Sam Merrill",
     "position": "G"
-   },
-   {
-    "player_id": "5177362",
-    "name": "Riley Minix",
-    "position": "F"
    },
    {
     "player_id": "3908809",
@@ -3779,11 +3774,6 @@
     "player_id": "4278129",
     "name": "Deandre Ayton",
     "position": "C"
-   },
-   {
-    "player_id": "4432187",
-    "name": "Reece Beekman",
-    "position": "G"
    },
    {
     "player_id": "4845374",

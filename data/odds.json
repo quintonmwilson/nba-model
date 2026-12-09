@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-09T07:01:02-05:00",
- "alt_fetched": "2026-12-08",
+ "fetched_at": "2026-12-09T12:00:57-05:00",
+ "alt_fetched": "2026-12-09",
  "games": [
   {
    "home_team": "CHA",
@@ -21,12 +21,12 @@
    "away_team": "IND",
    "game_date": "2026-12-10",
    "book": "hardrockbet",
-   "ml_home": 145,
-   "ml_away": -175,
+   "ml_home": 150,
+   "ml_away": -180,
    "spread_home": 4.5,
-   "spread_home_price": -110,
-   "spread_away_price": -110,
-   "total_line": 231.5,
+   "spread_home_price": -105,
+   "spread_away_price": -115,
+   "total_line": 232.5,
    "total_over_price": -110,
    "total_under_price": -110
   },
@@ -50,13 +50,13 @@
    "game_date": "2026-12-10",
    "book": "hardrockbet",
    "ml_home": 125,
-   "ml_away": -150,
+   "ml_away": -145,
    "spread_home": 2.5,
    "spread_home_price": -105,
    "spread_away_price": -115,
-   "total_line": 221.5,
-   "total_over_price": -115,
-   "total_under_price": -105
+   "total_line": 220.5,
+   "total_over_price": -110,
+   "total_under_price": -110
   },
   {
    "home_team": "LAC",
@@ -69,20 +69,20 @@
    "spread_home_price": -110,
    "spread_away_price": -110,
    "total_line": 220.5,
-   "total_over_price": -110,
-   "total_under_price": -110
+   "total_over_price": -115,
+   "total_under_price": -105
   },
   {
    "home_team": "BOS",
    "away_team": "SA",
    "game_date": "2026-12-11",
    "book": "hardrockbet",
-   "ml_home": 120,
+   "ml_home": 125,
    "ml_away": -145,
-   "spread_home": 2.5,
-   "spread_home_price": -105,
-   "spread_away_price": -115,
-   "total_line": 210.5,
+   "spread_home": 3.5,
+   "spread_home_price": -115,
+   "spread_away_price": -105,
+   "total_line": 211.5,
    "total_over_price": -110,
    "total_under_price": -110
   }

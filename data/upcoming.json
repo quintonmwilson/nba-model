@@ -7,11 +7,11 @@
   "neutral": false,
   "home_team": "CHA",
   "away_team": "NY",
-  "total_line": 206.5,
+  "total_line": 207.5,
   "spread_home": 5.5,
-  "ml_home": 186.0,
-  "ml_away": -224.0,
-  "odds_provider": "Draft Kings"
+  "ml_home": 180.0,
+  "ml_away": -217.0,
+  "odds_provider": "DraftKings"
  },
  {
   "game_id": "401937108",
@@ -35,11 +35,11 @@
   "neutral": false,
   "home_team": "WSH",
   "away_team": "IND",
-  "total_line": 231.5,
-  "spread_home": 4.5,
-  "ml_home": 151.0,
-  "ml_away": -180.0,
-  "odds_provider": "Draft Kings"
+  "total_line": 232.5,
+  "spread_home": 5.5,
+  "ml_home": 156.0,
+  "ml_away": -187.0,
+  "odds_provider": "DraftKings"
  },
  {
   "game_id": "401938680",
@@ -63,11 +63,11 @@
   "neutral": false,
   "home_team": "BKN",
   "away_team": "NO",
-  "total_line": 230.5,
+  "total_line": 231.5,
   "spread_home": -1.5,
-  "ml_home": -114.0,
-  "ml_away": -104.0,
-  "odds_provider": "Draft Kings"
+  "ml_home": -116.0,
+  "ml_away": -102.0,
+  "odds_provider": "DraftKings"
  },
  {
   "game_id": "401937111",
@@ -119,11 +119,11 @@
   "neutral": false,
   "home_team": "PHX",
   "away_team": "OKC",
-  "total_line": 222.5,
+  "total_line": 220.5,
   "spread_home": 2.5,
-  "ml_home": 133.0,
-  "ml_away": -158.0,
-  "odds_provider": "Draft Kings"
+  "ml_home": 118.0,
+  "ml_away": -140.0,
+  "odds_provider": "DraftKings"
  },
  {
   "game_id": "401937114",
@@ -175,11 +175,11 @@
   "neutral": false,
   "home_team": "LAC",
   "away_team": "HOU",
-  "total_line": 220.5,
+  "total_line": 221.5,
   "spread_home": 9.5,
-  "ml_home": 319.0,
-  "ml_away": -405.0,
-  "odds_provider": "Draft Kings"
+  "ml_home": 300.0,
+  "ml_away": -378.0,
+  "odds_provider": "DraftKings"
  },
  {
   "game_id": "401909456",
@@ -189,11 +189,11 @@
   "neutral": true,
   "home_team": "BOS",
   "away_team": "SA",
-  "total_line": 210.5,
+  "total_line": 211.5,
   "spread_home": 2.5,
-  "ml_home": 125.0,
-  "ml_away": -148.0,
-  "odds_provider": "Draft Kings"
+  "ml_home": 120.0,
+  "ml_away": -142.0,
+  "odds_provider": "DraftKings"
  },
  {
   "game_id": "401910090",

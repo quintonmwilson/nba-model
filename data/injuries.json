@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-10T12:00:57-05:00",
- "official_report": "2026-12-10T12:00:00-05:00",
+ "fetched_at": "2026-12-10T18:15:52-05:00",
+ "official_report": "2026-12-10T18:15:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -92,8 +92,8 @@
    "name": "Kon Knueppel",
    "espn_status": "Out",
    "detail": "Left Leg Hamstring",
-   "return_date": "2026-12-16",
-   "comment": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of ClutchPoints.com reports.",
+   "return_date": "2026-12-18",
+   "comment": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Hamstring"
@@ -111,16 +111,16 @@
    "reason": "Right Arm Hand"
   },
   {
-   "team": "CHI",
-   "player_id": "4871145",
-   "name": "Josh Giddey",
+   "team": "CLE",
+   "player_id": "5041951",
+   "name": "Meleek Thomas",
    "espn_status": "Day-To-Day",
-   "detail": "Leg Hamstring",
+   "detail": "Other Illness",
    "return_date": "2026-12-10",
-   "comment": "Giddey (hamstring) is probable for Thursday's game against Orlando.",
+   "comment": "Thomas (illness) is doubtful for Thursday's game in Miami.",
    "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Leg Hamstring"
+   "reason": "Other Illness"
   },
   {
    "team": "CLE",
@@ -131,18 +131,6 @@
    "return_date": "2026-12-12",
    "comment": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
    "status": "Out",
-   "official_status": null,
-   "reason": "Other Illness"
-  },
-  {
-   "team": "CLE",
-   "player_id": "5041951",
-   "name": "Meleek Thomas",
-   "espn_status": "Day-To-Day",
-   "detail": "Other Illness",
-   "return_date": "2026-12-10",
-   "comment": "Thomas (illness) is questionable for Thursday's game in Miami.",
-   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Other Illness"
   },
@@ -187,24 +175,24 @@
    "player_id": "4896372",
    "name": "Walter Clayton Jr.",
    "espn_status": "Day-To-Day",
-   "detail": "Left Leg Knee",
-   "return_date": "2026-12-10",
+   "detail": null,
+   "return_date": null,
    "comment": "Clayton (knee) is questionable for Thursday's game against the Trail Blazers.",
    "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Left Leg Knee"
+   "reason": null
   },
   {
    "team": "DAL",
    "player_id": "4278078",
    "name": "P.J. Washington",
    "espn_status": "Day-To-Day",
-   "detail": "Other Illness",
-   "return_date": "2026-12-10",
+   "detail": null,
+   "return_date": null,
    "comment": "Washington (illness) is questionable for Thursday's game against Portland.",
    "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Other Illness"
+   "reason": null
   },
   {
    "team": "DAL",
@@ -256,6 +244,18 @@
   },
   {
    "team": "DET",
+   "player_id": "4432166",
+   "name": "Cade Cunningham",
+   "espn_status": "Out",
+   "detail": "Right Leg Knee",
+   "return_date": "2026-12-27",
+   "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Knee"
+  },
+  {
+   "team": "DET",
    "player_id": "4433621",
    "name": "Jalen Duren",
    "espn_status": "Out",
@@ -292,23 +292,11 @@
   },
   {
    "team": "DET",
-   "player_id": "4432166",
-   "name": "Cade Cunningham",
-   "espn_status": "Out",
-   "detail": "Right Leg Knee",
-   "return_date": "2026-12-13",
-   "comment": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Knee"
-  },
-  {
-   "team": "DET",
    "player_id": "2990962",
    "name": "Taurean Prince",
    "espn_status": "Out",
    "detail": "Right Leg Knee",
-   "return_date": "2026-12-26",
+   "return_date": "2026-12-27",
    "comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
    "status": "Out",
    "official_status": null,
@@ -436,18 +424,6 @@
   },
   {
    "team": "LAL",
-   "player_id": "5060631",
-   "name": "Adou Thiero",
-   "espn_status": "Day-To-Day",
-   "detail": "Other Illness",
-   "return_date": "2026-12-10",
-   "comment": "Thiero (illness) is listed as questionable for Thursday's game against Utah.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Other Illness"
-  },
-  {
-   "team": "LAL",
    "player_id": "3945274",
    "name": "Luka Doncic",
    "espn_status": "Out",
@@ -462,11 +438,11 @@
    "team": "MEM",
    "player_id": "4065733",
    "name": "Ty Jerome",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Right Leg Hamstring",
-   "return_date": "2026-12-12",
-   "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
-   "status": "Day-To-Day",
+   "return_date": "2027-01-03",
+   "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
+   "status": "Out",
    "official_status": null,
    "reason": "Right Leg Hamstring"
   },
@@ -520,18 +496,6 @@
   },
   {
    "team": "MIA",
-   "player_id": "6475",
-   "name": "Klay Thompson",
-   "espn_status": "Day-To-Day",
-   "detail": "Left Leg Ankle",
-   "return_date": "2026-12-10",
-   "comment": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Left Leg Ankle"
-  },
-  {
-   "team": "MIA",
    "player_id": "3032977",
    "name": "Giannis Antetokounmpo",
    "espn_status": "Day-To-Day",
@@ -541,6 +505,18 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Leg Toe"
+  },
+  {
+   "team": "MIL",
+   "player_id": "4277843",
+   "name": "Gary Trent Jr.",
+   "espn_status": "Out",
+   "detail": "Groin Groin",
+   "return_date": "2026-12-12",
+   "comment": "Trent (adductor) is out for Thursday's game against Toronto.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Groin Groin"
   },
   {
    "team": "MIL",
@@ -558,23 +534,11 @@
    "team": "MIN",
    "player_id": "5279133",
    "name": "Joan Beringer",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Left Leg Knee",
-   "return_date": "2026-12-10",
-   "comment": "Beringer (knee) is listed as questionable for Thursday's game against the Kings.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Left Leg Knee"
-  },
-  {
-   "team": "MIN",
-   "player_id": "4432847",
-   "name": "Terrence Shannon Jr.",
-   "espn_status": "Day-To-Day",
-   "detail": "Left Leg Knee",
-   "return_date": "2026-12-10",
-   "comment": "Shannon (knee) is listed as questionable for Thursday's game against the Kings.",
-   "status": "Day-To-Day",
+   "return_date": "2026-12-12",
+   "comment": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
+   "status": "Out",
    "official_status": null,
    "reason": "Left Leg Knee"
   },
@@ -676,6 +640,18 @@
   },
   {
    "team": "NY",
+   "player_id": "3934719",
+   "name": "OG Anunoby",
+   "espn_status": "Out",
+   "detail": "Leg Hamstring",
+   "return_date": "2026-12-12",
+   "comment": "Anunoby (hamstring) is out for Thursday's game against Charlotte.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Leg Hamstring"
+  },
+  {
+   "team": "NY",
    "player_id": "2528426",
    "name": "Jordan Clarkson",
    "espn_status": "Out",
@@ -685,18 +661,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Foot"
-  },
-  {
-   "team": "NY",
-   "player_id": "3934719",
-   "name": "OG Anunoby",
-   "espn_status": "Day-To-Day",
-   "detail": "Right Leg Hamstring",
-   "return_date": "2026-12-10",
-   "comment": "Anunoby (hamstring) is doubtful for Thursday's game against the Hornets.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Right Leg Hamstring"
   },
   {
    "team": "NY",
@@ -825,22 +789,10 @@
    "espn_status": "Out",
    "detail": "Not Specified Leg Hamstring",
    "return_date": "2026-12-12",
-   "comment": "Wade (hamstring/illness) won't play in Thursday's game against the Pistons.",
+   "comment": "Wade (hamstring/illness) completed an on-court workout Thursday, Noah Levick of NBC Sports Philadelphia reports.",
    "status": "Out",
    "official_status": null,
    "reason": "Not Specified Leg Hamstring"
-  },
-  {
-   "team": "PHI",
-   "player_id": "5105637",
-   "name": "Adem Bona",
-   "espn_status": "Day-To-Day",
-   "detail": "Torso Back",
-   "return_date": "2026-12-10",
-   "comment": "Bona (back) is probable for Thursday's game against the Pistons, Keith Pompey of The Philadelphia Inquirer reports.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Torso Back"
   },
   {
    "team": "PHI",
@@ -865,6 +817,18 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Achilles"
+  },
+  {
+   "team": "PHX",
+   "player_id": "3913174",
+   "name": "Luke Kennard",
+   "espn_status": "Day-To-Day",
+   "detail": "Torso Back",
+   "return_date": "2026-12-10",
+   "comment": "Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Torso Back"
   },
   {
    "team": "PHX",
@@ -952,6 +916,54 @@
   },
   {
    "team": "SA",
+   "player_id": "3064560",
+   "name": "Luke Kornet",
+   "espn_status": "Out",
+   "detail": "Other Personal",
+   "return_date": "2026-12-13",
+   "comment": "Kornet (personal) has been ruled out for Friday's NBA Cup championship game against Boston.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Other Personal"
+  },
+  {
+   "team": "SA",
+   "player_id": "6440",
+   "name": "Tobias Harris",
+   "espn_status": "Out",
+   "detail": "Left Leg Calf",
+   "return_date": "2026-12-13",
+   "comment": "Harris (calf) has been ruled out for Friday's game against Boston.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Calf"
+  },
+  {
+   "team": "SA",
+   "player_id": "5037871",
+   "name": "Dylan Harper",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Ankle",
+   "return_date": "2026-12-11",
+   "comment": "Harper (ankle) is listed as questionable for Friday's game against Boston.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Ankle"
+  },
+  {
+   "team": "SA",
+   "player_id": "5104157",
+   "name": "Victor Wembanyama",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Leg Knee",
+   "return_date": "2026-12-11",
+   "comment": "Wembanyama is questionable for Friday's NBA Cup championship game against Boston due to a left knee contusion.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Leg Knee"
+  },
+  {
+   "team": "SA",
    "player_id": "4395723",
    "name": "Keldon Johnson",
    "espn_status": "Out",
@@ -961,42 +973,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Hamstring"
-  },
-  {
-   "team": "SA",
-   "player_id": "3064560",
-   "name": "Luke Kornet",
-   "espn_status": "Day-To-Day",
-   "detail": "Other Personal",
-   "return_date": "2026-12-11",
-   "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Other Personal"
-  },
-  {
-   "team": "SA",
-   "player_id": "5037871",
-   "name": "Dylan Harper",
-   "espn_status": "Day-To-Day",
-   "detail": "Right Leg Ankle",
-   "return_date": "2026-12-11",
-   "comment": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Right Leg Ankle"
-  },
-  {
-   "team": "SA",
-   "player_id": "6440",
-   "name": "Tobias Harris",
-   "espn_status": "Out",
-   "detail": "Left Leg Calf",
-   "return_date": "2026-12-11",
-   "comment": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Calf"
   },
   {
    "team": "SA",

@@ -7,10 +7,10 @@
   "neutral": false,
   "home_team": "CHA",
   "away_team": "NY",
-  "total_line": 208.5,
+  "total_line": 207.5,
   "spread_home": 4.5,
-  "ml_home": 165.0,
-  "ml_away": -197.0,
+  "ml_home": 151.0,
+  "ml_away": -180.0,
   "odds_provider": "Draft Kings"
  },
  {
@@ -21,10 +21,10 @@
   "neutral": false,
   "home_team": "ORL",
   "away_team": "CHI",
-  "total_line": 222.5,
-  "spread_home": -8.5,
-  "ml_home": -324.0,
-  "ml_away": 261.0,
+  "total_line": 221.5,
+  "spread_home": -9.5,
+  "ml_home": -352.0,
+  "ml_away": 281.0,
   "odds_provider": "Draft Kings"
  },
  {
@@ -36,9 +36,9 @@
   "home_team": "WSH",
   "away_team": "IND",
   "total_line": 233.5,
-  "spread_home": 4.5,
-  "ml_home": 164.0,
-  "ml_away": -197.0,
+  "spread_home": 5.5,
+  "ml_home": 170.0,
+  "ml_away": -204.0,
   "odds_provider": "Draft Kings"
  },
  {
@@ -51,8 +51,8 @@
   "away_team": "DET",
   "total_line": 213.5,
   "spread_home": -4.5,
-  "ml_home": -197.0,
-  "ml_away": 164.0,
+  "ml_home": -190.0,
+  "ml_away": 159.0,
   "odds_provider": "Draft Kings"
  },
  {
@@ -63,10 +63,10 @@
   "neutral": false,
   "home_team": "BKN",
   "away_team": "NO",
-  "total_line": 230.5,
-  "spread_home": -1.5,
-  "ml_home": -111.0,
-  "ml_away": -107.0,
+  "total_line": 228.5,
+  "spread_home": 1.5,
+  "ml_home": -103.0,
+  "ml_away": -115.0,
   "odds_provider": "Draft Kings"
  },
  {
@@ -77,10 +77,10 @@
   "neutral": false,
   "home_team": "MIA",
   "away_team": "CLE",
-  "total_line": 234.5,
+  "total_line": 233.5,
   "spread_home": -1.5,
-  "ml_home": -125.0,
-  "ml_away": 106.0,
+  "ml_home": -124.0,
+  "ml_away": 105.0,
   "odds_provider": "Draft Kings"
  },
  {
@@ -91,10 +91,10 @@
   "neutral": false,
   "home_team": "MIL",
   "away_team": "TOR",
-  "total_line": 227.5,
+  "total_line": 228.5,
   "spread_home": 6.5,
-  "ml_home": 219.0,
-  "ml_away": -267.0,
+  "ml_home": 226.0,
+  "ml_away": -276.0,
   "odds_provider": "Draft Kings"
  },
  {
@@ -105,10 +105,10 @@
   "neutral": false,
   "home_team": "DAL",
   "away_team": "POR",
-  "total_line": 225.5,
+  "total_line": 226.5,
   "spread_home": -1.5,
-  "ml_home": -119.0,
-  "ml_away": 101.0,
+  "ml_home": -125.0,
+  "ml_away": 106.0,
   "odds_provider": "Draft Kings"
  },
  {
@@ -119,7 +119,7 @@
   "neutral": false,
   "home_team": "PHX",
   "away_team": "OKC",
-  "total_line": 220.5,
+  "total_line": 223.5,
   "spread_home": 3.5,
   "ml_home": 140.0,
   "ml_away": -166.0,
@@ -135,8 +135,8 @@
   "away_team": "DEN",
   "total_line": 232.5,
   "spread_home": 1.5,
-  "ml_home": -107.0,
-  "ml_away": -111.0,
+  "ml_home": 103.0,
+  "ml_away": -121.0,
   "odds_provider": "Draft Kings"
  },
  {
@@ -161,10 +161,10 @@
   "neutral": false,
   "home_team": "SAC",
   "away_team": "MIN",
-  "total_line": 215.5,
-  "spread_home": 9.5,
-  "ml_home": 320.0,
-  "ml_away": -408.0,
+  "total_line": 216.5,
+  "spread_home": 10.5,
+  "ml_home": 343.0,
+  "ml_away": -440.0,
   "odds_provider": "Draft Kings"
  },
  {
@@ -189,10 +189,10 @@
   "neutral": true,
   "home_team": "BOS",
   "away_team": "SA",
-  "total_line": 212.5,
-  "spread_home": 2.5,
-  "ml_home": 130.0,
-  "ml_away": -155.0,
+  "total_line": 211.5,
+  "spread_home": 1.5,
+  "ml_home": 110.0,
+  "ml_away": -130.0,
   "odds_provider": "Draft Kings"
  },
  {

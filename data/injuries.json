@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-09T18:15:36-05:00",
- "official_report": "2026-12-09T18:15:00-05:00",
+ "fetched_at": "2026-12-10T07:00:51-05:00",
+ "official_report": "2026-12-10T07:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -244,18 +244,6 @@
   },
   {
    "team": "DEN",
-   "player_id": "3936299",
-   "name": "Jamal Murray",
-   "espn_status": "Day-To-Day",
-   "detail": "Left Leg Ankle",
-   "return_date": "2026-12-10",
-   "comment": "Murray (ankle) did not participate in Tuesday's practice, per Bennett Durando of The Denver Post",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Left Leg Ankle"
-  },
-  {
-   "team": "DEN",
    "player_id": "4592427",
    "name": "Spencer Jones",
    "espn_status": "Out",
@@ -417,7 +405,7 @@
    "espn_status": "Out",
    "detail": "Right Leg Toe",
    "return_date": "2026-12-10",
-   "comment": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
+   "comment": "Niederhauser (toe) is questionable for Thursday's game against the Rockets.",
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Toe"
@@ -448,27 +436,27 @@
   },
   {
    "team": "LAL",
-   "player_id": "3945274",
-   "name": "Luka Doncic",
+   "player_id": "5060631",
+   "name": "Adou Thiero",
    "espn_status": "Day-To-Day",
-   "detail": "Leg Calf",
+   "detail": "Other Illness",
    "return_date": "2026-12-10",
-   "comment": "Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports.",
+   "comment": "Thiero (illness) is listed as questionable for Thursday's game against Utah.",
    "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Leg Calf"
+   "reason": "Other Illness"
   },
   {
    "team": "LAL",
-   "player_id": "4066457",
-   "name": "Austin Reaves",
-   "espn_status": "Day-To-Day",
-   "detail": "Leg Heel",
-   "return_date": "2026-12-10",
-   "comment": "Reaves (heel) did not practice Tuesday, according to Benjamin Royer of The Orange County Register.",
-   "status": "Day-To-Day",
+   "player_id": "3945274",
+   "name": "Luka Doncic",
+   "espn_status": "Out",
+   "detail": "Right Leg Calf",
+   "return_date": "2026-12-14",
+   "comment": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
+   "status": "Out",
    "official_status": null,
-   "reason": "Leg Heel"
+   "reason": "Right Leg Calf"
   },
   {
    "team": "MEM",
@@ -568,6 +556,54 @@
   },
   {
    "team": "MIN",
+   "player_id": "5279133",
+   "name": "Joan Beringer",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Leg Knee",
+   "return_date": "2026-12-10",
+   "comment": "Beringer (knee) is listed as questionable for Thursday's game against the Kings.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Leg Knee"
+  },
+  {
+   "team": "MIN",
+   "player_id": "4432847",
+   "name": "Terrence Shannon Jr.",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Leg Knee",
+   "return_date": "2026-12-10",
+   "comment": "Shannon (knee) is listed as questionable for Thursday's game against the Kings.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Leg Knee"
+  },
+  {
+   "team": "MIN",
+   "player_id": "4432247",
+   "name": "Jaylen Clark",
+   "espn_status": "Out",
+   "detail": "Right Leg Hamstring",
+   "return_date": "2026-12-12",
+   "comment": "Clark (hamstring) is out for Thursday's game in Sacramento.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Hamstring"
+  },
+  {
+   "team": "MIN",
+   "player_id": "4432816",
+   "name": "LaMelo Ball",
+   "espn_status": "Out",
+   "detail": "Left Leg Ankle",
+   "return_date": "2026-12-12",
+   "comment": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Ankle"
+  },
+  {
+   "team": "MIN",
    "player_id": "3934673",
    "name": "Donte DiVincenzo",
    "espn_status": "Out",
@@ -577,42 +613,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Achilles"
-  },
-  {
-   "team": "MIN",
-   "player_id": "4432247",
-   "name": "Jaylen Clark",
-   "espn_status": "Out",
-   "detail": "Right Leg Hamstring",
-   "return_date": "2026-12-10",
-   "comment": "Clark (hamstring) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Hamstring"
-  },
-  {
-   "team": "MIN",
-   "player_id": "4431671",
-   "name": "Jaden McDaniels",
-   "espn_status": "Day-To-Day",
-   "detail": "Other Illness",
-   "return_date": "2026-12-10",
-   "comment": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Other Illness"
-  },
-  {
-   "team": "MIN",
-   "player_id": "4432816",
-   "name": "LaMelo Ball",
-   "espn_status": "Out",
-   "detail": "Left Leg Ankle",
-   "return_date": "2026-12-10",
-   "comment": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Ankle"
   },
   {
    "team": "MIN",
@@ -704,8 +704,8 @@
    "name": "Jaylin Williams",
    "espn_status": "Out",
    "detail": "Torso Back",
-   "return_date": "2026-12-10",
-   "comment": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
+   "return_date": "2026-12-13",
+   "comment": "Williams (back) has been ruled out for Thursday's game against the Suns.",
    "status": "Out",
    "official_status": null,
    "reason": "Torso Back"
@@ -812,7 +812,7 @@
    "name": "Dean Wade",
    "espn_status": "Out",
    "detail": "Not Specified Leg Hamstring",
-   "return_date": "2026-12-10",
+   "return_date": "2026-12-12",
    "comment": "Wade (hamstring/illness) won't play in Thursday's game against the Pistons.",
    "status": "Out",
    "official_status": null,
@@ -1052,11 +1052,23 @@
    "name": "Lauri Markkanen",
    "espn_status": "Out",
    "detail": "Right Arm Hand",
-   "return_date": "2027-01-04",
-   "comment": "Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake City reports.",
+   "return_date": "2026-12-10",
+   "comment": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers.",
    "status": "Out",
    "official_status": null,
    "reason": "Right Arm Hand"
+  },
+  {
+   "team": "UTAH",
+   "player_id": "3133602",
+   "name": "Svi Mykhailiuk",
+   "espn_status": "Out",
+   "detail": "Left Leg Calf",
+   "return_date": "2026-12-12",
+   "comment": "Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Calf"
   },
   {
    "team": "UTAH",
@@ -1069,18 +1081,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Knee"
-  },
-  {
-   "team": "UTAH",
-   "player_id": "3133602",
-   "name": "Svi Mykhailiuk",
-   "espn_status": "Out",
-   "detail": "Left Leg Calf",
-   "return_date": "2026-12-10",
-   "comment": "Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Calf"
   },
   {
    "team": "UTAH",

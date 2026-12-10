@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-10T07:00:51-05:00",
- "official_report": "2026-12-10T07:00:00-05:00",
+ "fetched_at": "2026-12-10T12:00:57-05:00",
+ "official_report": "2026-12-10T12:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -100,6 +100,18 @@
   },
   {
    "team": "CHI",
+   "player_id": "5095151",
+   "name": "Caleb Wilson",
+   "espn_status": "Out",
+   "detail": "Right Arm Hand",
+   "return_date": "2026-12-21",
+   "comment": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Arm Hand"
+  },
+  {
+   "team": "CHI",
    "player_id": "4871145",
    "name": "Josh Giddey",
    "espn_status": "Day-To-Day",
@@ -109,18 +121,6 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Leg Hamstring"
-  },
-  {
-   "team": "CHI",
-   "player_id": "5095151",
-   "name": "Caleb Wilson",
-   "espn_status": "Out",
-   "detail": "Right Arm Hand",
-   "return_date": "2026-12-13",
-   "comment": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Arm Hand"
   },
   {
    "team": "CLE",
@@ -628,6 +628,30 @@
   },
   {
    "team": "NO",
+   "player_id": "3442",
+   "name": "DeAndre Jordan",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Illness",
+   "return_date": "2026-12-10",
+   "comment": "Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Other Illness"
+  },
+  {
+   "team": "NO",
+   "player_id": "4997538",
+   "name": "Karlo Matkovic",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Leg Achilles",
+   "return_date": "2026-12-10",
+   "comment": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Leg Achilles"
+  },
+  {
+   "team": "NO",
    "player_id": "4683634",
    "name": "Bennedict Mathurin",
    "espn_status": "Day-To-Day",
@@ -637,18 +661,6 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Leg Foot"
-  },
-  {
-   "team": "NO",
-   "player_id": "4997538",
-   "name": "Karlo Matkovic",
-   "espn_status": "Day-To-Day",
-   "detail": "Left Leg Achilles",
-   "return_date": "2026-12-10",
-   "comment": "Matkovic (Achilles) is probable for Thursday's game against the Nets.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Left Leg Achilles"
   },
   {
    "team": "NO",
@@ -892,18 +904,6 @@
   },
   {
    "team": "POR",
-   "player_id": "5217746",
-   "name": "Yang Hansen",
-   "espn_status": "Out",
-   "detail": "Left Leg Ankle",
-   "return_date": "2026-12-11",
-   "comment": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Ankle"
-  },
-  {
-   "team": "POR",
    "player_id": "4578893",
    "name": "Vit Krejci",
    "espn_status": "Out",
@@ -952,6 +952,18 @@
   },
   {
    "team": "SA",
+   "player_id": "4395723",
+   "name": "Keldon Johnson",
+   "espn_status": "Out",
+   "detail": "Right Leg Hamstring",
+   "return_date": "2027-01-01",
+   "comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Hamstring"
+  },
+  {
+   "team": "SA",
    "player_id": "3064560",
    "name": "Luke Kornet",
    "espn_status": "Day-To-Day",
@@ -961,18 +973,6 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Other Personal"
-  },
-  {
-   "team": "SA",
-   "player_id": "4395723",
-   "name": "Keldon Johnson",
-   "espn_status": "Day-To-Day",
-   "detail": "Right Leg Hamstring",
-   "return_date": "2026-12-11",
-   "comment": "Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Right Leg Hamstring"
   },
   {
    "team": "SA",

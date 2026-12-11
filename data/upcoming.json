@@ -7,10 +7,10 @@
   "neutral": true,
   "home_team": "BOS",
   "away_team": "SA",
-  "total_line": 213.5,
-  "spread_home": 2.5,
-  "ml_home": 114.0,
-  "ml_away": -135.0,
+  "total_line": 214.5,
+  "spread_home": 1.5,
+  "ml_home": 110.0,
+  "ml_away": -130.0,
   "odds_provider": "DraftKings"
  },
  {

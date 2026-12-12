@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-12T07:00:53-05:00",
- "official_report": "2026-12-12T07:00:00-05:00",
+ "fetched_at": "2026-12-12T12:00:46-05:00",
+ "official_report": "2026-12-12T12:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -716,7 +716,7 @@
    "name": "Alex Morales",
    "espn_status": "Day-To-Day",
    "detail": "Left Arm Thumb",
-   "return_date": "2026-12-12",
+   "return_date": "2026-12-13",
    "comment": "Morales is questionable for Saturday's game against the 76ers due to a sprained left thumb.",
    "status": "Day-To-Day",
    "official_status": null,

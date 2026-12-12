@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-11T18:15:36-05:00",
- "official_report": "2026-12-11T18:15:00-05:00",
+ "fetched_at": "2026-12-12T07:00:53-05:00",
+ "official_report": "2026-12-12T07:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -525,7 +525,7 @@
    "espn_status": "Day-To-Day",
    "detail": "Left Leg Knee",
    "return_date": "2026-12-12",
-   "comment": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
+   "comment": "Beringer (knee) is listed as questionable for Saturday's game against the Suns.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Leg Knee"
@@ -537,7 +537,7 @@
    "espn_status": "Out",
    "detail": "Right Leg Hamstring",
    "return_date": "2026-12-12",
-   "comment": "Clark (hamstring) is out for Thursday's game in Sacramento.",
+   "comment": "Clark (hamstring) is listed as questionable for Saturday's game against the Suns, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Hamstring"
@@ -548,8 +548,8 @@
    "name": "LaMelo Ball",
    "espn_status": "Out",
    "detail": "Left Leg Ankle",
-   "return_date": "2026-12-12",
-   "comment": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento.",
+   "return_date": "2026-12-14",
+   "comment": "Ball (ankle) has been cleared for full-contact, 5-on-5 work, but he will remain sidelined for Saturday's game in Phoenix, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Ankle"
@@ -813,7 +813,7 @@
    "espn_status": "Day-To-Day",
    "detail": "Torso Back",
    "return_date": "2026-12-12",
-   "comment": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
+   "comment": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Torso Back"
@@ -834,11 +834,11 @@
    "team": "POR",
    "player_id": "3995",
    "name": "Jrue Holiday",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Left Arm Shoulder",
-   "return_date": "2026-12-12",
-   "comment": "Holiday (shoulder) is out for Thursday's game in Dallas.",
-   "status": "Day-To-Day",
+   "return_date": "2026-12-15",
+   "comment": "Holiday (shoulder) won't play in Saturday's game against the Hawks.",
+   "status": "Out",
    "official_status": null,
    "reason": "Left Arm Shoulder"
   },
@@ -849,7 +849,7 @@
    "espn_status": "Out",
    "detail": "Right Leg Calf",
    "return_date": "2026-12-12",
-   "comment": "Lillard (calf) is out for Thursday's game against Dallas.",
+   "comment": "Lillard (calf) is doubtful for Saturday's game against the Hawks.",
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Calf"
@@ -904,27 +904,15 @@
   },
   {
    "team": "SA",
-   "player_id": "5037871",
-   "name": "Dylan Harper",
+   "player_id": "4066259",
+   "name": "De'Aaron Fox",
    "espn_status": "Day-To-Day",
-   "detail": "Right Leg Ankle",
-   "return_date": "2026-12-11",
-   "comment": "ESPN's Shams Charania reports Friday that Harper (ankle) is expected to play in the NBA Cup Final against the Celtics.",
+   "detail": "Right Leg Hamstring",
+   "return_date": "2026-12-13",
+   "comment": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports.",
    "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Right Leg Ankle"
-  },
-  {
-   "team": "SA",
-   "player_id": "5104157",
-   "name": "Victor Wembanyama",
-   "espn_status": "Day-To-Day",
-   "detail": "Left Leg Knee",
-   "return_date": "2026-12-11",
-   "comment": "ESPN's Shams Charania reports Friday that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Left Leg Knee"
+   "reason": "Right Leg Hamstring"
   },
   {
    "team": "SA",
@@ -1005,10 +993,22 @@
    "espn_status": "Out",
    "detail": "Left Leg Calf",
    "return_date": "2026-12-12",
-   "comment": "Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers.",
+   "comment": "Mykhailiuk (calf) is listed as questionable for Saturday's game against the Nuggets.",
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Calf"
+  },
+  {
+   "team": "UTAH",
+   "player_id": "3102530",
+   "name": "Jusuf Nurkic",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Illness",
+   "return_date": "2026-12-12",
+   "comment": "Nurkic is questionable for Saturday's game against the Nuggets due to an illness.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Other Illness"
   },
   {
    "team": "UTAH",

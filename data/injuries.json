@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-12T12:00:46-05:00",
- "official_report": "2026-12-12T12:00:00-05:00",
+ "fetched_at": "2026-12-12T18:15:43-05:00",
+ "official_report": "2026-12-12T18:15:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -63,14 +63,62 @@
    "reason": "Right Leg Knee"
   },
   {
+   "team": "BOS",
+   "player_id": "4251",
+   "name": "Paul George",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Rest",
+   "return_date": "2026-12-13",
+   "comment": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Other Rest"
+  },
+  {
+   "team": "BOS",
+   "player_id": "4397424",
+   "name": "Neemias Queta",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Rest",
+   "return_date": "2026-12-13",
+   "comment": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Other Rest"
+  },
+  {
+   "team": "BKN",
+   "player_id": "4277956",
+   "name": "Jordan Poole",
+   "espn_status": "Day-To-Day",
+   "detail": "Not Injury Related",
+   "return_date": "2026-12-13",
+   "comment": "Poole (trade pending) is considered questionable for Sunday's game against the Celtics, C.J. Holmes of the New York Daily News reports.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Not Injury Related"
+  },
+  {
+   "team": "BKN",
+   "player_id": "4397688",
+   "name": "Trey Murphy III",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Undisclosed",
+   "return_date": "2026-12-13",
+   "comment": "Murphy (trade pending) is being listed as questionable for Sunday's tilt with the Celtics, C.J. Holmes of the New York Daily News reports.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Other Undisclosed"
+  },
+  {
    "team": "BKN",
    "player_id": "4702670",
    "name": "Grant Nelson",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Right Leg Ankle",
-   "return_date": "2026-12-13",
-   "comment": "Nelson won't return to Thursday's game against New Orleans due to a right ankle sprain. He'll finish with two points (1-2 FG, three rebounds, five assists and one block in 16 minutes.",
-   "status": "Day-To-Day",
+   "return_date": "2026-12-14",
+   "comment": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
+   "status": "Out",
    "official_status": null,
    "reason": "Right Leg Ankle"
   },
@@ -109,6 +157,30 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Hamstring"
+  },
+  {
+   "team": "CHI",
+   "player_id": "5044385",
+   "name": "Leonard Miller",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Illness",
+   "return_date": "2026-12-13",
+   "comment": "Miller is questionable for Sunday's game against the Rockets due to illness.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Other Illness"
+  },
+  {
+   "team": "CHI",
+   "player_id": "2595516",
+   "name": "Norman Powell",
+   "espn_status": "Out",
+   "detail": "Right Leg Hamstring",
+   "return_date": "2026-12-14",
+   "comment": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Hamstring"
   },
   {
    "team": "CHI",
@@ -172,6 +244,18 @@
   },
   {
    "team": "DAL",
+   "player_id": "6442",
+   "name": "Kyrie Irving",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Arm Thumb",
+   "return_date": "2026-12-14",
+   "comment": "Mavericks head coach Dusty May stated Irving suffered a fractured left thumb in Thursday's 129-95 win over Phoenix, Mike Curtis of The Dallas Morning News reports.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Arm Thumb"
+  },
+  {
+   "team": "DAL",
    "player_id": "4683688",
    "name": "Dereck Lively II",
    "espn_status": "Out",
@@ -220,25 +304,13 @@
   },
   {
    "team": "DET",
-   "player_id": "4433621",
-   "name": "Jalen Duren",
-   "espn_status": "Out",
-   "detail": "Left Leg Ankle",
-   "return_date": "2026-12-13",
-   "comment": "Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, Hunter Patterson of The Athletic reports.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Ankle"
-  },
-  {
-   "team": "DET",
    "player_id": "4278562",
    "name": "Paul Reed",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Right Leg Ankle",
-   "return_date": "2026-12-13",
-   "comment": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
-   "status": "Day-To-Day",
+   "return_date": "2026-12-14",
+   "comment": "Reed (ankle) has been ruled out for Sunday's game against the Pacers.",
+   "status": "Out",
    "official_status": null,
    "reason": "Right Leg Ankle"
   },
@@ -246,13 +318,25 @@
    "team": "DET",
    "player_id": "2596112",
    "name": "Javonte Green",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Left Groin Groin",
-   "return_date": "2026-12-13",
-   "comment": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
-   "status": "Day-To-Day",
+   "return_date": "2026-12-14",
+   "comment": "Green (groin) is out for Sunday's game in Indiana.",
+   "status": "Out",
    "official_status": null,
    "reason": "Left Groin Groin"
+  },
+  {
+   "team": "DET",
+   "player_id": "4433621",
+   "name": "Jalen Duren",
+   "espn_status": "Out",
+   "detail": "Left Leg Ankle",
+   "return_date": "2026-12-13",
+   "comment": "Duren (ankle) won't play Sunday against the Pacers.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Ankle"
   },
   {
    "team": "DET",
@@ -285,10 +369,22 @@
    "espn_status": "Day-To-Day",
    "detail": "Not Specified Torso Back",
    "return_date": "2026-12-12",
-   "comment": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness.",
+   "comment": "Melton (back) is listed as probable for Saturday's game versus the Cavaliers.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Not Specified Torso Back"
+  },
+  {
+   "team": "GS",
+   "player_id": "6589",
+   "name": "Draymond Green",
+   "espn_status": "Out",
+   "detail": "Right Arm Shoulder",
+   "return_date": "2026-12-14",
+   "comment": "Green (shoulder) is listed as out for Saturday's game in Cleveland.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Arm Shoulder"
   },
   {
    "team": "GS",
@@ -301,18 +397,6 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Leg Quadriceps"
-  },
-  {
-   "team": "GS",
-   "player_id": "6589",
-   "name": "Draymond Green",
-   "espn_status": "Day-To-Day",
-   "detail": "Not Specified Head Neck",
-   "return_date": "2026-12-12",
-   "comment": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Not Specified Head Neck"
   },
   {
    "team": "GS",
@@ -349,6 +433,18 @@
    "status": "Out",
    "official_status": null,
    "reason": "Other Illness"
+  },
+  {
+   "team": "IND",
+   "player_id": "4396993",
+   "name": "Tyrese Haliburton",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Calf",
+   "return_date": "2026-12-13",
+   "comment": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Calf"
   },
   {
    "team": "IND",
@@ -474,11 +570,11 @@
    "team": "MIA",
    "player_id": "4601025",
    "name": "Pelle Larsson",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Leg Ankle",
-   "return_date": "2026-12-12",
-   "comment": "Larsson (ankle) is doubtful for Saturday's game against the Knicks.",
-   "status": "Day-To-Day",
+   "return_date": "2026-12-14",
+   "comment": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks.",
+   "status": "Out",
    "official_status": null,
    "reason": "Leg Ankle"
   },
@@ -486,13 +582,13 @@
    "team": "MIL",
    "player_id": "4277843",
    "name": "Gary Trent Jr.",
-   "espn_status": "Day-To-Day",
-   "detail": "Groin Groin",
-   "return_date": "2026-12-12",
-   "comment": "Trent (adductor) is listed as questionable for Saturday's game at Memphis.",
-   "status": "Day-To-Day",
+   "espn_status": "Out",
+   "detail": "Left Groin Groin",
+   "return_date": "2026-12-14",
+   "comment": "Trent (groin) won't play Saturday against the Grizzlies.",
+   "status": "Out",
    "official_status": null,
-   "reason": "Groin Groin"
+   "reason": "Left Groin Groin"
   },
   {
    "team": "MIL",
@@ -517,6 +613,18 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Knee"
+  },
+  {
+   "team": "MIN",
+   "player_id": "4432847",
+   "name": "Terrence Shannon Jr.",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Arm Wrist",
+   "return_date": "2026-12-12",
+   "comment": "Shannon (wrist) is listed as questionable for Saturday's game versus Phoenix.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Arm Wrist"
   },
   {
    "team": "MIN",
@@ -601,18 +709,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Foot"
-  },
-  {
-   "team": "NO",
-   "player_id": "4683742",
-   "name": "Julian Reese",
-   "espn_status": "Day-To-Day",
-   "detail": "Right Leg Knee",
-   "return_date": "2026-12-11",
-   "comment": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Right Leg Knee"
   },
   {
    "team": "NY",
@@ -714,11 +810,11 @@
    "team": "ORL",
    "player_id": "4593034",
    "name": "Alex Morales",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Left Arm Thumb",
-   "return_date": "2026-12-13",
+   "return_date": "2026-12-14",
    "comment": "Morales is questionable for Saturday's game against the 76ers due to a sprained left thumb.",
-   "status": "Day-To-Day",
+   "status": "Out",
    "official_status": null,
    "reason": "Left Arm Thumb"
   },
@@ -928,18 +1024,6 @@
   },
   {
    "team": "SA",
-   "player_id": "6440",
-   "name": "Tobias Harris",
-   "espn_status": "Out",
-   "detail": "Left Leg Calf",
-   "return_date": "2026-12-13",
-   "comment": "Harris (calf) has been ruled out for Friday's game against Boston.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Calf"
-  },
-  {
-   "team": "SA",
    "player_id": "4395723",
    "name": "Keldon Johnson",
    "espn_status": "Out",
@@ -964,12 +1048,24 @@
   },
   {
    "team": "TOR",
+   "player_id": "5093267",
+   "name": "Collin Murray-Boyles",
+   "espn_status": "Day-To-Day",
+   "detail": "Not Specified Leg Lower Leg",
+   "return_date": "2026-12-13",
+   "comment": "Murray-Boyles is questionable for Sunday's game against the Thunder due to a shin contusion, Josh Lewenberg of TSN.ca reports.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Not Specified Leg Lower Leg"
+  },
+  {
+   "team": "TOR",
    "player_id": "6450",
    "name": "Kawhi Leonard",
    "espn_status": "Out",
    "detail": "Left Leg Knee",
    "return_date": "2026-12-22",
-   "comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports.",
+   "comment": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.",
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Knee"
@@ -1036,6 +1132,18 @@
   },
   {
    "team": "WSH",
+   "player_id": "4278129",
+   "name": "Deandre Ayton",
+   "espn_status": "Day-To-Day",
+   "detail": "Leg Achilles",
+   "return_date": "2026-12-12",
+   "comment": "Ayton (illness) is listed as questionable for Saturday's game versus the Hornets.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Leg Achilles"
+  },
+  {
+   "team": "WSH",
    "player_id": "4997537",
    "name": "Tristan Vukcevic",
    "espn_status": "Out",
@@ -1045,18 +1153,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Torso Hip"
-  },
-  {
-   "team": "WSH",
-   "player_id": "5105841",
-   "name": "Felix Okpara",
-   "espn_status": "Suspension",
-   "detail": "Other Suspension",
-   "return_date": "2026-12-12",
-   "comment": "Okpara (illness) is available for Friday's game against Toronto.",
-   "status": "Suspension",
-   "official_status": null,
-   "reason": "Other Suspension"
   },
   {
    "team": "WSH",

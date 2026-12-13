@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-13T12:00:49-05:00",
- "official_report": "2026-12-13T12:00:00-05:00",
+ "fetched_at": "2026-12-13T18:15:48-05:00",
+ "official_report": "2026-12-13T18:15:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -76,6 +76,30 @@
   },
   {
    "team": "BOS",
+   "player_id": "4397424",
+   "name": "Neemias Queta",
+   "espn_status": "Out",
+   "detail": "Other Rest",
+   "return_date": "2026-12-14",
+   "comment": "Queta (rest) is listed as out for Sunday's game versus the Nets.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Other Rest"
+  },
+  {
+   "team": "BOS",
+   "player_id": "4251",
+   "name": "Paul George",
+   "espn_status": "Out",
+   "detail": "Other Rest",
+   "return_date": "2026-12-14",
+   "comment": "George (rest) is listed as out for Sunday's game versus the Nets.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Other Rest"
+  },
+  {
+   "team": "BOS",
    "player_id": "4066354",
    "name": "Payton Pritchard",
    "espn_status": "Out",
@@ -85,30 +109,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Other Personal"
-  },
-  {
-   "team": "BOS",
-   "player_id": "4251",
-   "name": "Paul George",
-   "espn_status": "Day-To-Day",
-   "detail": "Other Rest",
-   "return_date": "2026-12-13",
-   "comment": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Other Rest"
-  },
-  {
-   "team": "BOS",
-   "player_id": "4397424",
-   "name": "Neemias Queta",
-   "espn_status": "Day-To-Day",
-   "detail": "Other Rest",
-   "return_date": "2026-12-13",
-   "comment": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Other Rest"
   },
   {
    "team": "BKN",
@@ -162,11 +162,11 @@
    "team": "CHI",
    "player_id": "5044385",
    "name": "Leonard Miller",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Other Illness",
-   "return_date": "2026-12-13",
-   "comment": "Miller is questionable for Sunday's game against the Rockets due to illness.",
-   "status": "Day-To-Day",
+   "return_date": "2026-12-14",
+   "comment": "Miller (illness) is listed as out for Sunday's game versus Houston.",
+   "status": "Out",
    "official_status": null,
    "reason": "Other Illness"
   },
@@ -352,13 +352,25 @@
   },
   {
    "team": "GS",
+   "player_id": "3134903",
+   "name": "Gary Payton II",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Leg Knee",
+   "return_date": "2026-12-14",
+   "comment": "Payton is questionable for Monday's game against the Grizzlies due to left knee swelling.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Leg Knee"
+  },
+  {
+   "team": "GS",
    "player_id": "6589",
    "name": "Draymond Green",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Right Arm Shoulder",
    "return_date": "2026-12-14",
-   "comment": "Green (shoulder) is listed as out for Saturday's game in Cleveland.",
-   "status": "Out",
+   "comment": "Green (shoulder) is listed as questionable for Monday's game against the Grizzlies.",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Arm Shoulder"
   },
@@ -400,6 +412,18 @@
   },
   {
    "team": "IND",
+   "player_id": "4396993",
+   "name": "Tyrese Haliburton",
+   "espn_status": "Out",
+   "detail": "Right Leg Calf",
+   "return_date": "2026-12-16",
+   "comment": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Calf"
+  },
+  {
+   "team": "IND",
    "player_id": "5157066",
    "name": "Johnny Furphy",
    "espn_status": "Out",
@@ -409,18 +433,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Leg Knee"
-  },
-  {
-   "team": "IND",
-   "player_id": "4396993",
-   "name": "Tyrese Haliburton",
-   "espn_status": "Day-To-Day",
-   "detail": "Right Leg Calf",
-   "return_date": "2026-12-13",
-   "comment": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Right Leg Calf"
   },
   {
    "team": "IND",
@@ -546,11 +558,11 @@
    "team": "MIA",
    "player_id": "4601025",
    "name": "Pelle Larsson",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Leg Ankle",
    "return_date": "2026-12-14",
-   "comment": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks.",
-   "status": "Out",
+   "comment": "Larsson (ankle) is questionable for Monday's game against the Bulls.",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Leg Ankle"
   },
@@ -669,7 +681,7 @@
    "espn_status": "Out",
    "detail": "Left Leg Achilles",
    "return_date": "2026-12-13",
-   "comment": "Matkovic (Achilles) is listed as questionable for Sunday's game against the Kings.",
+   "comment": "Matkovic (Achilles) is listed as probable for Sunday's game against Sacramento.",
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Achilles"
@@ -709,6 +721,18 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Foot"
+  },
+  {
+   "team": "OKC",
+   "player_id": "4222252",
+   "name": "Isaiah Hartenstein",
+   "espn_status": "Out",
+   "detail": "Torso Back",
+   "return_date": "2026-12-16",
+   "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Torso Back"
   },
   {
    "team": "OKC",
@@ -762,25 +786,13 @@
    "team": "ORL",
    "player_id": "4566434",
    "name": "Franz Wagner",
-   "espn_status": "Day-To-Day",
-   "detail": "Left Leg Ankle",
-   "return_date": "2026-12-14",
-   "comment": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Left Leg Ankle"
-  },
-  {
-   "team": "ORL",
-   "player_id": "4593034",
-   "name": "Alex Morales",
    "espn_status": "Out",
-   "detail": "Left Arm Thumb",
-   "return_date": "2026-12-14",
-   "comment": "Morales (thumb) is out for Saturday's game against the 76ers.",
+   "detail": "Left Leg Ankle",
+   "return_date": "2026-12-28",
+   "comment": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",
    "status": "Out",
    "official_status": null,
-   "reason": "Left Arm Thumb"
+   "reason": "Left Leg Ankle"
   },
   {
    "team": "ORL",
@@ -832,15 +844,15 @@
   },
   {
    "team": "PHI",
-   "player_id": "3912848",
-   "name": "Dean Wade",
-   "espn_status": "Out",
-   "detail": "Not Specified Leg Hamstring",
+   "player_id": "4870562",
+   "name": "Dominick Barlow",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Knee",
    "return_date": "2026-12-14",
-   "comment": "Wade (hamstring/illness) won't play in Saturday's game against the Magic, Kyle Neubeck of AllPHLY.com reports.",
-   "status": "Out",
+   "comment": "Barlow (knee) is listed as probable for Monday's game against the Magic.",
+   "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Not Specified Leg Hamstring"
+   "reason": "Right Leg Knee"
   },
   {
    "team": "PHI",
@@ -848,8 +860,20 @@
    "name": "Jaylen Brown",
    "espn_status": "Out",
    "detail": "Left Leg Hamstring",
-   "return_date": "2026-12-14",
-   "comment": "Brown (hamstring) won't play Saturday against the Magic, Kyle Neubeck of AllPHLY.com reports.",
+   "return_date": "2026-12-17",
+   "comment": "Brown (hamstring) is listed as out for Monday's game versus Orlando.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Hamstring"
+  },
+  {
+   "team": "PHI",
+   "player_id": "3912848",
+   "name": "Dean Wade",
+   "espn_status": "Out",
+   "detail": "Left Leg Hamstring",
+   "return_date": "2026-12-17",
+   "comment": "Wade (hamstring) won't play in Monday's game against Orlando.",
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Hamstring"
@@ -942,11 +966,11 @@
    "team": "SAC",
    "player_id": "4594327",
    "name": "Keegan Murray",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Left Leg Ankle",
-   "return_date": "2026-12-13",
-   "comment": "Murray (ankle) is listed as questionable for Sunday's game against the Pelicans.",
-   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
+   "comment": "Murray (ankle) is listed as out for Sunday's game versus New Orleans.",
+   "status": "Out",
    "official_status": null,
    "reason": "Left Leg Ankle"
   },
@@ -1038,13 +1062,13 @@
    "team": "TOR",
    "player_id": "5093267",
    "name": "Collin Murray-Boyles",
-   "espn_status": "Day-To-Day",
-   "detail": "Not Specified Leg Lower Leg",
-   "return_date": "2026-12-13",
-   "comment": "Murray-Boyles is questionable for Sunday's game against the Thunder due to a shin contusion, Josh Lewenberg of TSN.ca reports.",
-   "status": "Day-To-Day",
+   "espn_status": "Out",
+   "detail": "Left Leg Lower Leg",
+   "return_date": "2026-12-14",
+   "comment": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
+   "status": "Out",
    "official_status": null,
-   "reason": "Not Specified Leg Lower Leg"
+   "reason": "Left Leg Lower Leg"
   },
   {
    "team": "TOR",
@@ -1093,6 +1117,18 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Ankle"
+  },
+  {
+   "team": "WSH",
+   "player_id": "5174563",
+   "name": "Kyshawn George",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Arm Wrist",
+   "return_date": "2026-12-14",
+   "comment": "George (wrist) is listed as questionable for Monday's game against the Celtics.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Arm Wrist"
   },
   {
    "team": "WSH",
@@ -1549,6 +1585,11 @@
    {
     "player_id": "4432822",
     "name": "Isaac Okoro",
+    "position": "F"
+   },
+   {
+    "player_id": "4397689",
+    "name": "Drew Peterson",
     "position": "F"
    },
    {

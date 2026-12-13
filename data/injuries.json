@@ -1,16 +1,16 @@
 {
- "fetched_at": "2026-12-13T07:00:54-05:00",
- "official_report": "2026-12-13T07:00:00-05:00",
+ "fetched_at": "2026-12-13T12:00:49-05:00",
+ "official_report": "2026-12-13T12:00:00-05:00",
  "players": [
   {
    "team": "ATL",
    "player_id": "4701230",
    "name": "Jalen Johnson",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Left Leg Ankle",
    "return_date": "2026-12-14",
    "comment": "Johnson (ankle) will not return to Saturday's game against the Trail Blazers.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Leg Ankle"
   },
@@ -73,6 +73,18 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Knee"
+  },
+  {
+   "team": "BOS",
+   "player_id": "4066354",
+   "name": "Payton Pritchard",
+   "espn_status": "Out",
+   "detail": "Other Personal",
+   "return_date": "2026-12-14",
+   "comment": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Other Personal"
   },
   {
    "team": "BOS",
@@ -208,6 +220,18 @@
   },
   {
    "team": "DAL",
+   "player_id": "5105806",
+   "name": "Jett Howard",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Knee",
+   "return_date": "2026-12-14",
+   "comment": "Howard (calf) is available for Saturday's game against the Spurs.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Knee"
+  },
+  {
+   "team": "DAL",
    "player_id": "6442",
    "name": "Kyrie Irving",
    "espn_status": "Day-To-Day",
@@ -296,7 +320,7 @@
    "name": "Jalen Duren",
    "espn_status": "Out",
    "detail": "Left Leg Ankle",
-   "return_date": "2026-12-13",
+   "return_date": "2026-12-14",
    "comment": "Duren (ankle) won't play Sunday against the Pacers.",
    "status": "Out",
    "official_status": null,
@@ -373,6 +397,18 @@
    "status": "Out",
    "official_status": null,
    "reason": "Other Illness"
+  },
+  {
+   "team": "IND",
+   "player_id": "5157066",
+   "name": "Johnny Furphy",
+   "espn_status": "Out",
+   "detail": "Leg Knee",
+   "return_date": "2026-12-16",
+   "comment": "Furphy (knee) is out for Sunday's game against the Pistons.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Leg Knee"
   },
   {
    "team": "IND",
@@ -726,11 +762,11 @@
    "team": "ORL",
    "player_id": "4566434",
    "name": "Franz Wagner",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Left Leg Ankle",
    "return_date": "2026-12-14",
    "comment": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Leg Ankle"
   },

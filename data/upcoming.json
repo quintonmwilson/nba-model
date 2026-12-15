@@ -7,11 +7,11 @@
   "neutral": false,
   "home_team": "CLE",
   "away_team": "SA",
-  "total_line": 225.5,
+  "total_line": 224.5,
   "spread_home": 4.5,
   "ml_home": 162.0,
   "ml_away": -194.0,
-  "odds_provider": "Draft Kings"
+  "odds_provider": "DraftKings"
  },
  {
   "game_id": "401910116",
@@ -21,11 +21,11 @@
   "neutral": false,
   "home_team": "POR",
   "away_team": "DEN",
-  "total_line": 231.5,
-  "spread_home": 1.5,
-  "ml_home": 102.0,
-  "ml_away": -121.0,
-  "odds_provider": "Draft Kings"
+  "total_line": 233.5,
+  "spread_home": 2.5,
+  "ml_home": 109.0,
+  "ml_away": -129.0,
+  "odds_provider": "DraftKings"
  },
  {
   "game_id": "401910117",

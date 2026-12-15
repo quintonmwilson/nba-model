@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-15T07:01:02-05:00",
- "official_report": "2026-12-15T07:00:00-05:00",
+ "fetched_at": "2026-12-15T12:00:52-05:00",
+ "official_report": "2026-12-15T12:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -367,12 +367,12 @@
    "player_id": "2991230",
    "name": "Fred VanVleet",
    "espn_status": "Day-To-Day",
-   "detail": "Right Leg Knee",
+   "detail": "Right Other Rest",
    "return_date": "2026-12-16",
    "comment": "VanVleet (knee) has been ruled out for Monday's game against the Knicks.",
    "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Right Leg Knee"
+   "reason": "Right Other Rest"
   },
   {
    "team": "HOU",
@@ -469,6 +469,18 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Calf"
+  },
+  {
+   "team": "MEM",
+   "player_id": "4596528",
+   "name": "Lawson Lovering",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Toe",
+   "return_date": "2026-12-15",
+   "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Toe"
   },
   {
    "team": "MEM",
@@ -892,6 +904,18 @@
   },
   {
    "team": "POR",
+   "player_id": "5217746",
+   "name": "Yang Hansen",
+   "espn_status": "Out",
+   "detail": "Left Leg Ankle",
+   "return_date": "2026-12-17",
+   "comment": "Hansen (ankle) has been ruled out for Tuesday's game against Denver.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Ankle"
+  },
+  {
+   "team": "POR",
    "player_id": "3995",
    "name": "Jrue Holiday",
    "espn_status": "Out",
@@ -1036,6 +1060,18 @@
   },
   {
    "team": "TOR",
+   "player_id": "6450",
+   "name": "Kawhi Leonard",
+   "espn_status": "Out",
+   "detail": "Left Leg Knee",
+   "return_date": "2026-12-22",
+   "comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Monday.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Knee"
+  },
+  {
+   "team": "TOR",
    "player_id": "5093267",
    "name": "Collin Murray-Boyles",
    "espn_status": "Day-To-Day",
@@ -1051,12 +1087,12 @@
    "player_id": "4395625",
    "name": "RJ Barrett",
    "espn_status": "Day-To-Day",
-   "detail": "Leg Hamstring",
+   "detail": "Other Rest",
    "return_date": "2026-12-16",
    "comment": "Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
    "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Leg Hamstring"
+   "reason": "Other Rest"
   },
   {
    "team": "TOR",

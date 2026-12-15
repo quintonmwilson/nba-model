@@ -7,11 +7,11 @@
   "neutral": false,
   "home_team": "CLE",
   "away_team": "SA",
-  "total_line": 224.5,
-  "spread_home": 4.5,
-  "ml_home": 162.0,
-  "ml_away": -194.0,
-  "odds_provider": "DraftKings"
+  "total_line": 223.5,
+  "spread_home": 5.5,
+  "ml_home": 183.0,
+  "ml_away": -220.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910116",
@@ -21,11 +21,11 @@
   "neutral": false,
   "home_team": "POR",
   "away_team": "DEN",
-  "total_line": 233.5,
+  "total_line": 234.5,
   "spread_home": 2.5,
   "ml_home": 109.0,
   "ml_away": -129.0,
-  "odds_provider": "DraftKings"
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910117",
@@ -35,11 +35,11 @@
   "neutral": false,
   "home_team": "BOS",
   "away_team": "WSH",
-  "total_line": null,
-  "spread_home": null,
-  "ml_home": null,
-  "ml_away": null,
-  "odds_provider": null
+  "total_line": 217.5,
+  "spread_home": -11.5,
+  "ml_home": -585.0,
+  "ml_away": 435.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910118",
@@ -49,11 +49,11 @@
   "neutral": false,
   "home_team": "CHA",
   "away_team": "LAC",
-  "total_line": null,
-  "spread_home": null,
-  "ml_home": null,
-  "ml_away": null,
-  "odds_provider": null
+  "total_line": 212.5,
+  "spread_home": -2.5,
+  "ml_home": -141.0,
+  "ml_away": 119.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910119",
@@ -63,11 +63,11 @@
   "neutral": false,
   "home_team": "DET",
   "away_team": "PHX",
-  "total_line": null,
-  "spread_home": null,
-  "ml_home": null,
-  "ml_away": null,
-  "odds_provider": null
+  "total_line": 215.5,
+  "spread_home": -5.5,
+  "ml_home": -197.0,
+  "ml_away": 165.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910120",
@@ -147,11 +147,11 @@
   "neutral": false,
   "home_team": "MEM",
   "away_team": "MIA",
-  "total_line": null,
-  "spread_home": null,
-  "ml_home": null,
-  "ml_away": null,
-  "odds_provider": null
+  "total_line": 230.5,
+  "spread_home": 1.5,
+  "ml_home": 106.0,
+  "ml_away": -126.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910126",

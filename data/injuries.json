@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-15T18:15:39-05:00",
- "official_report": "2026-12-15T18:15:00-05:00",
+ "fetched_at": "2026-12-16T07:00:50-05:00",
+ "official_report": "2026-12-16T07:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -88,6 +88,18 @@
   },
   {
    "team": "BKN",
+   "player_id": "4432194",
+   "name": "Day'Ron Sharpe",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Leg Knee",
+   "return_date": "2026-12-16",
+   "comment": "Sharpe is probable to play Wednesday against the Mavs due to soreness in his left knee, Erik Slater of ClutchPoints.com reports.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Leg Knee"
+  },
+  {
+   "team": "BKN",
    "player_id": "3150844",
    "name": "Moritz Wagner",
    "espn_status": "Out",
@@ -145,18 +157,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Arm Hand"
-  },
-  {
-   "team": "CLE",
-   "player_id": "4432158",
-   "name": "Evan Mobley",
-   "espn_status": "Day-To-Day",
-   "detail": "Other Illness",
-   "return_date": "2026-12-15",
-   "comment": "Mobley (illness) has been downgraded to questionable for Tuesday's game against the Spurs.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Other Illness"
   },
   {
    "team": "CLE",
@@ -364,24 +364,12 @@
   },
   {
    "team": "HOU",
-   "player_id": "2991230",
-   "name": "Fred VanVleet",
-   "espn_status": "Day-To-Day",
-   "detail": "Right Other Rest",
-   "return_date": "2026-12-16",
-   "comment": "VanVleet (knee) has been ruled out for Monday's game against the Knicks.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Right Other Rest"
-  },
-  {
-   "team": "HOU",
    "player_id": "4871144",
    "name": "Alperen Sengun",
    "espn_status": "Day-To-Day",
    "detail": "Other Illness",
    "return_date": "2026-12-16",
-   "comment": "Sengun (illness) is listed as out for Monday's game against New York.",
+   "comment": "Sengun (illness) is questionable to play in Wednesday's game against the Bucks.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Other Illness"
@@ -441,7 +429,7 @@
    "espn_status": "Out",
    "detail": "Right Leg Toe",
    "return_date": "2026-12-18",
-   "comment": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",
+   "comment": "Niederhauser (toe) has been ruled out for Wednesday's game against the Hornets.",
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Toe"
@@ -474,11 +462,11 @@
    "team": "LAL",
    "player_id": "4683774",
    "name": "Bronny James",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Other Illness",
    "return_date": "2026-12-18",
-   "comment": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",
-   "status": "Day-To-Day",
+   "comment": "James (illness) is out for Wednesday's game in Minnesota.",
+   "status": "Out",
    "official_status": null,
    "reason": "Other Illness"
   },
@@ -489,10 +477,22 @@
    "espn_status": "Day-To-Day",
    "detail": "Right Leg Calf",
    "return_date": "2026-12-16",
-   "comment": "Doncic (calf) is expected to practice Tuesday, and the team is hopeful he'll be cleared to return at some point during the upcoming three-game road trip, Broderick Turner of the Los Angeles Times reports.",
+   "comment": "Doncic (calf) is questionable for Wednesday's game in Minnesota.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Calf"
+  },
+  {
+   "team": "MEM",
+   "player_id": "5231919",
+   "name": "Karim Lopez",
+   "espn_status": "Out",
+   "detail": "Right Leg Hamstring",
+   "return_date": "2026-12-21",
+   "comment": "Lopez (hamstring) has been ruled out for Wednesday's game against the Heat.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Hamstring"
   },
   {
    "team": "MEM",
@@ -505,18 +505,6 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Toe"
-  },
-  {
-   "team": "MEM",
-   "player_id": "5231919",
-   "name": "Karim Lopez",
-   "espn_status": "Day-To-Day",
-   "detail": "Right Leg Hamstring",
-   "return_date": "2026-12-16",
-   "comment": "Lopez (hamstring) has been ruled out for Monday's game against the Warriors.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Right Leg Hamstring"
   },
   {
    "team": "MEM",
@@ -573,7 +561,7 @@
    "espn_status": "Day-To-Day",
    "detail": "Left Arm Elbow",
    "return_date": "2026-12-16",
-   "comment": "Jovic logged 15 points (5-6 FG, 4-5 3Pt, 1-2 FT) and two rebounds in 16 minutes during Monday's 125-120 win over the Bulls.",
+   "comment": "Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Arm Elbow"
@@ -628,6 +616,18 @@
   },
   {
    "team": "MIN",
+   "player_id": "4432847",
+   "name": "Terrence Shannon Jr.",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Arm Wrist",
+   "return_date": "2026-12-16",
+   "comment": "Shannon (wrist) is questionable for Wednesday's meeting with the Lakers.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Arm Wrist"
+  },
+  {
+   "team": "MIN",
    "player_id": "4432247",
    "name": "Jaylen Clark",
    "espn_status": "Out",
@@ -649,18 +649,6 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Leg Knee"
-  },
-  {
-   "team": "MIN",
-   "player_id": "4432847",
-   "name": "Terrence Shannon Jr.",
-   "espn_status": "Day-To-Day",
-   "detail": "Left Arm Wrist",
-   "return_date": "2026-12-16",
-   "comment": "Shannon (wrist) has been ruled out for Monday's game against Utah.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Left Arm Wrist"
   },
   {
    "team": "MIN",
@@ -688,27 +676,27 @@
   },
   {
    "team": "NO",
+   "player_id": "4997538",
+   "name": "Karlo Matkovic",
+   "espn_status": "Out",
+   "detail": "Left Leg Achilles",
+   "return_date": "2026-12-18",
+   "comment": "Matkovic (Achilles) won't play in Wednesday's game against the Knicks.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Achilles"
+  },
+  {
+   "team": "NO",
    "player_id": "4683634",
    "name": "Bennedict Mathurin",
    "espn_status": "Out",
    "detail": "Left Leg Foot",
    "return_date": "2026-12-18",
-   "comment": "Mathurin (foot) has been ruled out for Monday's game against the Lakers.",
+   "comment": "Mathurin (foot) has been ruled out for Wednesday's game against the Knicks.",
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Foot"
-  },
-  {
-   "team": "NO",
-   "player_id": "4997538",
-   "name": "Karlo Matkovic",
-   "espn_status": "Out",
-   "detail": "Left Leg Achilles",
-   "return_date": "2026-12-16",
-   "comment": "Matkovic (Achilles) has been ruled out for Monday's game against the Lakers.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Achilles"
   },
   {
    "team": "NY",
@@ -753,7 +741,7 @@
    "espn_status": "Day-To-Day",
    "detail": "Torso Back",
    "return_date": "2026-12-16",
-   "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors.",
+   "comment": "Hartenstein (back) is listed as questionable for Wednesday's game against the Kings.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Torso Back"
@@ -988,18 +976,6 @@
   },
   {
    "team": "POR",
-   "player_id": "4431736",
-   "name": "Toumani Camara",
-   "espn_status": "Day-To-Day",
-   "detail": "Other Illness",
-   "return_date": "2026-12-15",
-   "comment": "Camara (illness) is listed as questionable for Tuesday's game against the Nuggets.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Other Illness"
-  },
-  {
-   "team": "POR",
    "player_id": "4578893",
    "name": "Vit Krejci",
    "espn_status": "Out",
@@ -1050,11 +1026,11 @@
    "team": "SA",
    "player_id": "5037871",
    "name": "Dylan Harper",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Right Leg Ankle",
-   "return_date": "2026-12-15",
-   "comment": "Harper (ankle) is questionable for Tuesday's game versus Cleveland, Jared Weiss of The Athletic reports.",
-   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
+   "comment": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+   "status": "Out",
    "official_status": null,
    "reason": "Right Leg Ankle"
   },

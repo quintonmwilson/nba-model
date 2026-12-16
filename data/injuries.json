@@ -1,7 +1,19 @@
 {
- "fetched_at": "2026-12-16T07:00:50-05:00",
- "official_report": "2026-12-16T07:00:00-05:00",
+ "fetched_at": "2026-12-16T12:00:52-05:00",
+ "official_report": "2026-12-16T12:00:00-05:00",
  "players": [
+  {
+   "team": "ATL",
+   "player_id": "4712863",
+   "name": "Mouhamed Gueye",
+   "espn_status": "Out",
+   "detail": "Left Leg Foot",
+   "return_date": "2027-01-07",
+   "comment": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Foot"
+  },
   {
    "team": "ATL",
    "player_id": "2490149",
@@ -25,18 +37,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Ankle"
-  },
-  {
-   "team": "ATL",
-   "player_id": "4712863",
-   "name": "Mouhamed Gueye",
-   "espn_status": "Out",
-   "detail": "Left Leg Foot",
-   "return_date": "2027-01-07",
-   "comment": "Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, Kevin Chouinard of the Hawks' official site reports.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Foot"
   },
   {
    "team": "ATL",
@@ -316,6 +316,18 @@
   },
   {
    "team": "GS",
+   "player_id": "3975",
+   "name": "Stephen Curry",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Arm Elbow",
+   "return_date": "2026-12-16",
+   "comment": "Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Arm Elbow"
+  },
+  {
+   "team": "GS",
    "player_id": "6589",
    "name": "Draymond Green",
    "espn_status": "Day-To-Day",
@@ -381,7 +393,7 @@
    "espn_status": "Out",
    "detail": "Leg Knee",
    "return_date": "2026-12-17",
-   "comment": "Furphy (knee) will remain on the inactive list for Wednesday's game against the Warriors.",
+   "comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.",
    "status": "Out",
    "official_status": null,
    "reason": "Leg Knee"
@@ -429,7 +441,7 @@
    "espn_status": "Out",
    "detail": "Right Leg Toe",
    "return_date": "2026-12-18",
-   "comment": "Niederhauser (toe) has been ruled out for Wednesday's game against the Hornets.",
+   "comment": "The Clippers recalled Niederhauser (toe) from the G League's San Diego Clippers on Tuesday.",
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Toe"
@@ -500,7 +512,7 @@
    "name": "Lawson Lovering",
    "espn_status": "Day-To-Day",
    "detail": "Right Leg Toe",
-   "return_date": "2026-12-15",
+   "return_date": "2026-12-27",
    "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
    "status": "Day-To-Day",
    "official_status": null,
@@ -555,16 +567,16 @@
    "reason": "Right Leg Knee"
   },
   {
-   "team": "MIA",
-   "player_id": "4997528",
-   "name": "Nikola Jovic",
-   "espn_status": "Day-To-Day",
-   "detail": "Left Arm Elbow",
-   "return_date": "2026-12-16",
-   "comment": "Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.",
-   "status": "Day-To-Day",
+   "team": "MIL",
+   "player_id": "5214640",
+   "name": "Kasparas Jakucionis",
+   "espn_status": "Out",
+   "detail": "Not Injury Related",
+   "return_date": "2026-12-18",
+   "comment": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
+   "status": "Out",
    "official_status": null,
-   "reason": "Left Arm Elbow"
+   "reason": "Not Injury Related"
   },
   {
    "team": "MIL",
@@ -1024,27 +1036,27 @@
   },
   {
    "team": "SA",
-   "player_id": "5037871",
-   "name": "Dylan Harper",
-   "espn_status": "Out",
-   "detail": "Right Leg Ankle",
-   "return_date": "2026-12-16",
-   "comment": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Ankle"
-  },
-  {
-   "team": "SA",
    "player_id": "3064560",
    "name": "Luke Kornet",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Other Personal",
    "return_date": "2026-12-16",
    "comment": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Other Personal"
+  },
+  {
+   "team": "SA",
+   "player_id": "5037871",
+   "name": "Dylan Harper",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Ankle",
+   "return_date": "2026-12-16",
+   "comment": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Ankle"
   },
   {
    "team": "SA",

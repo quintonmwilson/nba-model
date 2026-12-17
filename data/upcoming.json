@@ -7,10 +7,10 @@
   "neutral": false,
   "home_team": "IND",
   "away_team": "POR",
-  "total_line": 227.5,
+  "total_line": 228.5,
   "spread_home": 2.5,
-  "ml_home": 112.0,
-  "ml_away": -133.0,
+  "ml_home": 109.0,
+  "ml_away": -129.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -23,8 +23,8 @@
   "away_team": "DAL",
   "total_line": 225.5,
   "spread_home": -8.5,
-  "ml_home": -299.0,
-  "ml_away": 243.0,
+  "ml_home": -324.0,
+  "ml_away": 261.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -37,8 +37,8 @@
   "away_team": "ATL",
   "total_line": 233.5,
   "spread_home": -4.5,
-  "ml_home": -191.0,
-  "ml_away": 159.0,
+  "ml_home": -178.0,
+  "ml_away": 149.0,
   "odds_provider": "DraftKings"
  },
  {

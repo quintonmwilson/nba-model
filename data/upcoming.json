@@ -8,10 +8,10 @@
   "home_team": "CHA",
   "away_team": "OKC",
   "total_line": 211.5,
-  "spread_home": 4.5,
-  "ml_home": 145.0,
-  "ml_away": -172.0,
-  "odds_provider": "DraftKings"
+  "spread_home": 3.5,
+  "ml_home": 139.0,
+  "ml_away": -166.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910135",
@@ -21,11 +21,11 @@
   "neutral": false,
   "home_team": "WSH",
   "away_team": "NY",
-  "total_line": 218.5,
-  "spread_home": 6.5,
-  "ml_home": 204.0,
-  "ml_away": -248.0,
-  "odds_provider": "DraftKings"
+  "total_line": 219.5,
+  "spread_home": 9.5,
+  "ml_home": 298.0,
+  "ml_away": -375.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910139",
@@ -35,11 +35,11 @@
   "neutral": false,
   "home_team": "TOR",
   "away_team": "GS",
-  "total_line": 223.5,
-  "spread_home": -1.5,
-  "ml_home": -112.0,
-  "ml_away": -105.0,
-  "odds_provider": "DraftKings"
+  "total_line": 226.5,
+  "spread_home": 2.5,
+  "ml_home": 129.0,
+  "ml_away": -153.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910136",
@@ -49,11 +49,11 @@
   "neutral": false,
   "home_team": "BOS",
   "away_team": "UTAH",
-  "total_line": 222.5,
+  "total_line": 224.5,
   "spread_home": -12.5,
   "ml_home": -610.0,
   "ml_away": 449.0,
-  "odds_provider": "DraftKings"
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910137",
@@ -64,10 +64,10 @@
   "home_team": "BKN",
   "away_team": "ORL",
   "total_line": 214.5,
-  "spread_home": 4.5,
-  "ml_home": 154.0,
-  "ml_away": -184.0,
-  "odds_provider": "DraftKings"
+  "spread_home": 3.5,
+  "ml_home": 135.0,
+  "ml_away": -161.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910138",
@@ -81,7 +81,7 @@
   "spread_home": -1.5,
   "ml_home": -110.0,
   "ml_away": -107.0,
-  "odds_provider": "DraftKings"
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910134",
@@ -92,10 +92,10 @@
   "home_team": "MIA",
   "away_team": "LAC",
   "total_line": 230.5,
-  "spread_home": -11.5,
-  "ml_home": -519.0,
-  "ml_away": 394.0,
-  "odds_provider": "DraftKings"
+  "spread_home": -10.5,
+  "ml_home": -420.0,
+  "ml_away": 329.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910140",
@@ -105,11 +105,11 @@
   "neutral": false,
   "home_team": "MEM",
   "away_team": "HOU",
-  "total_line": 221.5,
-  "spread_home": 4.5,
-  "ml_home": 163.0,
-  "ml_away": -195.0,
-  "odds_provider": "DraftKings"
+  "total_line": 222.5,
+  "spread_home": 5.5,
+  "ml_home": 177.0,
+  "ml_away": -213.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910141",
@@ -123,7 +123,7 @@
   "spread_home": 6.5,
   "ml_home": 196.0,
   "ml_away": -238.0,
-  "odds_provider": "DraftKings"
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910142",
@@ -133,11 +133,11 @@
   "neutral": false,
   "home_team": "MIN",
   "away_team": "LAL",
-  "total_line": 224.5,
+  "total_line": 225.5,
   "spread_home": -2.5,
-  "ml_home": -146.0,
-  "ml_away": 123.0,
-  "odds_provider": "DraftKings"
+  "ml_home": -130.0,
+  "ml_away": 110.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910143",
@@ -147,11 +147,11 @@
   "neutral": false,
   "home_team": "NO",
   "away_team": "SAC",
-  "total_line": 232.5,
+  "total_line": 231.5,
   "spread_home": -8.5,
-  "ml_home": -323.0,
-  "ml_away": 261.0,
-  "odds_provider": "DraftKings"
+  "ml_home": -308.0,
+  "ml_away": 250.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910144",
@@ -161,11 +161,11 @@
   "neutral": false,
   "home_team": "SA",
   "away_team": "CHI",
-  "total_line": 223.5,
-  "spread_home": -13.5,
-  "ml_home": -597.0,
-  "ml_away": 443.0,
-  "odds_provider": "DraftKings"
+  "total_line": 225.5,
+  "spread_home": -12.5,
+  "ml_home": -598.0,
+  "ml_away": 444.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910145",

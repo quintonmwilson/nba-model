@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-18T07:01:01-05:00",
- "official_report": "2026-12-18T07:00:00-05:00",
+ "fetched_at": "2026-12-18T12:01:01-05:00",
+ "official_report": "2026-12-18T12:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -100,15 +100,15 @@
   },
   {
    "team": "BKN",
-   "player_id": "3150844",
-   "name": "Moritz Wagner",
-   "espn_status": "Out",
-   "detail": "Left Leg Knee",
+   "player_id": "5175643",
+   "name": "Egor Demin",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Illness",
    "return_date": "2026-12-18",
-   "comment": "Wagner (left knee injury management) is probable for Friday's game against the Magic.",
-   "status": "Out",
+   "comment": "Demin (illness) has been downgraded to questionable for Friday's game against the Magic, Sharif Phillips-Keaton of USA Today reports.",
+   "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Left Leg Knee"
+   "reason": "Other Illness"
   },
   {
    "team": "BKN",
@@ -846,13 +846,25 @@
    "team": "NY",
    "player_id": "5289900",
    "name": "Mohamed Diawara",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Left Leg Calf",
-   "return_date": "2026-12-18",
-   "comment": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
-   "status": "Day-To-Day",
+   "return_date": "2026-12-21",
+   "comment": "Diawara (calf) has been ruled out for Friday's game against the Wizards.",
+   "status": "Out",
    "official_status": null,
    "reason": "Left Leg Calf"
+  },
+  {
+   "team": "NY",
+   "player_id": "4431823",
+   "name": "Miles McBride",
+   "espn_status": "Out",
+   "detail": "Left Groin Groin",
+   "return_date": "2026-12-21",
+   "comment": "McBride (groin) has been ruled out for Friday's game against the Wizards.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Groin Groin"
   },
   {
    "team": "NY",
@@ -865,18 +877,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Foot"
-  },
-  {
-   "team": "NY",
-   "player_id": "4431823",
-   "name": "Miles McBride",
-   "espn_status": "Out",
-   "detail": "Left Groin Groin",
-   "return_date": "2026-12-18",
-   "comment": "McBride (groin) won't play Wednesday in New Orleans.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Groin Groin"
   },
   {
    "team": "OKC",
@@ -1028,7 +1028,7 @@
    "name": "Luke Kennard",
    "espn_status": "Out",
    "detail": "Torso Back",
-   "return_date": "2026-12-20",
+   "return_date": "2026-12-18",
    "comment": "Kennard (back) won't play in Friday's game against the Bucks.",
    "status": "Out",
    "official_status": null,

@@ -1000,7 +1000,12 @@
      "kelly": 0.009370806021155604
     }
    ],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 100.0,
+    "away": 108.0
+   },
+   "act_2h": 99.0
   },
   "401910131": {
    "game_id": "401910131",
@@ -1025,10 +1030,40 @@
    "book": null,
    "h1_line": "DAL 55 \u2013 59 PHI",
    "markets": [],
+   "picks": [],
+   "final": {
+    "home": 111.0,
+    "away": 108.0
+   },
+   "act_2h": 105.0
+  },
+  "401910132": {
+   "game_id": "401910132",
+   "date": "2026-12-17",
+   "start_utc": "2026-12-18T02:00Z",
+   "home": "DEN",
+   "away": "ATL",
+   "priced_at": "2026-12-17T22:08:43-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 66.0,
+   "h1_away": 56.0,
+   "pre_2h": 114.10178797291604,
+   "pre_2hm": -0.646432999481128,
+   "mu_2h": 113.46353920448054,
+   "sd_2h": 13.621959424684679,
+   "mu_2hm": -1.5987792407882293,
+   "sd_2hm": 11.069166318411042,
+   "p_home_win": 0.7780862147999215,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "ATL 56 \u2013 66 DEN",
+   "markets": [],
    "picks": []
   }
  },
  "model_through": "2026-12-16",
  "halftime_fitted": true,
- "updated_at": "2026-12-17T20:08:18-05:00"
+ "updated_at": "2026-12-17T22:08:43-05:00"
 }

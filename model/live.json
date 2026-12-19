@@ -205,9 +205,34 @@
    "h1_line": "GS 49 \u2013 54 TOR",
    "markets": [],
    "picks": []
+  },
+  "401910137": {
+   "game_id": "401910137",
+   "date": "2026-12-18",
+   "start_utc": "2026-12-19T00:30Z",
+   "home": "BKN",
+   "away": "ORL",
+   "priced_at": "2026-12-18T20:38:31-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 56.0,
+   "h1_away": 53.0,
+   "pre_2h": 109.48571016598372,
+   "pre_2hm": -3.6122174358158787,
+   "mu_2h": 108.10694197834299,
+   "sd_2h": 13.638082889525037,
+   "mu_2hm": -4.201440646743372,
+   "sd_2hm": 11.062075026496252,
+   "p_home_win": 0.4597869500567791,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "ORL 53 \u2013 56 BKN",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-17",
  "halftime_fitted": true,
- "updated_at": "2026-12-18T20:17:27-05:00"
+ "updated_at": "2026-12-18T20:38:31-05:00"
 }

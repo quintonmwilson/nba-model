@@ -155,9 +155,34 @@
    "h1_line": "OKC 57 \u2013 58 CHA",
    "markets": [],
    "picks": []
+  },
+  "401910135": {
+   "game_id": "401910135",
+   "date": "2026-12-18",
+   "start_utc": "2026-12-19T00:00Z",
+   "home": "WSH",
+   "away": "NY",
+   "priced_at": "2026-12-18T20:12:56-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 56.0,
+   "h1_away": 52.0,
+   "pre_2h": 106.2479490235032,
+   "pre_2hm": -2.5891316292070385,
+   "mu_2h": 104.94203558535355,
+   "sd_2h": 13.638082889525037,
+   "mu_2hm": -4.247766241208808,
+   "sd_2hm": 11.062075026496252,
+   "p_home_win": 0.4940779891638057,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "NY 52 \u2013 56 WSH",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-17",
  "halftime_fitted": true,
- "updated_at": "2026-12-18T20:06:53-05:00"
+ "updated_at": "2026-12-18T20:12:56-05:00"
 }

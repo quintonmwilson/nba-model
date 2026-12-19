@@ -1,19 +1,5 @@
 [
  {
-  "game_id": "401910145",
-  "game_date": "2026-12-19",
-  "start_utc": "2026-12-19T23:00Z",
-  "game_type": 2,
-  "neutral": false,
-  "home_team": "CHA",
-  "away_team": "POR",
-  "total_line": 212.5,
-  "spread_home": 4.5,
-  "ml_home": 155.0,
-  "ml_away": -185.0,
-  "odds_provider": "DraftKings"
- },
- {
   "game_id": "401910146",
   "game_date": "2026-12-19",
   "start_utc": "2026-12-20T00:00Z",
@@ -21,11 +7,11 @@
   "neutral": false,
   "home_team": "ATL",
   "away_team": "ORL",
-  "total_line": 216.5,
-  "spread_home": -4.5,
-  "ml_home": -184.0,
-  "ml_away": 154.0,
-  "odds_provider": "DraftKings"
+  "total_line": 217.5,
+  "spread_home": -3.5,
+  "ml_home": -166.0,
+  "ml_away": 140.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910147",
@@ -37,9 +23,9 @@
   "away_team": "CHI",
   "total_line": 227.5,
   "spread_home": -6.5,
-  "ml_home": -229.0,
-  "ml_away": 190.0,
-  "odds_provider": "DraftKings"
+  "ml_home": -238.0,
+  "ml_away": 197.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910148",
@@ -49,11 +35,11 @@
   "neutral": false,
   "home_team": "DEN",
   "away_team": "LAL",
-  "total_line": 233.5,
-  "spread_home": -5.5,
-  "ml_home": -203.0,
-  "ml_away": 169.0,
-  "odds_provider": "DraftKings"
+  "total_line": 231.5,
+  "spread_home": -7.5,
+  "ml_home": -264.0,
+  "ml_away": 217.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910149",

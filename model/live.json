@@ -255,9 +255,34 @@
    "h1_line": "CLE 53 \u2013 62 DET",
    "markets": [],
    "picks": []
+  },
+  "401910136": {
+   "game_id": "401910136",
+   "date": "2026-12-18",
+   "start_utc": "2026-12-19T00:30Z",
+   "home": "BOS",
+   "away": "UTAH",
+   "priced_at": "2026-12-18T20:46:04-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 71.0,
+   "h1_away": 51.0,
+   "pre_2h": 108.59274155530757,
+   "pre_2hm": 1.3760313465455454,
+   "mu_2h": 108.62910766074066,
+   "sd_2h": 13.638082889525037,
+   "mu_2hm": 1.37514398628083,
+   "sd_2hm": 11.062075026496252,
+   "p_home_win": 0.9736814953956067,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "UTAH 51 \u2013 71 BOS",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-17",
  "halftime_fitted": true,
- "updated_at": "2026-12-18T20:44:33-05:00"
+ "updated_at": "2026-12-18T20:46:04-05:00"
 }

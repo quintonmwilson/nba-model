@@ -169,9 +169,34 @@
    "h1_line": "HOU 59 \u2013 51 TOR",
    "markets": [],
    "picks": []
+  },
+  "401910151": {
+   "game_id": "401910151",
+   "date": "2026-12-20",
+   "start_utc": "2026-12-20T21:00Z",
+   "home": "MEM",
+   "away": "PHX",
+   "priced_at": "2026-12-20T17:08:41-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 49.0,
+   "h1_away": 48.0,
+   "pre_2h": 111.21710698402637,
+   "pre_2hm": 4.453224453754984,
+   "mu_2h": 108.91286236546517,
+   "sd_2h": 13.743735916456103,
+   "mu_2hm": 4.827317094184981,
+   "sd_2hm": 11.045957146849684,
+   "p_home_win": 0.7034360224898041,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "PHX 48 \u2013 49 MEM",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-19",
  "halftime_fitted": true,
- "updated_at": "2026-12-20T16:41:37-05:00"
+ "updated_at": "2026-12-20T17:08:41-05:00"
 }

@@ -119,9 +119,34 @@
     "away": 114.0
    },
    "act_2h": 99.0
+  },
+  "401910149": {
+   "game_id": "401910149",
+   "date": "2026-12-20",
+   "start_utc": "2026-12-20T20:00Z",
+   "home": "BKN",
+   "away": "WSH",
+   "priced_at": "2026-12-20T16:13:03-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 51.0,
+   "h1_away": 49.0,
+   "pre_2h": 110.34670665115485,
+   "pre_2hm": -1.7592303210037272,
+   "mu_2h": 108.03267660225312,
+   "sd_2h": 13.743735916456103,
+   "mu_2hm": -1.4582730888324227,
+   "sd_2hm": 11.045957146849684,
+   "p_home_win": 0.5224399395051185,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "WSH 49 \u2013 51 BKN",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-19",
  "halftime_fitted": true,
- "updated_at": "2026-12-20T14:30:52-05:00"
+ "updated_at": "2026-12-20T16:13:03-05:00"
 }

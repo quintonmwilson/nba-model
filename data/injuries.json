@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-20T07:00:54-05:00",
- "official_report": "2026-12-20T07:00:00-05:00",
+ "fetched_at": "2026-12-20T12:00:53-05:00",
+ "official_report": "2026-12-20T12:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -114,11 +114,11 @@
    "team": "CHI",
    "player_id": "5242496",
    "name": "Noa Essengue",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Left Groin Pelvis",
    "return_date": "2026-12-21",
    "comment": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Groin Pelvis"
   },
@@ -126,11 +126,11 @@
    "team": "CHI",
    "player_id": "4397189",
    "name": "Jalen Smith",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Left Leg Calf",
    "return_date": "2026-12-21",
    "comment": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Leg Calf"
   },
@@ -157,6 +157,18 @@
    "status": "Out",
    "official_status": null,
    "reason": "Torso Back"
+  },
+  {
+   "team": "DAL",
+   "player_id": "6442",
+   "name": "Kyrie Irving",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Leg Knee",
+   "return_date": "2026-12-22",
+   "comment": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Leg Knee"
   },
   {
    "team": "DAL",
@@ -196,18 +208,6 @@
   },
   {
    "team": "DAL",
-   "player_id": "6442",
-   "name": "Kyrie Irving",
-   "espn_status": "Out",
-   "detail": "Left Leg Knee",
-   "return_date": "2026-12-22",
-   "comment": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Knee"
-  },
-  {
-   "team": "DAL",
    "player_id": "4278078",
    "name": "P.J. Washington",
    "espn_status": "Out",
@@ -234,11 +234,11 @@
    "team": "DEN",
    "player_id": "4698719",
    "name": "Trevon Brazile",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Right Arm Thumb",
    "return_date": "2026-12-21",
    "comment": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Arm Thumb"
   },
@@ -532,27 +532,39 @@
   },
   {
    "team": "LAL",
+   "player_id": "5060631",
+   "name": "Adou Thiero",
+   "espn_status": "Day-To-Day",
+   "detail": "Head Face",
+   "return_date": "2026-12-21",
+   "comment": "Thiero (face) is out for Saturday's game against the Nuggets.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Head Face"
+  },
+  {
+   "team": "LAL",
    "player_id": "3907498",
    "name": "Matisse Thybulle",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Right Leg Knee",
    "return_date": "2026-12-21",
    "comment": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Knee"
   },
   {
    "team": "LAL",
-   "player_id": "5060631",
-   "name": "Adou Thiero",
-   "espn_status": "Out",
-   "detail": "Head Face",
+   "player_id": "3945274",
+   "name": "Luka Doncic",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Calf",
    "return_date": "2026-12-21",
-   "comment": "Thiero (face) is out for Saturday's game against the Nuggets.",
-   "status": "Out",
+   "comment": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
+   "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Head Face"
+   "reason": "Right Leg Calf"
   },
   {
    "team": "LAL",
@@ -567,16 +579,16 @@
    "reason": "Other Illness"
   },
   {
-   "team": "LAL",
-   "player_id": "3945274",
-   "name": "Luka Doncic",
+   "team": "MEM",
+   "player_id": "5041935",
+   "name": "Cameron Boozer",
    "espn_status": "Out",
-   "detail": "Right Leg Calf",
+   "detail": "Right Leg Ankle",
    "return_date": "2026-12-21",
-   "comment": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
+   "comment": "Boozer (ankle) has been ruled out for Sunday's game against the Suns.",
    "status": "Out",
    "official_status": null,
-   "reason": "Right Leg Calf"
+   "reason": "Right Leg Ankle"
   },
   {
    "team": "MEM",
@@ -604,23 +616,11 @@
   },
   {
    "team": "MEM",
-   "player_id": "5041935",
-   "name": "Cameron Boozer",
-   "espn_status": "Out",
-   "detail": "Right Leg Ankle",
-   "return_date": "2026-12-20",
-   "comment": "Boozer (ankle) is listed as doubtful for Sunday's game against the Suns.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Ankle"
-  },
-  {
-   "team": "MEM",
    "player_id": "4596528",
    "name": "Lawson Lovering",
    "espn_status": "Day-To-Day",
    "detail": "Right Leg Toe",
-   "return_date": "2026-12-19",
+   "return_date": "2026-12-21",
    "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
    "status": "Day-To-Day",
    "official_status": null,
@@ -978,11 +978,11 @@
    "team": "ORL",
    "player_id": "4348700",
    "name": "Goga Bitadze",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Left Arm Shoulder",
    "return_date": "2026-12-21",
    "comment": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Arm Shoulder"
   },

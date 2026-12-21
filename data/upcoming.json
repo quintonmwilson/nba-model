@@ -7,7 +7,7 @@
   "neutral": false,
   "home_team": "CHA",
   "away_team": "PHI",
-  "total_line": 214.5,
+  "total_line": 213.5,
   "spread_home": 1.5,
   "ml_home": 104.0,
   "ml_away": -124.0,
@@ -21,10 +21,10 @@
   "neutral": false,
   "home_team": "CLE",
   "away_team": "NY",
-  "total_line": 219.5,
+  "total_line": 218.5,
   "spread_home": -1.5,
-  "ml_home": -125.0,
-  "ml_away": 105.0,
+  "ml_home": -121.0,
+  "ml_away": 102.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -35,10 +35,10 @@
   "neutral": false,
   "home_team": "ORL",
   "away_team": "SAC",
-  "total_line": 215.5,
+  "total_line": 217.5,
   "spread_home": -11.5,
-  "ml_home": -537.0,
-  "ml_away": 406.0,
+  "ml_home": -518.0,
+  "ml_away": 394.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -49,10 +49,10 @@
   "neutral": false,
   "home_team": "BKN",
   "away_team": "POR",
-  "total_line": 220.5,
-  "spread_home": 7.5,
-  "ml_home": 213.0,
-  "ml_away": -259.0,
+  "total_line": 221.5,
+  "spread_home": 9.5,
+  "ml_home": 284.0,
+  "ml_away": -355.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -63,10 +63,10 @@
   "neutral": false,
   "home_team": "MIA",
   "away_team": "CHI",
-  "total_line": 234.5,
+  "total_line": 235.5,
   "spread_home": -7.5,
-  "ml_home": -279.0,
-  "ml_away": 228.0,
+  "ml_home": -281.0,
+  "ml_away": 230.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -77,10 +77,10 @@
   "neutral": false,
   "home_team": "MIN",
   "away_team": "PHX",
-  "total_line": 221.5,
+  "total_line": 220.5,
   "spread_home": -8.5,
-  "ml_home": -326.0,
-  "ml_away": 263.0,
+  "ml_home": -338.0,
+  "ml_away": 272.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -91,10 +91,10 @@
   "neutral": false,
   "home_team": "NO",
   "away_team": "MEM",
-  "total_line": 226.5,
+  "total_line": 228.5,
   "spread_home": 4.5,
-  "ml_home": 153.0,
-  "ml_away": -183.0,
+  "ml_home": 155.0,
+  "ml_away": -185.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -106,9 +106,9 @@
   "home_team": "SA",
   "away_team": "MIL",
   "total_line": 223.5,
-  "spread_home": -15.5,
-  "ml_home": -930.0,
-  "ml_away": 620.0,
+  "spread_home": -11.5,
+  "ml_home": -520.0,
+  "ml_away": 395.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -134,9 +134,9 @@
   "home_team": "LAC",
   "away_team": "DEN",
   "total_line": 230.5,
-  "spread_home": 9.5,
-  "ml_home": 320.0,
-  "ml_away": -407.0,
+  "spread_home": 11.5,
+  "ml_home": 365.0,
+  "ml_away": -474.0,
   "odds_provider": "DraftKings"
  },
  {

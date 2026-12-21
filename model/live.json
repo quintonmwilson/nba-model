@@ -259,9 +259,34 @@
    "h1_line": "UTAH 62 \u2013 65 CLE",
    "markets": [],
    "picks": []
+  },
+  "401910154": {
+   "game_id": "401910154",
+   "date": "2026-12-20",
+   "start_utc": "2026-12-21T00:00Z",
+   "home": "ATL",
+   "away": "OKC",
+   "priced_at": "2026-12-20T20:07:41-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 52.0,
+   "h1_away": 54.0,
+   "pre_2h": 111.14944572862446,
+   "pre_2hm": 1.080028445901334,
+   "mu_2h": 109.59545965357981,
+   "sd_2h": 13.743735916456103,
+   "mu_2hm": 1.1731963202948272,
+   "sd_2hm": 11.045957146849684,
+   "p_home_win": 0.4730948528743675,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "OKC 54 \u2013 52 ATL",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-19",
  "halftime_fitted": true,
- "updated_at": "2026-12-20T19:07:34-05:00"
+ "updated_at": "2026-12-20T20:07:41-05:00"
 }

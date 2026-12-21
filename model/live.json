@@ -284,9 +284,34 @@
    "h1_line": "OKC 54 \u2013 52 ATL",
    "markets": [],
    "picks": []
+  },
+  "401910155": {
+   "game_id": "401910155",
+   "date": "2026-12-20",
+   "start_utc": "2026-12-21T00:00Z",
+   "home": "NO",
+   "away": "SA",
+   "priced_at": "2026-12-20T20:12:13-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 47.0,
+   "h1_away": 53.0,
+   "pre_2h": 112.77531145716654,
+   "pre_2hm": -8.923003482901407,
+   "mu_2h": 110.84120143705537,
+   "sd_2h": 13.743735916456103,
+   "mu_2hm": -9.288450882235756,
+   "sd_2hm": 11.045957146849684,
+   "p_home_win": 0.08450033516112017,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "SA 53 \u2013 47 NO",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-19",
  "halftime_fitted": true,
- "updated_at": "2026-12-20T20:07:41-05:00"
+ "updated_at": "2026-12-20T20:12:13-05:00"
 }

@@ -234,9 +234,34 @@
    "h1_line": "SAC 57 \u2013 66 MIA",
    "markets": [],
    "picks": []
+  },
+  "401910152": {
+   "game_id": "401910152",
+   "date": "2026-12-20",
+   "start_utc": "2026-12-20T23:00Z",
+   "home": "CLE",
+   "away": "UTAH",
+   "priced_at": "2026-12-20T19:07:34-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 65.0,
+   "h1_away": 62.0,
+   "pre_2h": 121.0020471471002,
+   "pre_2hm": -1.9507912596982777,
+   "mu_2h": 120.85669075061267,
+   "sd_2h": 13.743735916456103,
+   "mu_2hm": -1.0813110247413533,
+   "sd_2hm": 11.045957146849684,
+   "p_home_win": 0.5717421800715436,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "UTAH 62 \u2013 65 CLE",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-19",
  "halftime_fitted": true,
- "updated_at": "2026-12-20T19:06:01-05:00"
+ "updated_at": "2026-12-20T19:07:34-05:00"
 }

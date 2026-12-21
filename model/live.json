@@ -143,7 +143,12 @@
    "book": null,
    "h1_line": "WSH 49 \u2013 51 BKN",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 105.0,
+    "away": 102.0
+   },
+   "act_2h": 107.0
   },
   "401910150": {
    "game_id": "401910150",
@@ -168,7 +173,12 @@
    "book": null,
    "h1_line": "HOU 59 \u2013 51 TOR",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 108.0,
+    "away": 106.0
+   },
+   "act_2h": 104.0
   },
   "401910151": {
    "game_id": "401910151",
@@ -193,10 +203,40 @@
    "book": null,
    "h1_line": "PHX 48 \u2013 49 MEM",
    "markets": [],
+   "picks": [],
+   "final": {
+    "home": 96.0,
+    "away": 105.0
+   },
+   "act_2h": 104.0
+  },
+  "401910153": {
+   "game_id": "401910153",
+   "date": "2026-12-20",
+   "start_utc": "2026-12-20T23:00Z",
+   "home": "MIA",
+   "away": "SAC",
+   "priced_at": "2026-12-20T19:06:01-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 66.0,
+   "h1_away": 57.0,
+   "pre_2h": 114.04513116911767,
+   "pre_2hm": 1.4006245368440702,
+   "mu_2h": 113.34788675205817,
+   "sd_2h": 13.743735916456103,
+   "mu_2hm": 2.555474431435095,
+   "sd_2hm": 11.045957146849684,
+   "p_home_win": 0.8536834475221202,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "SAC 57 \u2013 66 MIA",
+   "markets": [],
    "picks": []
   }
  },
  "model_through": "2026-12-19",
  "halftime_fitted": true,
- "updated_at": "2026-12-20T17:08:41-05:00"
+ "updated_at": "2026-12-20T19:06:01-05:00"
 }

@@ -424,9 +424,34 @@
    "h1_line": "POR 49 \u2013 63 BKN",
    "markets": [],
    "picks": []
+  },
+  "401910166": {
+   "game_id": "401910166",
+   "date": "2026-12-21",
+   "start_utc": "2026-12-22T01:00Z",
+   "home": "SA",
+   "away": "MIL",
+   "priced_at": "2026-12-21T21:02:37-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 50.0,
+   "h1_away": 47.0,
+   "pre_2h": 118.7422258531526,
+   "pre_2hm": 6.9842212952338585,
+   "mu_2h": 116.93275956284394,
+   "sd_2h": 13.656761233057768,
+   "mu_2hm": 8.619594109133402,
+   "sd_2hm": 11.034210606007445,
+   "p_home_win": 0.8552652324571801,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "MIL 47 \u2013 50 SA",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-20",
  "halftime_fitted": true,
- "updated_at": "2026-12-21T20:46:04-05:00"
+ "updated_at": "2026-12-21T21:02:37-05:00"
 }

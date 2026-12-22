@@ -154,8 +154,8 @@ def test_depends_on_flag(tmp_path, monkeypatch):
     art = nm.train_artifact(tmp_path, as_of="2026-03-25", injuries=inj, upcoming=up, log=lambda *a: None)
     p = nm.Predictor(art)
     g = dict(art["slate"][0])
-    mid = p.predict_game("BOS", "NY")["exp_margin"]
-    g["lines"] = {"spread_home": -round(mid * 2) / 2 - 2.5, "ml_home": None, "ml_away": None}   # away side looks good
+    mid = p.predict_game("BOS", "NY", g["home_b2b"], g["away_b2b"])["exp_margin"]     # same rest flags select() uses
+    g["lines"] = {"spread_home": -round(mid * 2) / 2 - 1.5, "ml_home": None, "ml_away": None}   # away side looks good
     picks = select(p, g)
     flagged = [x for x in picks if x["market"] == "Spread"]
     assert flagged, "expected an away spread pick"     # it exists only because the star might sit

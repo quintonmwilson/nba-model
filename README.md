@@ -39,6 +39,32 @@ Only **regular season, play-in and playoff** games count. **Preseason** (ESPN se
 
 Tunable defaults at the top of `nba_model.py`: `DEFAULT_HALF_LIFE`, `DEFAULT_PRIOR_GAMES`, `DEFAULT_CARRYOVER`, `DEFAULT_TRAVEL`. Selection thresholds at the top of `nba_picks.py`.
 
+## Player model (`nba_players.py`)
+
+Who wins, and by how much, is a **blend of the team ratings and a player model**. Totals, pace and the first-half
+share still come from the team ratings.
+
+- Every player gets a rating: a weighted ridge regression of each game's margin on the minutes each player logged,
+  with his box-score value as the starting point. Half of 3-point and free-throw shooting luck is removed first.
+- Tonight's strength = Σ rating × (chance he plays × usual minutes), rescaled to 240 minutes. Injuries, returns and
+  trades therefore move the margin directly. The Plays / Sits switches use the same math.
+- The blend weights are refitted on out-of-sample games at every retrain. Missing rosters or too little data →
+  the game falls back to team ratings. Switch it off with `USE_PLAYER_MODEL = False` in `nba_model.py`.
+- `model/prediction_log.csv` marks each game `team+players` or `team` in `margin_model`, so you can compare them.
+- `python backtest_winners.py` scores this season's winners against the logged model and the sportsbook favorite.
+
+| Same games, fitted on other seasons only | Winners | Win Brier | Margin MAE |
+|---|---|---|---|
+| 2024-25 + 2025-26: team ratings | 66.8 % | 0.2093 | 11.23 |
+| 2024-25 + 2025-26: with players | 68.4 % | 0.2020 | 10.83 |
+| 2026-27 to Dec 21 (held out): logged model | 64.1 % | 0.2227 | |
+| 2026-27 to Dec 21 (held out): with players | 65.3 % | 0.2161 | |
+| 2026-27 to Dec 21: sportsbook favorite | 66.4 % | 0.2096 | |
+
+The 2024-26 rows use who was actually available that night, so they are slightly optimistic; the 2026-27 row uses the
+saved injury lists. The sportsbook is still more accurate, so Parlay Picks keep `MODEL_WEIGHT = 0.10`: higher
+weights didn't hit reliably more often.
+
 ## Rest and travel
 
 On top of back-to-backs, each team's schedule gives four more inputs, for the team and its opponent:

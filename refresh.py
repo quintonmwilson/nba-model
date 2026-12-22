@@ -138,7 +138,8 @@ def update_logs(art):
                     "home_av_adj": (r["avail"]["home"] or {}).get("adj"), "away_av_adj": (r["avail"]["away"] or {}).get("adj"),
                     "absences": "; ".join(f"{p['name']} ({p['status']})" for side in ("away", "home")
                                           for p in ((r["avail"][side] or {}).get("players") or [])) or None,
-                    "book": L.get("book"), "logged_at": now, "model_through": art["meta"]["trained_through"]})
+                    "book": L.get("book"), "margin_model": "team+players" if pred.uses_players(g["home"], g["away"]) else "team",
+                    "logged_at": now, "model_through": art["meta"]["trained_through"]})
     if new:
         new = pd.DataFrame(new)
         if not log.empty:
@@ -236,6 +237,11 @@ def main():
         bt = backtest_summary(**settings)
         print(f"  {bt['n_games']:,} games ({', '.join(bt['seasons'])}) | win Brier {bt['win_brier']:.4f} "
               f"(constant {bt['const_brier']:.4f}) | total MAE {bt['total_mae']:.2f} | margin MAE {bt['margin_mae']:.2f}")
+        pm = bt.get("player_model")
+        if pm:
+            t = pm["team_only_same_games"]
+            print(f"  with the player model ({pm['n_games']:,} games): winners {t['win_accuracy']:.1%} -> {pm['win_accuracy']:.1%} | "
+                  f"win Brier {t['win_brier']:.4f} -> {pm['win_brier']:.4f} | margin MAE {t['margin_mae']:.2f} -> {pm['margin_mae']:.2f}")
         art["meta"]["backtest"] = json.loads(json.dumps(bt, default=float))
     elif old and old["meta"].get("backtest", {}).get("settings") == settings:
         art["meta"]["backtest"] = old["meta"]["backtest"]

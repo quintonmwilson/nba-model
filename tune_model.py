@@ -53,7 +53,7 @@ def current_defaults():
 
 
 def run(D, n_seasons, **kw):
-    return walk_forward(D=D, n_seasons=n_seasons, log=lambda *a: None, **kw)["raw"].reset_index(drop=True)
+    return walk_forward(D=D, n_seasons=n_seasons, log=lambda *a: None, player_model=False, **kw)["raw"].reset_index(drop=True)
 
 
 def compare(raw, base_raw, metric, rng, reps=1000):

@@ -33,6 +33,8 @@ Model (v1)
   * Uncertainty (score spread) is measured on out-of-sample predictions, never in-sample fits.
   * Player availability (nba_availability.py): tonight's injuries move the projection by the value of the
     minutes that change hands; see that module's docstring.
+  * Player model (nba_players.py): who wins and by how much is a fitted blend of the team ratings and the sum
+    of tonight's expected lineup. Totals still come from the team ratings + availability.
 """
 
 import json
@@ -44,6 +46,7 @@ import pandas as pd
 from scipy.stats import norm
 
 import nba_availability as nav
+import nba_players as npm
 from nba_common import DATA_DIR, competitive_only, read_table, season_of
 
 ARTIFACT_VERSION = 2
@@ -52,6 +55,7 @@ DEFAULT_PRIOR_GAMES = 2      # ridge prior strength, in games of league-average 
 DEFAULT_CARRYOVER = 0.3      # weight multiplier per season boundary crossed (1 = off)
 DEFAULT_TRAVEL = 0           # 1 = use the travel terms below, 0 = back-to-backs only
 DEFAULT_PLAYOFF_WEIGHT = 0.7
+USE_PLAYER_MODEL = True      # margin = blend of team ratings and the player model (nba_players.py); False = team only
 
 # Per-team schedule features. Each enters the ratings twice: for the team and for its opponent.
 TRAVEL_FEATS = ["three_in_four", "tz", "trip", "alt"]
@@ -363,7 +367,7 @@ def load_data(data_dir=DATA_DIR, use_box="auto", min_box_coverage=0.95,
     teams = sorted(set(long["team"]) | set(long["opponent"]))
     log(f"games: {len(fin):,} finished | OT rate {ot_rate:.1%} | home wins OT {home_ot_win:.1%}")
     return {"games": games, "fin": fin, "long": long, "teams": teams, "box_on": box_on, "coverage": coverage,
-            "players": players if players is not None and not players.empty else None, "snapshots": snapshots,
+            "players": players if players is not None and not players.empty else None, "snapshots": snapshots, "box": box,
             "ot_pmf": ot_pmf, "home_ot_win": home_ot_win, "ot_rate": ot_rate, "ot_mean_total": ot_mean_total}
 
 
@@ -698,7 +702,7 @@ def halftime_backtest(r, tests):
 
 def walk_forward(data_dir=DATA_DIR, n_seasons=2, half_life_days=DEFAULT_HALF_LIFE, prior_games=DEFAULT_PRIOR_GAMES,
                  carryover=DEFAULT_CARRYOVER, use_box="auto", margin_cal=True, refit_days=REFIT_DAYS, D=None, log=print,
-                 travel=DEFAULT_TRAVEL):
+                 travel=DEFAULT_TRAVEL, player_model=True):
     """Score the last `n_seasons` complete seasons; each block is predicted by a model trained only on earlier games."""
     D = D or load_data(data_dir, use_box=use_box, log=log)
     settings = dict(half_life_days=half_life_days, prior_games=prior_games, carryover=carryover, travel=int(travel))
@@ -748,7 +752,39 @@ def walk_forward(data_dir=DATA_DIR, n_seasons=2, half_life_days=DEFAULT_HALF_LIF
                 "baseline_same_games": {
                     "win_brier": float(np.mean((r.loc[ra.index, "p_win"] - r.loc[ra.index, "y_win"]) ** 2)),
                     "margin_mae": float((r.loc[ra.index, "act_m_reg"] - r.loc[ra.index, "mu_m"]).abs().mean())}}
+        if player_model and D["box_on"]:
+            pm = player_backtest(D, av, r, tests, margin_cal)
+            if pm:
+                out["player_model"] = pm
     return out
+
+
+def player_backtest(D, av, r, tests, margin_cal=True):
+    """Team ratings vs the player blend on the same games (blend weights fitted on the OTHER test seasons)."""
+    S = npm.prepare(D, av)
+    fin = D["fin"]
+    pm = pd.concat([npm.walk(S, g["game_date"].min(), g["game_date"].max() + pd.Timedelta(days=1), game_types=(2,)).dropna()
+                    for _, g in fin[fin["season"].isin(tests)].groupby("season")])
+    rp = npm.add_margin(r, pm)
+    parts = []
+    for s in tests:
+        blend = npm.fit_blend(rp[rp["season"] != s])
+        if blend:
+            parts.append(npm.apply_blend(rp[rp["season"] == s], blend))
+    if not parts:
+        return None
+    b = pd.concat(parts)
+    b = b[b["m_player"].notna()]
+    sig, mw = calibrate(b)
+    p = p_home_win_fast(b["mu_m"].values, sig["margin_reg"], mw if margin_cal else None, D["home_ot_win"])
+    t = r.loc[b.index]
+
+    def score(prob, mu, x):
+        return {"win_brier": float(np.mean((prob - x["y_win"]) ** 2)),
+                "win_accuracy": float(((prob >= 0.5) == (x["y_win"] == 1)).mean()),
+                "margin_mae": float((x["act_m_reg"] - mu).abs().mean())}
+
+    return {"n_games": int(len(b)), **score(p, b["mu_m"], b), "team_only_same_games": score(t["p_win"], t["mu_m"], t)}
 
 
 def summarize_backtest(r, tests, sig):
@@ -833,6 +869,26 @@ def build_slate(upcoming, last_played, odds_rows, fin=None):
     return out
 
 
+def blend_players(D, r, last_date, settings, log=print):
+    """Swap the projected margin in out-of-sample rows `r` for the team + player blend.
+    Returns (rows, {"S", "blend"}) or (r, None) when there isn't enough data."""
+    if not USE_PLAYER_MODEL or D["players"] is None or not D["box_on"]:
+        return r, None
+    av = nav.build(D["fin"], D["players"])
+    rates, _ = nav.play_rates(D["snapshots"], av["panel"], D["fin"])
+    S = npm.prepare(D, av, rates)
+    start, end = last_date - pd.Timedelta(days=2 * CALIBRATION_DAYS), last_date + pd.Timedelta(days=1)
+    pm = npm.walk(S, start, end)
+    older = project_window(D, start, r["game_date"].min(), settings)     # one more year, for the blend weights
+    both = pd.concat([x for x in (older, r) if len(x)], ignore_index=True)
+    blend = npm.fit_blend(npm.add_margin(both, pm))
+    if blend is None:
+        return r, None
+    log(f"player blend: {blend['team']:.2f} x team + {blend['player']:.2f} x players | margin MAE "
+        f"{blend['margin_mae_team']:.2f} -> {blend['margin_mae']:.2f} ({blend['n_fit']:,} out-of-sample games)")
+    return npm.apply_blend(npm.add_margin(r, pm), blend), {"S": S, "blend": blend}
+
+
 def train_artifact(data_dir=DATA_DIR, half_life_days=DEFAULT_HALF_LIFE, prior_games=DEFAULT_PRIOR_GAMES,
                    carryover=DEFAULT_CARRYOVER, use_box="auto", as_of=None, upcoming=None, odds=None,
                    injuries=None, log=print, travel=DEFAULT_TRAVEL):
@@ -852,7 +908,10 @@ def train_artifact(data_dir=DATA_DIR, half_life_days=DEFAULT_HALF_LIFE, prior_ga
 
     # score spread + margin weights from the most recent year of out-of-sample predictions
     r = project_window(D, last_date - pd.Timedelta(days=CALIBRATION_DAYS), last_date + pd.Timedelta(days=1), settings)
+    r_team, players_fit = r, None
     if len(r) >= 300:
+        # the player blend replaces the projected margin BEFORE the score spread, gate and halftime fits
+        r_team, (r, players_fit) = r, blend_players(D, r, last_date, settings, log)
         sig, mw = calibrate(r, as_of, half_life_days)
     else:  # too little history for out-of-sample calibration: typical NBA values
         log("  [warn] under 300 out-of-sample games - using default score spreads")
@@ -888,8 +947,8 @@ def train_artifact(data_dir=DATA_DIR, half_life_days=DEFAULT_HALF_LIFE, prior_ga
     # ---- player availability ----
     availability = {"on": False}
     if D["players"] is not None and len(r) >= 300:
-        av = nav.build(fin, D["players"])
-        coefs = nav.fit_coefs(nav.attach_M(r, av["M"]))
+        av = players_fit["S"]["av"] if players_fit else nav.build(fin, D["players"])
+        coefs = nav.fit_coefs(nav.attach_M(r_team, av["M"]))
         if coefs and coefs["b_own"] < 0:
             rates, counts = nav.play_rates(D["snapshots"], av["panel"], fin)
             availability = {"on": True, **coefs, "play_rates": rates, "status_counts": counts,
@@ -903,6 +962,17 @@ def train_artifact(data_dir=DATA_DIR, half_life_days=DEFAULT_HALF_LIFE, prior_ga
             log("availability: OFF - the fit didn't find a sensible effect (check game_players data)")
     else:
         log("availability: OFF - no player box scores (run nba_boxscores.py)")
+    player_model = {"on": False}
+    if players_fit and availability["on"]:
+        base = npm.attach_live(players_fit["S"], as_of, availability["teams"])
+        if base:
+            player_model = {"on": True, "base": base, "blend": players_fit["blend"]}
+    if players_fit and not player_model["on"]:    # keep the spreads consistent with the margin actually used
+        r = r_team
+        sig, mw = calibrate(r, as_of, half_life_days)
+        gate = market_gate(with_level(r), as_of, sig, mw, D["home_ot_win"], D["ot_rate"] * D["ot_mean_total"])
+        halftime = fit_halftime(r, sig)
+    log("player model: " + ("ON" if player_model["on"] else "OFF (team ratings only)"))
     upcoming = [g for g in (upcoming or []) if pd.Timestamp(g["game_date"]) > last_date - pd.Timedelta(days=1)]
 
     art = {
@@ -916,7 +986,7 @@ def train_artifact(data_dir=DATA_DIR, half_life_days=DEFAULT_HALF_LIFE, prior_ga
         "ot_pmf": D["ot_pmf"], "home_ot_win": D["home_ot_win"], "ot_rate": D["ot_rate"],
         "ot_mean_total": D["ot_mean_total"], "last_played": last_played,
         "slate": build_slate(upcoming, last_played, odds_rows, fin),
-        "availability": availability, "halftime": halftime, "level": level, "market_gate": gate,
+        "availability": availability, "player_model": player_model, "halftime": halftime, "level": level, "market_gate": gate,
     }
     return _clean(art)
 
@@ -949,10 +1019,37 @@ class Predictor:
         self.sig, self.mw = art["sigma"], art["margin_weights"]
         self.slate = art.get("slate", [])
         self.av = art.get("availability") or {"on": False}
+        self.pm = art.get("player_model") or {"on": False}      # older model files: team ratings only
 
     # ---------- availability ----------
     def roster(self, team):
         return (self.av.get("teams") or {}).get(team, []) if self.av.get("on") else []
+
+    def uses_players(self, *teams):
+        """True when the margin uses the player model (needs a roster for every team in the game)."""
+        return bool(self.pm.get("on")) and all(self.roster(t) for t in teams)
+
+    def point_scale(self, pace=None):
+        """Points of margin per unit of player strength (strength is per 100 possessions)."""
+        return self.pm["blend"]["player"] * (pace or self._avg_pace()) / 100
+
+    def _avg_pace(self):
+        T = len(self.teams)
+        p = np.asarray(self.betas["pace"])
+        return float(p[0] + (p[1:1 + T].mean() + p[1 + T:1 + 2 * T].mean()))
+
+    def impacts(self, team, overrides=None):
+        """Margin swing for the team when each player sits rather than plays (negative = worse without him)."""
+        ps = self.roster(team)
+        if not self.uses_players(team):
+            return nav.player_impacts(ps, self.av, overrides)
+        k, out = self.point_scale(), []
+        for x in ps:
+            if x["on_roster"]:
+                ov = dict(overrides or {})
+                sit = npm.strength(ps, {**ov, x["player_id"]: "sits"})
+                out.append({**x, "impact": float(k * (sit - npm.strength(ps, {**ov, x["player_id"]: "plays"})))})
+        return out
 
     def availability(self, team, overrides=None):
         """Margin effect for `team` from tonight's availability, and the players worth naming."""
@@ -961,10 +1058,13 @@ class Predictor:
         ps = self.roster(team)
         M = nav.team_lost_value(ps, overrides)
         k = self.av["b_own"] - self.av["b_opp"]
-        named = [p for p in nav.player_impacts(ps, self.av, overrides)
+        adj = float(k * M)
+        if self.uses_players(team):     # tonight's lineup vs the recent average one
+            adj = self.point_scale() * (npm.strength(ps, overrides) - npm.strength(ps, usual=True))
+        named = [p for p in self.impacts(team, overrides)
                  if abs(p["impact"]) >= nav.IMPACT_SHOW and p["status"] not in ("Available", "Not on roster")]
         named.sort(key=lambda p: p["impact"])
-        return {"M": M, "adj": float(k * M), "players": named}
+        return {"M": M, "adj": adj, "players": named}
 
     def resolve(self, team):
         if team not in self.teams:
@@ -980,6 +1080,7 @@ class Predictor:
             for f in TRAVEL_FEATS:
                 g[f"{side}_{f}"] = float(((travel or {}).get(side) or {}).get(f, 0.0))
         e = project(self.betas, self.teams, g, self.box_on).iloc[0].copy()
+        team_margin = e["mu_h"] - e["mu_a"]
         lv = float((self.art.get("level") or {}).get("total", 0.0))
         if lv:   # scoring-level correction, split evenly; 1st half keeps its share of each team's points
             for side in ("h", "a"):
@@ -994,6 +1095,15 @@ class Predictor:
                 base = e[f"mu_{side}"]
                 e[f"mu_{side}"] = base + d
                 e[f"h1_{side}"] = e[f"h1_{side}"] * (base + d) / base   # same share of the change in the 1st half
+        if self.uses_players(home, away):
+            b, bl = self.pm["base"], self.pm["blend"]
+            s = [npm.strength(self.roster(t), overrides, usual=not use_av) for t in (home, away)]
+            pm = (b["home"] * (not neutral) + b["home_b2b"] * int(home_b2b) + b["away_b2b"] * int(away_b2b)
+                  + s[0] - s[1]) * e["pace"] / 100
+            tot, m = e["mu_h"] + e["mu_a"], bl["team"] * team_margin + bl["player"] * pm
+            for side, new in (("h", (tot + m) / 2), ("a", (tot - m) / 2)):
+                e[f"h1_{side}"] *= new / e[f"mu_{side}"]
+                e[f"mu_{side}"] = new
         return e
 
     def travel_effect(self, home, away, home_b2b=False, away_b2b=False, neutral=False, travel=None):

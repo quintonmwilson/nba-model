@@ -19,7 +19,6 @@ import pandas as pd
 import requests
 import streamlit as st
 
-from nba_availability import player_impacts
 import nba_parlays as npl
 from nba_model import TRAVEL_SHOW, Predictor, load_artifact
 from nba_picks import MAX_GAME_EXPOSURE, game_lines_args, halftime_rows, market_rows, price, size_together
@@ -938,6 +937,15 @@ with tab_track:
                       "Reference": f"{bh['h2_mae_pregame']:.2f} pre-game ({bh['n_games']:,} games)"},
                      {"Check": "2H margin MAE at halftime", "Model": f"{bh['h2_margin_mae_halftime']:.2f}",
                       "Reference": f"{bh['h2_margin_mae_pregame']:.2f} pre-game"}]
+        pb = bt.get("player_model")
+        if pb:
+            tb = pb["team_only_same_games"]
+            rows += [{"Check": "With the player model: winner accuracy", "Model": pct(pb["win_accuracy"]),
+                      "Reference": f"{pct(tb['win_accuracy'])} team ratings only"},
+                     {"Check": "With the player model: Brier", "Model": f"{pb['win_brier']:.4f}",
+                      "Reference": f"{tb['win_brier']:.4f} team ratings only"},
+                     {"Check": "With the player model: margin MAE", "Model": f"{pb['margin_mae']:.2f}",
+                      "Reference": f"{tb['margin_mae']:.2f} team ratings only"}]
         wa = bt.get("with_availability")
         if wa:
             rows += [{"Check": "With known availability: Brier", "Model": f"{wa['win_brier']:.4f}",
@@ -962,7 +970,7 @@ with tab_model:
         st.markdown("**Who matters most right now** (margin swing if he sits, minutes going to teammates)")
         rows = []
         for t in pred.active_teams:
-            for pl in player_impacts(pred.roster(t), pred.av):
+            for pl in pred.impacts(t):
                 rows.append({"Player": pl["name"], "Team": t, "Status": pl["status"], "Plays": pl["p_play"],
                              "Usual min": pl["mwp"], "Swing (pts)": pl["impact"]})
         if rows:

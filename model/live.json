@@ -564,9 +564,34 @@
    "h1_line": "IND 55 \u2013 55 LAL",
    "markets": [],
    "picks": []
+  },
+  "401910168": {
+   "game_id": "401910168",
+   "date": "2026-12-21",
+   "start_utc": "2026-12-22T03:30Z",
+   "home": "LAC",
+   "away": "DEN",
+   "priced_at": "2026-12-21T23:34:37-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 46.0,
+   "h1_away": 61.0,
+   "pre_2h": 118.5270051108317,
+   "pre_2hm": -3.839522532346585,
+   "mu_2h": 117.39909211932071,
+   "sd_2h": 13.656761233057768,
+   "mu_2hm": -1.2877566285926263,
+   "sd_2hm": 11.034210606007445,
+   "p_home_win": 0.07113928090080171,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "DEN 61 \u2013 46 LAC",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-20",
  "halftime_fitted": true,
- "updated_at": "2026-12-21T23:12:03-05:00"
+ "updated_at": "2026-12-21T23:34:37-05:00"
 }

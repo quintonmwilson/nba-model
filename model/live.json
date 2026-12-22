@@ -449,9 +449,34 @@
    "h1_line": "MIL 47 \u2013 50 SA",
    "markets": [],
    "picks": []
+  },
+  "401910165": {
+   "game_id": "401910165",
+   "date": "2026-12-21",
+   "start_utc": "2026-12-22T01:00Z",
+   "home": "NO",
+   "away": "MEM",
+   "priced_at": "2026-12-21T21:08:39-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 43.0,
+   "h1_away": 52.0,
+   "pre_2h": 117.27348885112333,
+   "pre_2hm": -6.868847724838268,
+   "mu_2h": 115.11209691817325,
+   "sd_2h": 13.656761233057768,
+   "mu_2hm": -6.21702489404433,
+   "sd_2hm": 11.034210606007445,
+   "p_home_win": 0.08527846283044514,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "MEM 52 \u2013 43 NO",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-20",
  "halftime_fitted": true,
- "updated_at": "2026-12-21T21:02:37-05:00"
+ "updated_at": "2026-12-21T21:08:39-05:00"
 }

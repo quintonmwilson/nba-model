@@ -314,9 +314,34 @@
    "h1_line": "TOR 56 \u2013 54 WSH",
    "markets": [],
    "picks": []
+  },
+  "401910170": {
+   "game_id": "401910170",
+   "date": "2026-12-22",
+   "start_utc": "2026-12-23T01:00Z",
+   "home": "OKC",
+   "away": "DET",
+   "priced_at": "2026-12-22T21:17:40-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 60.0,
+   "h1_away": 69.0,
+   "pre_2h": 111.82074747235043,
+   "pre_2hm": -0.12467586317638535,
+   "mu_2h": 112.35310366434221,
+   "sd_2h": 13.642233977934941,
+   "mu_2hm": 1.2773163003426293,
+   "sd_2hm": 10.995085311467252,
+   "p_home_win": 0.24373026358571276,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "DET 69 \u2013 60 OKC",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-21",
  "halftime_fitted": true,
- "updated_at": "2026-12-22T20:18:59-05:00"
+ "updated_at": "2026-12-22T21:17:40-05:00"
 }

@@ -313,7 +313,12 @@
    "book": null,
    "h1_line": "TOR 56 \u2013 54 WSH",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 109.0,
+    "away": 102.0
+   },
+   "act_2h": 101.0
   },
   "401910170": {
    "game_id": "401910170",
@@ -338,10 +343,40 @@
    "book": null,
    "h1_line": "DET 69 \u2013 60 OKC",
    "markets": [],
+   "picks": [],
+   "final": {
+    "home": 117.0,
+    "away": 127.0
+   },
+   "act_2h": 115.0
+  },
+  "401910171": {
+   "game_id": "401910171",
+   "date": "2026-12-22",
+   "start_utc": "2026-12-23T03:30Z",
+   "home": "GS",
+   "away": "DAL",
+   "priced_at": "2026-12-22T23:45:09-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 58.0,
+   "h1_away": 66.0,
+   "pre_2h": 117.4325539461087,
+   "pre_2hm": -0.48180615935718407,
+   "mu_2h": 117.44274197814018,
+   "sd_2h": 13.642233977934941,
+   "mu_2hm": 0.7240316056579128,
+   "sd_2hm": 10.995085311467252,
+   "p_home_win": 0.256631445510707,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "DAL 66 \u2013 58 GS",
+   "markets": [],
    "picks": []
   }
  },
  "model_through": "2026-12-21",
  "halftime_fitted": true,
- "updated_at": "2026-12-22T21:17:40-05:00"
+ "updated_at": "2026-12-22T23:45:09-05:00"
 }

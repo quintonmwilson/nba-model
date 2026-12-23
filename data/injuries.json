@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-23T07:01:10-05:00",
- "official_report": "2026-12-23T07:00:00-05:00",
+ "fetched_at": "2026-12-23T12:00:59-05:00",
+ "official_report": "2026-12-23T12:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -76,6 +76,18 @@
   },
   {
    "team": "BOS",
+   "player_id": "4702745",
+   "name": "Amari Williams",
+   "espn_status": "Out",
+   "detail": "Head Teeth",
+   "return_date": "2026-12-25",
+   "comment": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Head Teeth"
+  },
+  {
+   "team": "BOS",
    "player_id": "4397424",
    "name": "Neemias Queta",
    "espn_status": "Day-To-Day",
@@ -85,18 +97,6 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Knee"
-  },
-  {
-   "team": "BKN",
-   "player_id": "4432194",
-   "name": "Day'Ron Sharpe",
-   "espn_status": "Day-To-Day",
-   "detail": "Right Torso Hip",
-   "return_date": "2026-12-23",
-   "comment": "Sharpe (hip) is listed as questionable for Wednesday's game against the Spurs.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Right Torso Hip"
   },
   {
    "team": "BKN",
@@ -136,15 +136,15 @@
   },
   {
    "team": "CHI",
-   "player_id": "5242496",
-   "name": "Noa Essengue",
+   "player_id": "4431687",
+   "name": "Patrick Williams",
    "espn_status": "Day-To-Day",
-   "detail": "Torso Hip",
+   "detail": "Right Leg Hamstring",
    "return_date": "2026-12-23",
-   "comment": "Essengue (hip) is questionable for Wednesday's game against Miami.",
+   "comment": "Williams (hamstring) has been downgraded to questionable for Wednesday's game at Miami.",
    "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Torso Hip"
+   "reason": "Right Leg Hamstring"
   },
   {
    "team": "CHI",
@@ -152,11 +152,23 @@
    "name": "Caleb Wilson",
    "espn_status": "Out",
    "detail": "Right Arm Hand",
-   "return_date": "2026-12-23",
-   "comment": "Wilson (right metacarpal fracture) is doubtful for Wednesday's game against the Heat.",
+   "return_date": "2026-12-26",
+   "comment": "Wilson (hand) has been ruled out for Wednesday's game against Miami.",
    "status": "Out",
    "official_status": null,
    "reason": "Right Arm Hand"
+  },
+  {
+   "team": "CHI",
+   "player_id": "5242496",
+   "name": "Noa Essengue",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Torso Hip",
+   "return_date": "2026-12-23",
+   "comment": "Essengue (hip) has been downgraded to doubtful for Wednesday's game against the Heat.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Torso Hip"
   },
   {
    "team": "CHI",
@@ -316,6 +328,30 @@
   },
   {
    "team": "GS",
+   "player_id": "3213",
+   "name": "Al Horford",
+   "espn_status": "Day-To-Day",
+   "detail": "Torso Back",
+   "return_date": "2026-12-23",
+   "comment": "Horford (back) is out for Tuesday's game against the Mavericks.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Torso Back"
+  },
+  {
+   "team": "GS",
+   "player_id": "3975",
+   "name": "Stephen Curry",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Arm Elbow",
+   "return_date": "2026-12-23",
+   "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Arm Elbow"
+  },
+  {
+   "team": "GS",
    "player_id": "4066436",
    "name": "De'Anthony Melton",
    "espn_status": "Out",
@@ -328,18 +364,6 @@
   },
   {
    "team": "GS",
-   "player_id": "3213",
-   "name": "Al Horford",
-   "espn_status": "Out",
-   "detail": "Torso Back",
-   "return_date": "2026-12-23",
-   "comment": "Horford (back) is out for Tuesday's game against the Mavericks.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Torso Back"
-  },
-  {
-   "team": "GS",
    "player_id": "6589",
    "name": "Draymond Green",
    "espn_status": "Out",
@@ -349,18 +373,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Torso Abdomen"
-  },
-  {
-   "team": "GS",
-   "player_id": "3975",
-   "name": "Stephen Curry",
-   "espn_status": "Out",
-   "detail": "Right Arm Elbow",
-   "return_date": "2026-12-23",
-   "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Arm Elbow"
   },
   {
    "team": "GS",
@@ -882,11 +894,11 @@
    "team": "OKC",
    "player_id": "4432823",
    "name": "Jaylin Williams",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Torso Back",
    "return_date": "2026-12-23",
    "comment": "Williams (back) is out for Tuesday's game against the Pistons.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Torso Back"
   },
@@ -964,6 +976,18 @@
   },
   {
    "team": "ORL",
+   "player_id": "4566434",
+   "name": "Franz Wagner",
+   "espn_status": "Out",
+   "detail": "Left Leg Ankle",
+   "return_date": "2026-12-29",
+   "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Ankle"
+  },
+  {
+   "team": "ORL",
    "player_id": "4432573",
    "name": "Paolo Banchero",
    "espn_status": "Out",
@@ -973,18 +997,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Ankle"
-  },
-  {
-   "team": "ORL",
-   "player_id": "4566434",
-   "name": "Franz Wagner",
-   "espn_status": "Out",
-   "detail": "Left Leg Ankle",
-   "return_date": "2026-12-29",
-   "comment": "Wagner (ankle) has been ruled out for Monday's game against Sacramento.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Ankle"
   },
   {
    "team": "ORL",
@@ -1302,11 +1314,11 @@
    "team": "TOR",
    "player_id": "3134908",
    "name": "Jakob Poeltl",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Right Torso Oblique",
    "return_date": "2026-12-23",
    "comment": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Torso Oblique"
   },

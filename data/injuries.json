@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-24T07:00:53-05:00",
- "official_report": "2026-12-24T07:00:00-05:00",
+ "fetched_at": "2026-12-24T12:00:53-05:00",
+ "official_report": "2026-12-24T12:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -460,6 +460,18 @@
   },
   {
    "team": "LAC",
+   "player_id": "4396907",
+   "name": "Darius Garland",
+   "espn_status": "Day-To-Day",
+   "detail": "Leg Ankle",
+   "return_date": "2026-12-26",
+   "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Leg Ankle"
+  },
+  {
+   "team": "LAC",
    "player_id": "5254165",
    "name": "Keaton Wagler",
    "espn_status": "Out",
@@ -673,18 +685,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Knee"
-  },
-  {
-   "team": "MIN",
-   "player_id": "3934673",
-   "name": "Donte DiVincenzo",
-   "espn_status": "Out",
-   "detail": "Right Leg Achilles",
-   "return_date": "2027-01-03",
-   "comment": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Achilles"
   },
   {
    "team": "MIN",

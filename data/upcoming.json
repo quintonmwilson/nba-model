@@ -35,9 +35,9 @@
   "neutral": false,
   "home_team": "LAL",
   "away_team": "PHI",
-  "total_line": 223.5,
+  "total_line": 222.5,
   "spread_home": -3.5,
-  "ml_home": -148.0,
+  "ml_home": -149.0,
   "ml_away": 125.0,
   "odds_provider": "DraftKings"
  },
@@ -51,8 +51,8 @@
   "away_team": "OKC",
   "total_line": 225.5,
   "spread_home": -5.5,
-  "ml_home": -206.0,
-  "ml_away": 172.0,
+  "ml_home": -214.0,
+  "ml_away": 178.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -65,8 +65,8 @@
   "away_team": "DEN",
   "total_line": 235.5,
   "spread_home": 2.5,
-  "ml_home": 115.0,
-  "ml_away": -137.0,
+  "ml_home": 123.0,
+  "ml_away": -146.0,
   "odds_provider": "DraftKings"
  },
  {

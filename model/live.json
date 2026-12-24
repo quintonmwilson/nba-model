@@ -259,9 +259,34 @@
    "h1_line": "SA 44 \u2013 36 BKN",
    "markets": [],
    "picks": []
+  },
+  "401910179": {
+   "game_id": "401910179",
+   "date": "2026-12-23",
+   "start_utc": "2026-12-24T00:30Z",
+   "home": "PHI",
+   "away": "HOU",
+   "priced_at": "2026-12-23T20:50:40-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 47.0,
+   "h1_away": 65.0,
+   "pre_2h": 111.69245344920911,
+   "pre_2hm": -1.2566695527723013,
+   "mu_2h": 110.63571484731511,
+   "sd_2h": 13.615539024420228,
+   "mu_2hm": -0.6990530302740576,
+   "sd_2hm": 10.993060711119677,
+   "p_home_win": 0.045325801713614285,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "HOU 65 \u2013 47 PHI",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-22",
  "halftime_fitted": true,
- "updated_at": "2026-12-23T20:41:38-05:00"
+ "updated_at": "2026-12-23T20:50:40-05:00"
 }

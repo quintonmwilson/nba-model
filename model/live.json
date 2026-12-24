@@ -209,9 +209,34 @@
    "h1_line": "UTAH 65 \u2013 59 NY",
    "markets": [],
    "picks": []
+  },
+  "401910177": {
+   "game_id": "401910177",
+   "date": "2026-12-23",
+   "start_utc": "2026-12-24T00:30Z",
+   "home": "MIA",
+   "away": "CHI",
+   "priced_at": "2026-12-23T20:38:36-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 55.0,
+   "h1_away": 64.0,
+   "pre_2h": 118.93356138177721,
+   "pre_2hm": 0.6117071668869869,
+   "mu_2h": 117.73271367414962,
+   "sd_2h": 13.615539024420228,
+   "mu_2hm": 3.2349428370581337,
+   "sd_2hm": 10.993060711119677,
+   "p_home_win": 0.3027243527995793,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "CHI 64 \u2013 55 MIA",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-22",
  "halftime_fitted": true,
- "updated_at": "2026-12-23T20:35:34-05:00"
+ "updated_at": "2026-12-23T20:38:36-05:00"
 }

@@ -334,9 +334,34 @@
    "h1_line": "OKC 60 \u2013 53 NO",
    "markets": [],
    "picks": []
+  },
+  "401910180": {
+   "game_id": "401910180",
+   "date": "2026-12-23",
+   "start_utc": "2026-12-24T01:00Z",
+   "home": "MEM",
+   "away": "TOR",
+   "priced_at": "2026-12-23T21:17:45-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 75.0,
+   "h1_away": 52.0,
+   "pre_2h": 111.73714898199567,
+   "pre_2hm": 5.582581422604733,
+   "mu_2h": 111.92745204195812,
+   "sd_2h": 13.615539024420228,
+   "mu_2hm": 3.0132946554516193,
+   "sd_2hm": 10.993060711119677,
+   "p_home_win": 0.991136001843159,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "TOR 52 \u2013 75 MEM",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-22",
  "halftime_fitted": true,
- "updated_at": "2026-12-23T21:07:13-05:00"
+ "updated_at": "2026-12-23T21:17:45-05:00"
 }

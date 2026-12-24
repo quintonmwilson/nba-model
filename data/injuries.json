@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-24T12:00:53-05:00",
- "official_report": "2026-12-24T12:00:00-05:00",
+ "fetched_at": "2026-12-24T18:15:46-05:00",
+ "official_report": "2026-12-24T18:15:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -80,8 +80,8 @@
    "name": "Amari Williams",
    "espn_status": "Out",
    "detail": "Head Teeth",
-   "return_date": "2026-12-25",
-   "comment": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",
+   "return_date": "2026-12-28",
+   "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
    "status": "Out",
    "official_status": null,
    "reason": "Head Teeth"
@@ -664,11 +664,47 @@
   },
   {
    "team": "MIN",
+   "player_id": "4592492",
+   "name": "Bones Hyland",
+   "espn_status": "Out",
+   "detail": "Right Leg Ankle",
+   "return_date": "2026-12-27",
+   "comment": "Hyland had 16 points (5-14 FG, 4-11 3Pt, 2-3 FT), three rebounds, one assist and two steals over 19 minutes during Wednesday's 104-96 victory over the Bucks.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Ankle"
+  },
+  {
+   "team": "MIN",
+   "player_id": "4433247",
+   "name": "Jonathan Kuminga",
+   "espn_status": "Day-To-Day",
+   "detail": "Leg Foot",
+   "return_date": "2026-12-25",
+   "comment": "Kuminga totaled 23 points (9-14 FG, 2-4 3Pt, 3-5 FT), eight rebounds, two assists and two steals in 37 minutes during Wednesday's 104-96 win over the Bucks.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Leg Foot"
+  },
+  {
+   "team": "MIN",
+   "player_id": "3934673",
+   "name": "Donte DiVincenzo",
+   "espn_status": "Out",
+   "detail": "Right Leg Achilles",
+   "return_date": "2026-12-25",
+   "comment": "DiVincenzo (Achilles) will make his season debut Friday against Oklahoma City, Shams Charania and Dave McMenamin of ESPN report.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Achilles"
+  },
+  {
+   "team": "MIN",
    "player_id": "4432847",
    "name": "Terrence Shannon Jr.",
    "espn_status": "Out",
    "detail": "Left Arm Wrist",
-   "return_date": "2026-12-25",
+   "return_date": "2026-12-27",
    "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
    "status": "Out",
    "official_status": null,
@@ -680,8 +716,8 @@
    "name": "Anthony Edwards",
    "espn_status": "Out",
    "detail": "Right Leg Knee",
-   "return_date": "2026-12-28",
-   "comment": "Edwards (knee) has been ruled out for Monday's game against the Suns.",
+   "return_date": "2027-01-18",
+   "comment": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Knee"
@@ -740,8 +776,8 @@
    "name": "Miles McBride",
    "espn_status": "Out",
    "detail": "Left Groin Groin",
-   "return_date": "2026-12-25",
-   "comment": "McBride (groin) won't play in Wednesday's game against the Jazz.",
+   "return_date": "2026-12-27",
+   "comment": "McBride (groin) won't play in Friday's game against the Spurs.",
    "status": "Out",
    "official_status": null,
    "reason": "Left Groin Groin"
@@ -752,11 +788,23 @@
    "name": "Landry Shamet",
    "espn_status": "Out",
    "detail": "Right Leg Calf",
-   "return_date": "2026-12-25",
-   "comment": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz.",
+   "return_date": "2026-12-27",
+   "comment": "Shamet (calf) won't play Friday against the Spurs.",
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Calf"
+  },
+  {
+   "team": "NY",
+   "player_id": "2528426",
+   "name": "Jordan Clarkson",
+   "espn_status": "Out",
+   "detail": "Right Leg Foot",
+   "return_date": "2026-12-25",
+   "comment": "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Foot"
   },
   {
    "team": "NY",
@@ -771,40 +819,16 @@
    "reason": "Left Leg Calf"
   },
   {
-   "team": "NY",
-   "player_id": "2528426",
-   "name": "Jordan Clarkson",
-   "espn_status": "Out",
-   "detail": "Right Leg Foot",
-   "return_date": "2026-12-25",
-   "comment": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Foot"
-  },
-  {
    "team": "OKC",
    "player_id": "4432823",
    "name": "Jaylin Williams",
    "espn_status": "Out",
    "detail": "Other Illness",
-   "return_date": "2026-12-25",
-   "comment": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",
+   "return_date": "2026-12-27",
+   "comment": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today.",
    "status": "Out",
    "official_status": null,
    "reason": "Other Illness"
-  },
-  {
-   "team": "OKC",
-   "player_id": "2991350",
-   "name": "Alex Caruso",
-   "espn_status": "Out",
-   "detail": "Left Leg Ankle",
-   "return_date": "2026-12-25",
-   "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Ankle"
   },
   {
    "team": "OKC",
@@ -954,11 +978,11 @@
    "team": "PHI",
    "player_id": "1966",
    "name": "LeBron James",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Torso Back",
    "return_date": "2026-12-25",
    "comment": "James (back) won't play in Wednesday's game against the Rockets.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Torso Back"
   },

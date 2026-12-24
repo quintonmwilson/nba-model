@@ -438,7 +438,12 @@
    "book": null,
    "h1_line": "IND 52 \u2013 49 PHX",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 82.0,
+    "away": 111.0
+   },
+   "act_2h": 92.0
   },
   "401910184": {
    "game_id": "401910184",
@@ -489,9 +494,34 @@
    "h1_line": "DAL 62 \u2013 59 SAC",
    "markets": [],
    "picks": []
+  },
+  "401910186": {
+   "game_id": "401910186",
+   "date": "2026-12-23",
+   "start_utc": "2026-12-24T03:30Z",
+   "home": "LAC",
+   "away": "GS",
+   "priced_at": "2026-12-23T23:37:51-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 58.0,
+   "h1_away": 46.0,
+   "pre_2h": 117.9618920479925,
+   "pre_2hm": -6.313237552234085,
+   "mu_2h": 116.85375629956454,
+   "sd_2h": 13.615539024420228,
+   "mu_2hm": -7.256722262259778,
+   "sd_2hm": 10.993060711119677,
+   "p_home_win": 0.6694384470934972,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "GS 46 \u2013 58 LAC",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-22",
  "halftime_fitted": true,
- "updated_at": "2026-12-23T23:16:46-05:00"
+ "updated_at": "2026-12-23T23:37:51-05:00"
 }

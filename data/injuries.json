@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-24T18:15:46-05:00",
- "official_report": "2026-12-24T18:15:00-05:00",
+ "fetched_at": "2026-12-25T07:00:55-05:00",
+ "official_report": "2026-12-25T07:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -304,15 +304,39 @@
   },
   {
    "team": "DEN",
+   "player_id": "4592427",
+   "name": "Spencer Jones",
+   "espn_status": "Out",
+   "detail": "Left Arm Thumb",
+   "return_date": "2026-12-27",
+   "comment": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Arm Thumb"
+  },
+  {
+   "team": "DEN",
    "player_id": "4698719",
    "name": "Trevon Brazile",
    "espn_status": "Out",
    "detail": "Right Arm Thumb",
-   "return_date": "2026-12-25",
-   "comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers.",
+   "return_date": "2026-12-27",
+   "comment": "Brazile (thumb) has been ruled out for Friday's game against Golden State.",
    "status": "Out",
    "official_status": null,
    "reason": "Right Arm Thumb"
+  },
+  {
+   "team": "DEN",
+   "player_id": "3978",
+   "name": "DeMar DeRozan",
+   "espn_status": "Out",
+   "detail": "Other Personal",
+   "return_date": "2027-01-02",
+   "comment": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Other Personal"
   },
   {
    "team": "DET",
@@ -356,11 +380,35 @@
    "name": "De'Anthony Melton",
    "espn_status": "Out",
    "detail": "Left Leg Knee",
-   "return_date": "2026-12-25",
-   "comment": "Melton (left knee injury management) is out for Wednesday's game against the Clippers.",
+   "return_date": "2026-12-27",
+   "comment": "Melton (knee) has been ruled out for Friday's game against Denver.",
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Knee"
+  },
+  {
+   "team": "GS",
+   "player_id": "6589",
+   "name": "Draymond Green",
+   "espn_status": "Out",
+   "detail": "Left Torso Abdomen",
+   "return_date": "2026-12-25",
+   "comment": "Green (abdomen) is probable for Friday's game against the Nuggets.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Torso Abdomen"
+  },
+  {
+   "team": "GS",
+   "player_id": "3975",
+   "name": "Stephen Curry",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Arm Elbow",
+   "return_date": "2026-12-25",
+   "comment": "Curry (elbow) is questionable for Friday's game against Denver.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Arm Elbow"
   },
   {
    "team": "GS",
@@ -522,11 +570,11 @@
    "team": "LAL",
    "player_id": "3945274",
    "name": "Luka Doncic",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Right Leg Quadriceps",
-   "return_date": "2026-12-25",
-   "comment": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
-   "status": "Day-To-Day",
+   "return_date": "2026-12-27",
+   "comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
+   "status": "Out",
    "official_status": null,
    "reason": "Right Leg Quadriceps"
   },
@@ -664,36 +712,12 @@
   },
   {
    "team": "MIN",
-   "player_id": "4592492",
-   "name": "Bones Hyland",
-   "espn_status": "Out",
-   "detail": "Right Leg Ankle",
-   "return_date": "2026-12-27",
-   "comment": "Hyland had 16 points (5-14 FG, 4-11 3Pt, 2-3 FT), three rebounds, one assist and two steals over 19 minutes during Wednesday's 104-96 victory over the Bucks.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Ankle"
-  },
-  {
-   "team": "MIN",
-   "player_id": "4433247",
-   "name": "Jonathan Kuminga",
-   "espn_status": "Day-To-Day",
-   "detail": "Leg Foot",
-   "return_date": "2026-12-25",
-   "comment": "Kuminga totaled 23 points (9-14 FG, 2-4 3Pt, 3-5 FT), eight rebounds, two assists and two steals in 37 minutes during Wednesday's 104-96 win over the Bucks.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Leg Foot"
-  },
-  {
-   "team": "MIN",
    "player_id": "3934673",
    "name": "Donte DiVincenzo",
    "espn_status": "Out",
    "detail": "Right Leg Achilles",
    "return_date": "2026-12-25",
-   "comment": "DiVincenzo (Achilles) will make his season debut Friday against Oklahoma City, Shams Charania and Dave McMenamin of ESPN report.",
+   "comment": "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.",
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Achilles"
@@ -705,10 +729,46 @@
    "espn_status": "Out",
    "detail": "Left Arm Wrist",
    "return_date": "2026-12-27",
-   "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
+   "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
    "status": "Out",
    "official_status": null,
    "reason": "Left Arm Wrist"
+  },
+  {
+   "team": "MIN",
+   "player_id": "4592492",
+   "name": "Bones Hyland",
+   "espn_status": "Out",
+   "detail": "Right Leg Ankle",
+   "return_date": "2026-12-27",
+   "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Ankle"
+  },
+  {
+   "team": "MIN",
+   "player_id": "5279133",
+   "name": "Joan Beringer",
+   "espn_status": "Out",
+   "detail": "Left Leg Knee",
+   "return_date": "2026-12-27",
+   "comment": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Knee"
+  },
+  {
+   "team": "MIN",
+   "player_id": "4433247",
+   "name": "Jonathan Kuminga",
+   "espn_status": "Day-To-Day",
+   "detail": "Leg Foot",
+   "return_date": "2026-12-25",
+   "comment": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Leg Foot"
   },
   {
    "team": "MIN",
@@ -721,18 +781,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Knee"
-  },
-  {
-   "team": "MIN",
-   "player_id": "5279133",
-   "name": "Joan Beringer",
-   "espn_status": "Out",
-   "detail": "Left Leg Knee",
-   "return_date": "2026-12-27",
-   "comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Knee"
   },
   {
    "team": "NO",
@@ -976,12 +1024,24 @@
   },
   {
    "team": "PHI",
+   "player_id": "5105637",
+   "name": "Adem Bona",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Hamstring",
+   "return_date": "2026-12-25",
+   "comment": "Bona (hamstring) is probable for Friday's game against the Lakers.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Hamstring"
+  },
+  {
+   "team": "PHI",
    "player_id": "1966",
    "name": "LeBron James",
    "espn_status": "Day-To-Day",
    "detail": "Torso Back",
    "return_date": "2026-12-25",
-   "comment": "James (back) won't play in Wednesday's game against the Rockets.",
+   "comment": "James (back) is probable for Friday's game against the Lakers.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Torso Back"

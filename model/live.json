@@ -168,10 +168,40 @@
    "book": null,
    "h1_line": "POR 56 \u2013 64 WSH",
    "markets": [],
+   "picks": [],
+   "final": {
+    "home": 123.0,
+    "away": 113.0
+   },
+   "act_2h": 116.0
+  },
+  "401910188": {
+   "game_id": "401910188",
+   "date": "2026-12-26",
+   "start_utc": "2026-12-26T20:30Z",
+   "home": "ATL",
+   "away": "CHA",
+   "priced_at": "2026-12-26T16:32:36-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 66.0,
+   "h1_away": 62.0,
+   "pre_2h": 103.5621015695089,
+   "pre_2hm": 5.16808495557715,
+   "mu_2h": 103.17209345490357,
+   "sd_2h": 13.630148366763283,
+   "mu_2hm": 4.866370317154725,
+   "sd_2hm": 11.00540067196224,
+   "p_home_win": 0.7916967384490142,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "CHA 62 \u2013 66 ATL",
+   "markets": [],
    "picks": []
   }
  },
  "model_through": "2026-12-25",
  "halftime_fitted": true,
- "updated_at": "2026-12-26T14:30:50-05:00"
+ "updated_at": "2026-12-26T16:32:36-05:00"
 }

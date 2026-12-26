@@ -113,10 +113,40 @@
    "book": null,
    "h1_line": "OKC 52 \u2013 56 MIN",
    "markets": [],
+   "picks": [],
+   "final": {
+    "home": 107.0,
+    "away": 114.0
+   },
+   "act_2h": 113.0
+  },
+  "401909101": {
+   "game_id": "401909101",
+   "date": "2026-12-25",
+   "start_utc": "2026-12-26T03:30Z",
+   "home": "GS",
+   "away": "DEN",
+   "priced_at": "2026-12-25T23:44:47-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 59.0,
+   "h1_away": 55.0,
+   "pre_2h": 120.1382949093533,
+   "pre_2hm": 5.1089058629470046,
+   "mu_2h": 119.14623741568403,
+   "sd_2h": 13.643303977762933,
+   "mu_2hm": 4.3716875325598465,
+   "sd_2hm": 10.987121934734855,
+   "p_home_win": 0.7789622457533968,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "DEN 55 \u2013 59 GS",
+   "markets": [],
    "picks": []
   }
  },
  "model_through": "2026-12-25",
  "halftime_fitted": true,
- "updated_at": "2026-12-25T21:09:59-05:00"
+ "updated_at": "2026-12-25T23:44:47-05:00"
 }

@@ -7,10 +7,10 @@
   "neutral": false,
   "home_team": "WSH",
   "away_team": "POR",
-  "total_line": 223.5,
+  "total_line": 219.5,
   "spread_home": 5.5,
-  "ml_home": 186.0,
-  "ml_away": -224.0,
+  "ml_home": 190.0,
+  "ml_away": -229.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -21,10 +21,10 @@
   "neutral": false,
   "home_team": "ATL",
   "away_team": "CHA",
-  "total_line": 215.5,
+  "total_line": 213.5,
   "spread_home": -5.5,
-  "ml_home": -204.0,
-  "ml_away": 170.0,
+  "ml_home": -216.0,
+  "ml_away": 179.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -35,10 +35,10 @@
   "neutral": false,
   "home_team": "UTAH",
   "away_team": "IND",
-  "total_line": 232.5,
-  "spread_home": 3.5,
-  "ml_home": 129.0,
-  "ml_away": -153.0,
+  "total_line": 233.5,
+  "spread_home": 2.5,
+  "ml_home": 125.0,
+  "ml_away": -148.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -51,8 +51,8 @@
   "away_team": "NO",
   "total_line": 225.5,
   "spread_home": -2.5,
-  "ml_home": -130.0,
-  "ml_away": 110.0,
+  "ml_home": -135.0,
+  "ml_away": 114.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -63,7 +63,7 @@
   "neutral": false,
   "home_team": "ORL",
   "away_team": "TOR",
-  "total_line": 216.5,
+  "total_line": 215.5,
   "spread_home": -3.5,
   "ml_home": -167.0,
   "ml_away": 140.0,
@@ -77,10 +77,10 @@
   "neutral": false,
   "home_team": "CHI",
   "away_team": "DET",
-  "total_line": 226.5,
-  "spread_home": 3.5,
-  "ml_home": 135.0,
-  "ml_away": -160.0,
+  "total_line": 224.5,
+  "spread_home": 4.5,
+  "ml_home": 160.0,
+  "ml_away": -192.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -92,9 +92,9 @@
   "home_team": "DAL",
   "away_team": "PHX",
   "total_line": 221.5,
-  "spread_home": -3.5,
-  "ml_home": -155.0,
-  "ml_away": 131.0,
+  "spread_home": -2.5,
+  "ml_home": -146.0,
+  "ml_away": 124.0,
   "odds_provider": "DraftKings"
  },
  {
@@ -106,9 +106,9 @@
   "home_team": "LAC",
   "away_team": "MEM",
   "total_line": 220.5,
-  "spread_home": 8.5,
-  "ml_home": 276.0,
-  "ml_away": -344.0,
+  "spread_home": 9.5,
+  "ml_home": 286.0,
+  "ml_away": -359.0,
   "odds_provider": "DraftKings"
  },
  {

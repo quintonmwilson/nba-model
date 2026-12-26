@@ -83,10 +83,40 @@
    "book": null,
    "h1_line": "PHI 63 \u2013 61 LAL",
    "markets": [],
+   "picks": [],
+   "final": {
+    "home": 104.0,
+    "away": 126.0
+   },
+   "act_2h": 106.0
+  },
+  "401909100": {
+   "game_id": "401909100",
+   "date": "2026-12-25",
+   "start_utc": "2026-12-26T01:00Z",
+   "home": "MIN",
+   "away": "OKC",
+   "priced_at": "2026-12-25T21:09:59-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 56.0,
+   "h1_away": 52.0,
+   "pre_2h": 114.04391468197907,
+   "pre_2hm": 2.976622799629091,
+   "mu_2h": 112.82478354137693,
+   "sd_2h": 13.643303977762933,
+   "mu_2hm": 2.6187627416027066,
+   "sd_2hm": 10.987121934734855,
+   "p_home_win": 0.7288409043758347,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "OKC 52 \u2013 56 MIN",
+   "markets": [],
    "picks": []
   }
  },
  "model_through": "2026-12-25",
  "halftime_fitted": true,
- "updated_at": "2026-12-25T19:30:45-05:00"
+ "updated_at": "2026-12-25T21:09:59-05:00"
 }

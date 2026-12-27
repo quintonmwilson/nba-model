@@ -1,61 +1,5 @@
 [
  {
-  "game_id": "401910191",
-  "game_date": "2026-12-26",
-  "start_utc": "2026-12-27T00:00Z",
-  "game_type": 2,
-  "neutral": false,
-  "home_team": "ORL",
-  "away_team": "TOR",
-  "total_line": 215.5,
-  "spread_home": -4.5,
-  "ml_home": -178.0,
-  "ml_away": 150.0,
-  "odds_provider": "DraftKings"
- },
- {
-  "game_id": "401910192",
-  "game_date": "2026-12-26",
-  "start_utc": "2026-12-27T01:00Z",
-  "game_type": 2,
-  "neutral": false,
-  "home_team": "CHI",
-  "away_team": "DET",
-  "total_line": 225.5,
-  "spread_home": 4.5,
-  "ml_home": 155.0,
-  "ml_away": -185.0,
-  "odds_provider": "DraftKings"
- },
- {
-  "game_id": "401910193",
-  "game_date": "2026-12-26",
-  "start_utc": "2026-12-27T01:00Z",
-  "game_type": 2,
-  "neutral": false,
-  "home_team": "DAL",
-  "away_team": "PHX",
-  "total_line": 220.5,
-  "spread_home": -2.5,
-  "ml_home": -146.0,
-  "ml_away": 123.0,
-  "odds_provider": "DraftKings"
- },
- {
-  "game_id": "401910194",
-  "game_date": "2026-12-26",
-  "start_utc": "2026-12-27T03:30Z",
-  "game_type": 2,
-  "neutral": false,
-  "home_team": "LAC",
-  "away_team": "MEM",
-  "total_line": 222.5,
-  "spread_home": 9.5,
-  "ml_home": 295.0,
-  "ml_away": -372.0,
-  "odds_provider": "DraftKings"
- },
- {
   "game_id": "401910195",
   "game_date": "2026-12-27",
   "start_utc": "2026-12-27T20:30Z",
@@ -63,11 +7,11 @@
   "neutral": false,
   "home_team": "HOU",
   "away_team": "OKC",
-  "total_line": 221.5,
-  "spread_home": -7.5,
-  "ml_home": -292.0,
-  "ml_away": 238.0,
-  "odds_provider": "DraftKings"
+  "total_line": 218.5,
+  "spread_home": -16.5,
+  "ml_home": -1040.0,
+  "ml_away": 670.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910196",
@@ -77,11 +21,11 @@
   "neutral": false,
   "home_team": "CLE",
   "away_team": "WSH",
-  "total_line": null,
-  "spread_home": null,
-  "ml_home": null,
-  "ml_away": null,
-  "odds_provider": null
+  "total_line": 228.5,
+  "spread_home": -11.5,
+  "ml_home": -511.0,
+  "ml_away": 389.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910197",
@@ -91,11 +35,11 @@
   "neutral": false,
   "home_team": "MIA",
   "away_team": "CHA",
-  "total_line": null,
-  "spread_home": null,
-  "ml_home": null,
-  "ml_away": null,
-  "odds_provider": null
+  "total_line": 219.5,
+  "spread_home": -9.5,
+  "ml_home": -380.0,
+  "ml_away": 301.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910198",
@@ -105,11 +49,11 @@
   "neutral": false,
   "home_team": "NY",
   "away_team": "BKN",
-  "total_line": null,
-  "spread_home": null,
-  "ml_home": null,
-  "ml_away": null,
-  "odds_provider": null
+  "total_line": 213.5,
+  "spread_home": -11.5,
+  "ml_home": -522.0,
+  "ml_away": 396.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910199",
@@ -119,11 +63,11 @@
   "neutral": false,
   "home_team": "ORL",
   "away_team": "MIL",
-  "total_line": null,
-  "spread_home": null,
-  "ml_home": null,
-  "ml_away": null,
-  "odds_provider": null
+  "total_line": 220.5,
+  "spread_home": -7.5,
+  "ml_home": -298.0,
+  "ml_away": 242.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910200",
@@ -133,11 +77,11 @@
   "neutral": false,
   "home_team": "SAC",
   "away_team": "UTAH",
-  "total_line": null,
-  "spread_home": null,
-  "ml_home": null,
-  "ml_away": null,
-  "odds_provider": null
+  "total_line": 234.5,
+  "spread_home": 2.5,
+  "ml_home": 114.0,
+  "ml_away": -134.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910201",
@@ -147,11 +91,11 @@
   "neutral": false,
   "home_team": "DET",
   "away_team": "POR",
-  "total_line": null,
-  "spread_home": null,
-  "ml_home": null,
-  "ml_away": null,
-  "odds_provider": null
+  "total_line": 217.5,
+  "spread_home": -3.5,
+  "ml_home": -151.0,
+  "ml_away": 127.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910202",
@@ -161,11 +105,11 @@
   "neutral": false,
   "home_team": "SA",
   "away_team": "ATL",
-  "total_line": null,
-  "spread_home": null,
-  "ml_home": null,
-  "ml_away": null,
-  "odds_provider": null
+  "total_line": 220.5,
+  "spread_home": -5.5,
+  "ml_home": -227.0,
+  "ml_away": 188.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910203",
@@ -175,11 +119,11 @@
   "neutral": false,
   "home_team": "DEN",
   "away_team": "IND",
-  "total_line": null,
-  "spread_home": null,
-  "ml_home": null,
-  "ml_away": null,
-  "odds_provider": null
+  "total_line": 232.5,
+  "spread_home": -9.5,
+  "ml_home": -405.0,
+  "ml_away": 319.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910204",
@@ -189,11 +133,11 @@
   "neutral": false,
   "home_team": "GS",
   "away_team": "MIN",
-  "total_line": null,
-  "spread_home": null,
-  "ml_home": null,
-  "ml_away": null,
-  "odds_provider": null
+  "total_line": 225.5,
+  "spread_home": 1.5,
+  "ml_home": 104.0,
+  "ml_away": -123.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910205",
@@ -203,11 +147,11 @@
   "neutral": false,
   "home_team": "LAC",
   "away_team": "PHI",
-  "total_line": null,
-  "spread_home": null,
-  "ml_home": null,
-  "ml_away": null,
-  "odds_provider": null
+  "total_line": 220.5,
+  "spread_home": 8.5,
+  "ml_home": 279.0,
+  "ml_away": -348.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910206",
@@ -217,11 +161,11 @@
   "neutral": false,
   "home_team": "LAL",
   "away_team": "MEM",
-  "total_line": null,
-  "spread_home": null,
-  "ml_home": null,
-  "ml_away": null,
-  "odds_provider": null
+  "total_line": 221.5,
+  "spread_home": -2.5,
+  "ml_home": -131.0,
+  "ml_away": 111.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910207",
@@ -398,6 +342,90 @@
   "game_type": 2,
   "neutral": false,
   "home_team": "LAL",
+  "away_team": "HOU",
+  "total_line": null,
+  "spread_home": null,
+  "ml_home": null,
+  "ml_away": null,
+  "odds_provider": null
+ },
+ {
+  "game_id": "401910220",
+  "game_date": "2026-12-30",
+  "start_utc": "2026-12-31T00:00Z",
+  "game_type": 2,
+  "neutral": false,
+  "home_team": "DET",
+  "away_team": "NO",
+  "total_line": null,
+  "spread_home": null,
+  "ml_home": null,
+  "ml_away": null,
+  "odds_provider": null
+ },
+ {
+  "game_id": "401910221",
+  "game_date": "2026-12-30",
+  "start_utc": "2026-12-31T00:30Z",
+  "game_type": 2,
+  "neutral": false,
+  "home_team": "TOR",
+  "away_team": "WSH",
+  "total_line": null,
+  "spread_home": null,
+  "ml_home": null,
+  "ml_away": null,
+  "odds_provider": null
+ },
+ {
+  "game_id": "401910222",
+  "game_date": "2026-12-30",
+  "start_utc": "2026-12-31T01:00Z",
+  "game_type": 2,
+  "neutral": false,
+  "home_team": "CHI",
+  "away_team": "BOS",
+  "total_line": null,
+  "spread_home": null,
+  "ml_home": null,
+  "ml_away": null,
+  "odds_provider": null
+ },
+ {
+  "game_id": "401910223",
+  "game_date": "2026-12-30",
+  "start_utc": "2026-12-31T02:00Z",
+  "game_type": 2,
+  "neutral": false,
+  "home_team": "PHX",
+  "away_team": "PHI",
+  "total_line": null,
+  "spread_home": null,
+  "ml_home": null,
+  "ml_away": null,
+  "odds_provider": null
+ },
+ {
+  "game_id": "401910224",
+  "game_date": "2026-12-30",
+  "start_utc": "2026-12-31T02:00Z",
+  "game_type": 2,
+  "neutral": false,
+  "home_team": "UTAH",
+  "away_team": "NY",
+  "total_line": null,
+  "spread_home": null,
+  "ml_home": null,
+  "ml_away": null,
+  "odds_provider": null
+ },
+ {
+  "game_id": "401910225",
+  "game_date": "2026-12-30",
+  "start_utc": "2026-12-31T03:00Z",
+  "game_type": 2,
+  "neutral": false,
+  "home_team": "GS",
   "away_team": "HOU",
   "total_line": null,
   "spread_home": null,

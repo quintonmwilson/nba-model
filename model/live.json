@@ -229,9 +229,34 @@
    "h1_line": "IND 61 \u2013 49 UTAH",
    "markets": [],
    "picks": []
+  },
+  "401910190": {
+   "game_id": "401910190",
+   "date": "2026-12-26",
+   "start_utc": "2026-12-26T23:00Z",
+   "home": "BKN",
+   "away": "NO",
+   "priced_at": "2026-12-26T19:08:59-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 57.0,
+   "h1_away": 55.0,
+   "pre_2h": 112.78197591471901,
+   "pre_2hm": 3.078085169778028,
+   "mu_2h": 111.54157502313892,
+   "sd_2h": 13.630148366763283,
+   "mu_2hm": 3.1636618736184627,
+   "sd_2hm": 11.00540067196224,
+   "p_home_win": 0.6830403132654388,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "NO 55 \u2013 57 BKN",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-25",
  "halftime_fitted": true,
- "updated_at": "2026-12-26T18:08:51-05:00"
+ "updated_at": "2026-12-26T19:08:59-05:00"
 }

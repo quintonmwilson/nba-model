@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-27T07:01:03-05:00",
- "official_report": "2026-12-27T07:00:00-05:00",
+ "fetched_at": "2026-12-27T12:00:58-05:00",
+ "official_report": "2026-12-27T12:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -100,6 +100,18 @@
   },
   {
    "team": "CHA",
+   "player_id": "4395651",
+   "name": "Coby White",
+   "espn_status": "Out",
+   "detail": "Left Groin Groin",
+   "return_date": "2026-12-29",
+   "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Groin Groin"
+  },
+  {
+   "team": "CHA",
    "player_id": "4433249",
    "name": "Moussa Diabate",
    "espn_status": "Day-To-Day",
@@ -121,18 +133,6 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Knee"
-  },
-  {
-   "team": "CHA",
-   "player_id": "4395651",
-   "name": "Coby White",
-   "espn_status": "Day-To-Day",
-   "detail": "Left Groin Groin",
-   "return_date": "2026-12-29",
-   "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Left Groin Groin"
   },
   {
    "team": "CHA",
@@ -256,6 +256,18 @@
   },
   {
    "team": "DEN",
+   "player_id": "4592427",
+   "name": "Spencer Jones",
+   "espn_status": "Out",
+   "detail": "Left Arm Thumb",
+   "return_date": "2026-12-28",
+   "comment": "Jones (thumb) has been ruled out for Sunday's game against Indiana.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Arm Thumb"
+  },
+  {
+   "team": "DEN",
    "player_id": "4698719",
    "name": "Trevon Brazile",
    "espn_status": "Out",
@@ -277,18 +289,6 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Other Illness"
-  },
-  {
-   "team": "DEN",
-   "player_id": "4592427",
-   "name": "Spencer Jones",
-   "espn_status": "Out",
-   "detail": "Left Arm Thumb",
-   "return_date": "2026-12-27",
-   "comment": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Arm Thumb"
   },
   {
    "team": "DEN",
@@ -640,18 +640,6 @@
   },
   {
    "team": "MIL",
-   "player_id": "5105623",
-   "name": "Kel'el Ware",
-   "espn_status": "Day-To-Day",
-   "detail": "Left Leg Hamstring",
-   "return_date": "2026-12-27",
-   "comment": "Ware (hamstring) is listed as questionable for Sunday's game against the Magic.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Left Leg Hamstring"
-  },
-  {
-   "team": "MIL",
    "player_id": "4432848",
    "name": "Jaime Jaquez Jr.",
    "espn_status": "Out",
@@ -919,12 +907,12 @@
    "player_id": "4397140",
    "name": "Kevin Porter Jr.",
    "espn_status": "Day-To-Day",
-   "detail": "Right Torso Hip",
+   "detail": "Left Torso Hip",
    "return_date": "2026-12-27",
    "comment": "Porter (hip) won't return to Saturday's game against Toronto.",
    "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Right Torso Hip"
+   "reason": "Left Torso Hip"
   },
   {
    "team": "ORL",
@@ -1242,11 +1230,11 @@
    "team": "UTAH",
    "player_id": "3102530",
    "name": "Jusuf Nurkic",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Right Leg Foot",
    "return_date": "2026-12-27",
    "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Foot"
   },

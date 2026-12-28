@@ -419,9 +419,34 @@
    "h1_line": "ATL 41 \u2013 65 SA",
    "markets": [],
    "picks": []
+  },
+  "401910201": {
+   "game_id": "401910201",
+   "date": "2026-12-27",
+   "start_utc": "2026-12-28T00:00Z",
+   "home": "DET",
+   "away": "POR",
+   "priced_at": "2026-12-27T20:15:08-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 65.0,
+   "h1_away": 40.0,
+   "pre_2h": 107.7040393747391,
+   "pre_2hm": 1.591360209671798,
+   "mu_2h": 106.79691689785814,
+   "sd_2h": 13.569764818931112,
+   "mu_2hm": -0.9062166356095154,
+   "sd_2hm": 11.002179528561559,
+   "p_home_win": 0.9859249744712303,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "POR 40 \u2013 65 DET",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-26",
  "halftime_fitted": true,
- "updated_at": "2026-12-27T20:03:04-05:00"
+ "updated_at": "2026-12-27T20:15:08-05:00"
 }

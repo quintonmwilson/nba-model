@@ -394,9 +394,34 @@
    "h1_line": "BKN 60 \u2013 56 NY",
    "markets": [],
    "picks": []
+  },
+  "401910202": {
+   "game_id": "401910202",
+   "date": "2026-12-27",
+   "start_utc": "2026-12-28T00:00Z",
+   "home": "SA",
+   "away": "ATL",
+   "priced_at": "2026-12-27T20:03:04-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 65.0,
+   "h1_away": 41.0,
+   "pre_2h": 104.59672130747083,
+   "pre_2hm": 3.612278442277727,
+   "mu_2h": 103.4888133822393,
+   "sd_2h": 13.569764818931112,
+   "mu_2hm": 1.3394099641716877,
+   "sd_2hm": 11.002179528561559,
+   "p_home_win": 0.9895084821213573,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "ATL 41 \u2013 65 SA",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-26",
  "halftime_fitted": true,
- "updated_at": "2026-12-27T19:16:27-05:00"
+ "updated_at": "2026-12-27T20:03:04-05:00"
 }

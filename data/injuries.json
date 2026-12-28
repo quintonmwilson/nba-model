@@ -1,18 +1,42 @@
 {
- "fetched_at": "2026-12-28T07:00:54-05:00",
- "official_report": "2026-12-28T07:00:00-05:00",
+ "fetched_at": "2026-12-28T12:00:56-05:00",
+ "official_report": "2026-12-28T12:00:00-05:00",
  "players": [
+  {
+   "team": "ATL",
+   "player_id": "2490149",
+   "name": "CJ McCollum",
+   "espn_status": "Out",
+   "detail": "Left Leg Calf",
+   "return_date": "2026-12-29",
+   "comment": "Atlanta recalled McCollum (calf) from the G League's College Park Skyhawks on Sunday.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Calf"
+  },
   {
    "team": "ATL",
    "player_id": "4280151",
    "name": "Corey Kispert",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Other Personal",
    "return_date": "2026-12-29",
    "comment": "Kispert (personal) has been ruled out for Sunday's game against the Spurs.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Other Personal"
+  },
+  {
+   "team": "ATL",
+   "player_id": "4712863",
+   "name": "Mouhamed Gueye",
+   "espn_status": "Out",
+   "detail": "Left Leg Foot",
+   "return_date": "2027-01-07",
+   "comment": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Sunday.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Foot"
   },
   {
    "team": "ATL",
@@ -25,30 +49,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Achilles"
-  },
-  {
-   "team": "ATL",
-   "player_id": "4712863",
-   "name": "Mouhamed Gueye",
-   "espn_status": "Out",
-   "detail": "Left Leg Foot",
-   "return_date": "2027-01-07",
-   "comment": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Foot"
-  },
-  {
-   "team": "ATL",
-   "player_id": "2490149",
-   "name": "CJ McCollum",
-   "espn_status": "Out",
-   "detail": "Left Leg Calf",
-   "return_date": "2026-12-29",
-   "comment": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Calf"
   },
   {
    "team": "ATL",
@@ -100,13 +100,25 @@
   },
   {
    "team": "CHA",
+   "player_id": "4395651",
+   "name": "Coby White",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Groin Groin",
+   "return_date": "2026-12-29",
+   "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Groin Groin"
+  },
+  {
+   "team": "CHA",
    "player_id": "4396971",
    "name": "Naz Reid",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Right Leg Knee",
    "return_date": "2026-12-29",
    "comment": "Reid (knee) has been ruled out for Sunday's game against the Heat.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Knee"
   },
@@ -121,18 +133,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Head Concussion"
-  },
-  {
-   "team": "CHA",
-   "player_id": "4395651",
-   "name": "Coby White",
-   "espn_status": "Out",
-   "detail": "Left Groin Groin",
-   "return_date": "2026-12-29",
-   "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Groin Groin"
   },
   {
    "team": "CHA",
@@ -201,7 +201,7 @@
    "espn_status": "Out",
    "detail": "Right Leg Foot",
    "return_date": "2026-12-29",
-   "comment": "Lively (foot) was assigned to the G League's Texas Legends on Sunday.",
+   "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Sunday.",
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Foot"
@@ -258,11 +258,11 @@
    "team": "DEN",
    "player_id": "4066648",
    "name": "Rui Hachimura",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Other Illness",
    "return_date": "2026-12-28",
    "comment": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Other Illness"
   },
@@ -306,13 +306,25 @@
    "team": "DET",
    "player_id": "4397882",
    "name": "Tolu Smith",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Left Leg Knee",
    "return_date": "2026-12-30",
    "comment": "Smith (knee) has been ruled out for Sunday's game against Portland.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Leg Knee"
+  },
+  {
+   "team": "DET",
+   "player_id": "3908845",
+   "name": "John Collins",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Leg Ankle",
+   "return_date": "2026-12-30",
+   "comment": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Leg Ankle"
   },
   {
    "team": "DET",
@@ -325,18 +337,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Knee"
-  },
-  {
-   "team": "DET",
-   "player_id": "3908845",
-   "name": "John Collins",
-   "espn_status": "Out",
-   "detail": "Left Leg Ankle",
-   "return_date": "2026-12-30",
-   "comment": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Ankle"
   },
   {
    "team": "DET",
@@ -440,7 +440,7 @@
    "name": "Kristaps Porzingis",
    "espn_status": "Out",
    "detail": "Other Illness",
-   "return_date": "2027-01-02",
+   "return_date": "2027-01-06",
    "comment": "Porzingis announced on his social media that he's stepping away from basketball.",
    "status": "Out",
    "official_status": null,
@@ -448,39 +448,39 @@
   },
   {
    "team": "IND",
-   "player_id": "5157066",
-   "name": "Johnny Furphy",
-   "espn_status": "Out",
-   "detail": "Right Leg Knee",
+   "player_id": "3149673",
+   "name": "Pascal Siakam",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Personal",
    "return_date": "2026-12-29",
-   "comment": "Furphy (knee) is out for Sunday's game against the Nuggets, Jeremiah Johnson of FanDuel Sports Network Indiana reports.",
-   "status": "Out",
+   "comment": "Siakam (personal) has been ruled out for Sunday's game at Denver.",
+   "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Right Leg Knee"
+   "reason": "Other Personal"
   },
   {
    "team": "IND",
    "player_id": "4396909",
    "name": "Aaron Nesmith",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Right Leg Ankle",
    "return_date": "2026-12-29",
    "comment": "Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Ankle"
   },
   {
    "team": "IND",
-   "player_id": "3149673",
-   "name": "Pascal Siakam",
-   "espn_status": "Out",
-   "detail": "Other Personal",
+   "player_id": "5157066",
+   "name": "Johnny Furphy",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Knee",
    "return_date": "2026-12-29",
-   "comment": "Siakam (personal) has been ruled out for Sunday's game at Denver.",
-   "status": "Out",
+   "comment": "Furphy (knee) is out for Sunday's game against the Nuggets, Jeremiah Johnson of FanDuel Sports Network Indiana reports.",
+   "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Other Personal"
+   "reason": "Right Leg Knee"
   },
   {
    "team": "IND",
@@ -522,13 +522,37 @@
    "team": "LAC",
    "player_id": "5075626",
    "name": "Baba Miller",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Right Leg Foot",
    "return_date": "2026-12-29",
    "comment": "Miller (foot) has been ruled out for Sunday's game against the 76ers, Tomer Azarly of ClutchPoints.com reports.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Foot"
+  },
+  {
+   "team": "LAC",
+   "player_id": "3913176",
+   "name": "Brandon Ingram",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Heel",
+   "return_date": "2026-12-29",
+   "comment": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Heel"
+  },
+  {
+   "team": "LAC",
+   "player_id": "4396907",
+   "name": "Darius Garland",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Leg Ankle",
+   "return_date": "2026-12-29",
+   "comment": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Leg Ankle"
   },
   {
    "team": "LAC",
@@ -541,30 +565,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Other Illness"
-  },
-  {
-   "team": "LAC",
-   "player_id": "3913176",
-   "name": "Brandon Ingram",
-   "espn_status": "Out",
-   "detail": "Right Leg Heel",
-   "return_date": "2026-12-29",
-   "comment": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Heel"
-  },
-  {
-   "team": "LAC",
-   "player_id": "4396907",
-   "name": "Darius Garland",
-   "espn_status": "Out",
-   "detail": "Left Leg Ankle",
-   "return_date": "2026-12-29",
-   "comment": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Ankle"
   },
   {
    "team": "LAC",
@@ -594,11 +594,11 @@
    "team": "LAL",
    "player_id": "5113969",
    "name": "Cameron Carr",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Right Torso Hip",
    "return_date": "2026-12-29",
    "comment": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Torso Hip"
   },
@@ -606,11 +606,11 @@
    "team": "LAL",
    "player_id": "3945274",
    "name": "Luka Doncic",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Right Leg Quadriceps",
    "return_date": "2026-12-29",
    "comment": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Quadriceps"
   },
@@ -618,11 +618,11 @@
    "team": "MEM",
    "player_id": "4594326",
    "name": "Kris Murray",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Torso Back",
    "return_date": "2026-12-29",
    "comment": "Murray (back) is out for Sunday's game against the Lakers.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Torso Back"
   },
@@ -700,6 +700,18 @@
   },
   {
    "team": "MIL",
+   "player_id": "4997526",
+   "name": "Ousmane Dieng",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Arm Finger",
+   "return_date": "2026-12-29",
+   "comment": "Dieng (finger) won't play in Sunday's game against the Magic.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Arm Finger"
+  },
+  {
+   "team": "MIL",
    "player_id": "3134907",
    "name": "Kyle Kuzma",
    "espn_status": "Out",
@@ -709,18 +721,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Not Specified Torso Abdomen"
-  },
-  {
-   "team": "MIL",
-   "player_id": "4997526",
-   "name": "Ousmane Dieng",
-   "espn_status": "Out",
-   "detail": "Left Arm Finger",
-   "return_date": "2026-12-29",
-   "comment": "Dieng (finger) won't play in Sunday's game against the Magic.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Arm Finger"
   },
   {
    "team": "MIL",
@@ -748,6 +748,42 @@
   },
   {
    "team": "MIN",
+   "player_id": "3934673",
+   "name": "Donte DiVincenzo",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Achilles",
+   "return_date": "2026-12-28",
+   "comment": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Achilles"
+  },
+  {
+   "team": "MIN",
+   "player_id": "4592492",
+   "name": "Bones Hyland",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Ankle",
+   "return_date": "2026-12-28",
+   "comment": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Ankle"
+  },
+  {
+   "team": "MIN",
+   "player_id": "4432247",
+   "name": "Jaylen Clark",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Hamstring",
+   "return_date": "2026-12-28",
+   "comment": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Hamstring"
+  },
+  {
+   "team": "MIN",
    "player_id": "4433247",
    "name": "Jonathan Kuminga",
    "espn_status": "Day-To-Day",
@@ -772,42 +808,6 @@
   },
   {
    "team": "MIN",
-   "player_id": "4592492",
-   "name": "Bones Hyland",
-   "espn_status": "Out",
-   "detail": "Right Leg Ankle",
-   "return_date": "2026-12-28",
-   "comment": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Ankle"
-  },
-  {
-   "team": "MIN",
-   "player_id": "3934673",
-   "name": "Donte DiVincenzo",
-   "espn_status": "Out",
-   "detail": "Right Leg Achilles",
-   "return_date": "2026-12-28",
-   "comment": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Achilles"
-  },
-  {
-   "team": "MIN",
-   "player_id": "4432247",
-   "name": "Jaylen Clark",
-   "espn_status": "Out",
-   "detail": "Right Leg Hamstring",
-   "return_date": "2026-12-28",
-   "comment": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Hamstring"
-  },
-  {
-   "team": "MIN",
    "player_id": "5279133",
    "name": "Joan Beringer",
    "espn_status": "Out",
@@ -829,6 +829,18 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Knee"
+  },
+  {
+   "team": "NY",
+   "player_id": "4838721",
+   "name": "Tyler Nickel",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Leg Hamstring",
+   "return_date": "2026-12-29",
+   "comment": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Leg Hamstring"
   },
   {
    "team": "NY",
@@ -1050,11 +1062,11 @@
    "team": "PHI",
    "player_id": "1966",
    "name": "LeBron James",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Torso Back",
    "return_date": "2026-12-29",
    "comment": "James (back) has been ruled out for Sunday's game against the Clippers.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Torso Back"
   },
@@ -1108,6 +1120,18 @@
   },
   {
    "team": "POR",
+   "player_id": "4066211",
+   "name": "Robert Williams III",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Rest",
+   "return_date": "2026-12-29",
+   "comment": "Williams (rest) has been ruled out for Sunday's game against Detroit.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Other Rest"
+  },
+  {
+   "team": "POR",
    "player_id": "5105565",
    "name": "Donovan Clingan",
    "espn_status": "Day-To-Day",
@@ -1117,18 +1141,6 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Ankle"
-  },
-  {
-   "team": "POR",
-   "player_id": "4066211",
-   "name": "Robert Williams III",
-   "espn_status": "Out",
-   "detail": "Other Rest",
-   "return_date": "2026-12-29",
-   "comment": "Williams (rest) has been ruled out for Sunday's game against Detroit.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Other Rest"
   },
   {
    "team": "POR",
@@ -1170,11 +1182,11 @@
    "team": "SAC",
    "player_id": "4395650",
    "name": "Leaky Black",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Left Leg Ankle",
    "return_date": "2026-12-29",
    "comment": "Black (ankle) won't play in Sunday's game against the Jazz.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Leg Ankle"
   },
@@ -1204,27 +1216,27 @@
   },
   {
    "team": "SA",
-   "player_id": "3134916",
-   "name": "Jordan McLaughlin",
-   "espn_status": "Out",
-   "detail": "Other Illness",
-   "return_date": "2026-12-29",
-   "comment": "McLaughlin (illness) has been ruled out for Sunday's game against Atlanta.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Other Illness"
-  },
-  {
-   "team": "SA",
    "player_id": "5104157",
    "name": "Victor Wembanyama",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Left Leg Ankle",
    "return_date": "2026-12-29",
    "comment": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Leg Ankle"
+  },
+  {
+   "team": "SA",
+   "player_id": "3134916",
+   "name": "Jordan McLaughlin",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Illness",
+   "return_date": "2026-12-29",
+   "comment": "McLaughlin (illness) has been ruled out for Sunday's game against Atlanta.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Other Illness"
   },
   {
    "team": "SA",
@@ -1324,6 +1336,18 @@
   },
   {
    "team": "UTAH",
+   "player_id": "3102530",
+   "name": "Jusuf Nurkic",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Foot",
+   "return_date": "2026-12-30",
+   "comment": "Nurkic (foot) has been ruled out for Sunday's game against the Kings.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Foot"
+  },
+  {
+   "team": "UTAH",
    "player_id": "4065663",
    "name": "Josh Okogie",
    "espn_status": "Day-To-Day",
@@ -1333,18 +1357,6 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Torso Back"
-  },
-  {
-   "team": "UTAH",
-   "player_id": "3102530",
-   "name": "Jusuf Nurkic",
-   "espn_status": "Out",
-   "detail": "Right Leg Foot",
-   "return_date": "2026-12-30",
-   "comment": "Nurkic (foot) has been ruled out for Sunday's game against the Kings.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Foot"
   },
   {
    "team": "UTAH",
@@ -1372,6 +1384,18 @@
   },
   {
    "team": "WSH",
+   "player_id": "5174563",
+   "name": "Kyshawn George",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Groin Groin",
+   "return_date": "2026-12-30",
+   "comment": "George (groin) has been ruled out for Sunday's game at Cleveland.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Groin Groin"
+  },
+  {
+   "team": "WSH",
    "player_id": "5144126",
    "name": "Will Riley",
    "espn_status": "Day-To-Day",
@@ -1393,18 +1417,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Torso Hip"
-  },
-  {
-   "team": "WSH",
-   "player_id": "5174563",
-   "name": "Kyshawn George",
-   "espn_status": "Out",
-   "detail": "Right Groin Groin",
-   "return_date": "2026-12-30",
-   "comment": "George (groin) has been ruled out for Sunday's game at Cleveland.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Groin Groin"
   },
   {
    "team": "WSH",

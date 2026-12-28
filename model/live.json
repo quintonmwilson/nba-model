@@ -263,10 +263,40 @@
    "book": null,
    "h1_line": "OKC 56 \u2013 60 HOU",
    "markets": [],
+   "picks": [],
+   "final": {
+    "home": 102.0,
+    "away": 119.0
+   },
+   "act_2h": 105.0
+  },
+  "401910200": {
+   "game_id": "401910200",
+   "date": "2026-12-27",
+   "start_utc": "2026-12-27T23:00Z",
+   "home": "SAC",
+   "away": "UTAH",
+   "priced_at": "2026-12-27T19:07:16-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 60.0,
+   "h1_away": 75.0,
+   "pre_2h": 114.230512695908,
+   "pre_2hm": -0.10119186516971013,
+   "mu_2h": 114.37302804081644,
+   "sd_2h": 13.569764818931112,
+   "mu_2hm": 1.2181721233612806,
+   "sd_2hm": 11.002179528561559,
+   "p_home_win": 0.1067685854252825,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "UTAH 75 \u2013 60 SAC",
+   "markets": [],
    "picks": []
   }
  },
  "model_through": "2026-12-26",
  "halftime_fitted": true,
- "updated_at": "2026-12-27T16:41:30-05:00"
+ "updated_at": "2026-12-27T19:07:16-05:00"
 }

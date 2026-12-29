@@ -384,9 +384,34 @@
    "h1_line": "NO 52 \u2013 55 TOR",
    "markets": [],
    "picks": []
+  },
+  "401910208": {
+   "game_id": "401910208",
+   "date": "2026-12-28",
+   "start_utc": "2026-12-29T01:00Z",
+   "home": "BOS",
+   "away": "CLE",
+   "priced_at": "2026-12-28T21:16:03-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 60.0,
+   "h1_away": 56.0,
+   "pre_2h": 114.18116528334241,
+   "pre_2hm": 6.58371806497567,
+   "mu_2h": 113.32838962917009,
+   "sd_2h": 13.566860850262017,
+   "mu_2hm": 7.848626421680371,
+   "sd_2hm": 11.019073960749061,
+   "p_home_win": 0.8603044850708091,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "CLE 56 \u2013 60 BOS",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-27",
  "halftime_fitted": true,
- "updated_at": "2026-12-28T20:39:58-05:00"
+ "updated_at": "2026-12-28T21:16:03-05:00"
 }

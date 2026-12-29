@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-29T07:00:59-05:00",
- "official_report": "2026-12-29T07:00:00-05:00",
+ "fetched_at": "2026-12-29T12:00:59-05:00",
+ "official_report": "2026-12-29T12:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -148,12 +148,24 @@
   },
   {
    "team": "CHI",
+   "player_id": "4066650",
+   "name": "Zach Collins",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Illness",
+   "return_date": "2026-12-29",
+   "comment": "Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Other Illness"
+  },
+  {
+   "team": "CHI",
    "player_id": "4278067",
    "name": "Nic Claxton",
    "espn_status": "Day-To-Day",
    "detail": "Leg Foot",
    "return_date": "2026-12-29",
-   "comment": "Claxton (left midfoot sprain) is questionable for Tuesday's game against the Hawks.",
+   "comment": "Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Leg Foot"
@@ -261,7 +273,7 @@
    "espn_status": "Day-To-Day",
    "detail": "Right Groin Groin",
    "return_date": "2026-12-31",
-   "comment": "Jones is questionable to return to Monday's game against the Timberwolves due to a right adductor strain, Brendan Vogt of TheDNVR.com reports.",
+   "comment": "Jones (groin) exited Monday's 113-101 loss to Minnesota and did not return, finishing with three points (1-1 FG, 1-2 FT) and three rebounds in six minutes.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Groin Groin"
@@ -364,39 +376,51 @@
   },
   {
    "team": "GS",
-   "player_id": "4897262",
-   "name": "Will Richard",
-   "espn_status": "Out",
-   "detail": "Torso Back",
+   "player_id": "6589",
+   "name": "Draymond Green",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Rest",
    "return_date": "2026-12-30",
-   "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
-   "status": "Out",
+   "comment": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
+   "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Torso Back"
+   "reason": "Other Rest"
+  },
+  {
+   "team": "GS",
+   "player_id": "3213",
+   "name": "Al Horford",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Rest",
+   "return_date": "2026-12-30",
+   "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Other Rest"
   },
   {
    "team": "GS",
    "player_id": "3975",
    "name": "Stephen Curry",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Right Leg Knee",
    "return_date": "2026-12-30",
    "comment": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Knee"
   },
   {
    "team": "GS",
-   "player_id": "6589",
-   "name": "Draymond Green",
-   "espn_status": "Out",
-   "detail": "Other Rest",
+   "player_id": "4897262",
+   "name": "Will Richard",
+   "espn_status": "Day-To-Day",
+   "detail": "Torso Back",
    "return_date": "2026-12-30",
-   "comment": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
-   "status": "Out",
+   "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
+   "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Other Rest"
+   "reason": "Torso Back"
   },
   {
    "team": "GS",
@@ -409,18 +433,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Knee"
-  },
-  {
-   "team": "GS",
-   "player_id": "3213",
-   "name": "Al Horford",
-   "espn_status": "Out",
-   "detail": "Other Rest",
-   "return_date": "2026-12-30",
-   "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Other Rest"
   },
   {
    "team": "GS",
@@ -608,7 +620,7 @@
    "name": "Quinten Post",
    "espn_status": "Out",
    "detail": "Left Leg Ankle",
-   "return_date": "2027-01-03",
+   "return_date": "2027-01-05",
    "comment": "Post (ankle) has been ruled out for Tuesday's game against the Spurs.",
    "status": "Out",
    "official_status": null,
@@ -632,7 +644,7 @@
    "name": "Karim Lopez",
    "espn_status": "Out",
    "detail": "Right Leg Hamstring",
-   "return_date": "2027-01-02",
+   "return_date": "2027-01-05",
    "comment": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans.",
    "status": "Out",
    "official_status": null,
@@ -724,6 +736,18 @@
   },
   {
    "team": "MIN",
+   "player_id": "4432247",
+   "name": "Jaylen Clark",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Hamstring",
+   "return_date": "2026-12-31",
+   "comment": "Clark (hamstring) has been ruled out for Monday's game at Denver.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Hamstring"
+  },
+  {
+   "team": "MIN",
    "player_id": "4433247",
    "name": "Jonathan Kuminga",
    "espn_status": "Out",
@@ -745,18 +769,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Knee"
-  },
-  {
-   "team": "MIN",
-   "player_id": "4432247",
-   "name": "Jaylen Clark",
-   "espn_status": "Out",
-   "detail": "Right Leg Hamstring",
-   "return_date": "2026-12-31",
-   "comment": "Clark (hamstring) has been ruled out for Monday's game at Denver.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Hamstring"
   },
   {
    "team": "MIN",
@@ -1232,7 +1244,7 @@
    "name": "Trayce Jackson-Davis",
    "espn_status": "Out",
    "detail": "Left Leg Ankle",
-   "return_date": "2026-12-30",
+   "return_date": "2027-01-05",
    "comment": "Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports.",
    "status": "Out",
    "official_status": null,

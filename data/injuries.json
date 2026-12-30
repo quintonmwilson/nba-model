@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-30T07:00:57-05:00",
- "official_report": "2026-12-30T07:00:00-05:00",
+ "fetched_at": "2026-12-30T12:00:48-05:00",
+ "official_report": "2026-12-30T12:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -148,6 +148,18 @@
   },
   {
    "team": "DAL",
+   "player_id": "5041939",
+   "name": "Cooper Flagg",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Arm Arm",
+   "return_date": "2027-01-01",
+   "comment": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Arm Arm"
+  },
+  {
+   "team": "DAL",
    "player_id": "5106040",
    "name": "Tobi Lawal",
    "espn_status": "Out",
@@ -253,6 +265,18 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Arm Thumb"
+  },
+  {
+   "team": "DET",
+   "player_id": "5037878",
+   "name": "Ugonna Onyenso",
+   "espn_status": "Day-To-Day",
+   "detail": "Leg Knee",
+   "return_date": "2026-12-31",
+   "comment": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Leg Knee"
   },
   {
    "team": "DET",
@@ -474,11 +498,11 @@
    "team": "MEM",
    "player_id": "4594326",
    "name": "Kris Murray",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Torso Back",
    "return_date": "2027-01-03",
    "comment": "Murray (back) has been ruled out for Tuesday's game against the Spurs.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Torso Back"
   },
@@ -716,7 +740,7 @@
    "name": "Tyler Nickel",
    "espn_status": "Day-To-Day",
    "detail": "Left Leg Hamstring",
-   "return_date": "2026-12-29",
+   "return_date": "2027-01-01",
    "comment": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
    "status": "Day-To-Day",
    "official_status": null,
@@ -808,6 +832,18 @@
   },
   {
    "team": "ORL",
+   "player_id": "5214637",
+   "name": "Noah Penda",
+   "espn_status": "Out",
+   "detail": "Right Leg Hamstring",
+   "return_date": "2027-01-12",
+   "comment": "Orlando recalled Penda (hamstring) from the G League's Osceola Magic on Tuesday.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Hamstring"
+  },
+  {
+   "team": "ORL",
    "player_id": "4065654",
    "name": "Jonathan Isaac",
    "espn_status": "Out",
@@ -853,18 +889,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Torso Pectoral"
-  },
-  {
-   "team": "ORL",
-   "player_id": "5214637",
-   "name": "Noah Penda",
-   "espn_status": "Out",
-   "detail": "Right Leg Hamstring",
-   "return_date": "2027-01-12",
-   "comment": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Hamstring"
   },
   {
    "team": "ORL",
@@ -937,6 +961,18 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Arm Shoulder"
+  },
+  {
+   "team": "POR",
+   "player_id": "4706557",
+   "name": "Chris Youngblood",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Ankle",
+   "return_date": "2026-12-31",
+   "comment": "Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Ankle"
   },
   {
    "team": "POR",
@@ -1016,7 +1052,7 @@
    "name": "Maliq Brown",
    "espn_status": "Day-To-Day",
    "detail": "Left Leg Lower Leg",
-   "return_date": "2026-12-29",
+   "return_date": "2026-12-31",
    "comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
    "status": "Day-To-Day",
    "official_status": null,
@@ -1153,6 +1189,18 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Groin Groin"
+  },
+  {
+   "team": "WSH",
+   "player_id": "5105841",
+   "name": "Felix Okpara",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Foot",
+   "return_date": "2026-12-30",
+   "comment": "Okpara (illness) is available for Friday's game against Toronto.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Leg Foot"
   },
   {
    "team": "WSH",

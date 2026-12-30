@@ -138,7 +138,12 @@
    "book": null,
    "h1_line": "LAC 67 \u2013 48 IND",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 120.0,
+    "away": 118.0
+   },
+   "act_2h": 123.0
   },
   "401910211": {
    "game_id": "401910211",
@@ -163,7 +168,12 @@
    "book": null,
    "h1_line": "CHI 50 \u2013 44 ATL",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 112.0,
+    "away": 111.0
+   },
+   "act_2h": 129.0
   },
   "401910212": {
    "game_id": "401910212",
@@ -188,7 +198,12 @@
    "book": null,
    "h1_line": "ORL 46 \u2013 50 CHA",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 102.0,
+    "away": 79.0
+   },
+   "act_2h": 85.0
   },
   "401910216": {
    "game_id": "401910216",
@@ -213,7 +228,12 @@
    "book": null,
    "h1_line": "MIL 47 \u2013 62 OKC",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 116.0,
+    "away": 104.0
+   },
+   "act_2h": 111.0
   },
   "401910215": {
    "game_id": "401910215",
@@ -238,7 +258,12 @@
    "book": null,
    "h1_line": "SA 65 \u2013 35 MEM",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 104.0,
+    "away": 123.0
+   },
+   "act_2h": 127.0
   },
   "401910214": {
    "game_id": "401910214",
@@ -263,10 +288,40 @@
    "book": null,
    "h1_line": "MIA 43 \u2013 69 DAL",
    "markets": [],
+   "picks": [],
+   "final": {
+    "home": 115.0,
+    "away": 99.0
+   },
+   "act_2h": 102.0
+  },
+  "401910217": {
+   "game_id": "401910217",
+   "date": "2026-12-29",
+   "start_utc": "2026-12-30T03:00Z",
+   "home": "POR",
+   "away": "BKN",
+   "priced_at": "2026-12-29T23:12:05-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 71.0,
+   "h1_away": 58.0,
+   "pre_2h": 106.8605800313831,
+   "pre_2hm": 6.13553982615921,
+   "mu_2h": 106.74181432216676,
+   "sd_2h": 13.573398587037346,
+   "mu_2hm": 4.72993554850622,
+   "sd_2hm": 11.001891687746133,
+   "p_home_win": 0.9471044273402079,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "BKN 58 \u2013 71 POR",
+   "markets": [],
    "picks": []
   }
  },
  "model_through": "2026-12-28",
  "halftime_fitted": true,
- "updated_at": "2026-12-29T21:17:39-05:00"
+ "updated_at": "2026-12-29T23:12:05-05:00"
 }

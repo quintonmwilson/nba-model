@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-29T18:15:39-05:00",
- "official_report": "2026-12-29T18:15:00-05:00",
+ "fetched_at": "2026-12-30T07:00:57-05:00",
+ "official_report": "2026-12-30T07:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -316,48 +316,12 @@
   },
   {
    "team": "GS",
-   "player_id": "6583",
-   "name": "Anthony Davis",
-   "espn_status": "Day-To-Day",
-   "detail": "Not Injury Related",
-   "return_date": "2026-12-30",
-   "comment": "The Wizards are trading Davis to the Warriors in exchange for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick, Shams Charania of ESPN reports.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Not Injury Related"
-  },
-  {
-   "team": "GS",
-   "player_id": "3213",
-   "name": "Al Horford",
-   "espn_status": "Day-To-Day",
-   "detail": "Other Rest",
-   "return_date": "2026-12-30",
-   "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Other Rest"
-  },
-  {
-   "team": "GS",
-   "player_id": "3975",
-   "name": "Stephen Curry",
-   "espn_status": "Day-To-Day",
-   "detail": "Right Leg Knee",
-   "return_date": "2026-12-30",
-   "comment": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Right Leg Knee"
-  },
-  {
-   "team": "GS",
    "player_id": "4897262",
    "name": "Will Richard",
    "espn_status": "Day-To-Day",
    "detail": "Torso Back",
    "return_date": "2026-12-30",
-   "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
+   "comment": "Richard (back) is listed as questionable for Wednesday's game against the Rockets.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Torso Back"
@@ -368,11 +332,35 @@
    "name": "De'Anthony Melton",
    "espn_status": "Out",
    "detail": "Left Leg Knee",
-   "return_date": "2026-12-30",
-   "comment": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",
+   "return_date": "2027-01-02",
+   "comment": "Melton (knee) has been ruled out for Wednesday's game against the Rockets.",
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Knee"
+  },
+  {
+   "team": "GS",
+   "player_id": "3975",
+   "name": "Stephen Curry",
+   "espn_status": "Out",
+   "detail": "Right Leg Knee",
+   "return_date": "2027-01-02",
+   "comment": "Curry (knee) has been ruled out for Wednesday's game against Houston.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Knee"
+  },
+  {
+   "team": "GS",
+   "player_id": "6583",
+   "name": "Anthony Davis",
+   "espn_status": "Out",
+   "detail": "Not Injury Related",
+   "return_date": "2027-01-02",
+   "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Not Injury Related"
   },
   {
    "team": "GS",
@@ -391,12 +379,12 @@
    "player_id": "4433192",
    "name": "Tari Eason",
    "espn_status": "Day-To-Day",
-   "detail": "Leg Thigh",
-   "return_date": "2026-12-29",
-   "comment": "Eason (thigh) is questionable for Tuesday's game against the Lakers.",
+   "detail": "Left Leg Thigh",
+   "return_date": "2026-12-30",
+   "comment": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",
    "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Leg Thigh"
+   "reason": "Left Leg Thigh"
   },
   {
    "team": "IND",
@@ -472,27 +460,27 @@
   },
   {
    "team": "LAL",
-   "player_id": "3945274",
-   "name": "Luka Doncic",
-   "espn_status": "Day-To-Day",
-   "detail": "Right Leg Quadriceps",
-   "return_date": "2026-12-29",
-   "comment": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Right Leg Quadriceps"
-  },
-  {
-   "team": "LAL",
    "player_id": "5113969",
    "name": "Cameron Carr",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Right Torso Hip",
    "return_date": "2026-12-31",
    "comment": "Carr (hip) is out for Tuesday's game against the Rockets.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Torso Hip"
+  },
+  {
+   "team": "MEM",
+   "player_id": "4594326",
+   "name": "Kris Murray",
+   "espn_status": "Out",
+   "detail": "Torso Back",
+   "return_date": "2027-01-03",
+   "comment": "Murray (back) has been ruled out for Tuesday's game against the Spurs.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Torso Back"
   },
   {
    "team": "MEM",
@@ -505,18 +493,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Ankle"
-  },
-  {
-   "team": "MEM",
-   "player_id": "4594326",
-   "name": "Kris Murray",
-   "espn_status": "Day-To-Day",
-   "detail": "Torso Back",
-   "return_date": "2026-12-29",
-   "comment": "Murray (back) is questionable for Tuesday's game versus the Spurs.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Torso Back"
   },
   {
    "team": "MEM",
@@ -582,13 +558,25 @@
    "team": "MIL",
    "player_id": "4591725",
    "name": "Ryan Rollins",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Torso Back",
    "return_date": "2026-12-31",
    "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Torso Back"
+  },
+  {
+   "team": "MIL",
+   "player_id": "3134907",
+   "name": "Kyle Kuzma",
+   "espn_status": "Day-To-Day",
+   "detail": "Not Specified Torso Abdomen",
+   "return_date": "2026-12-31",
+   "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Not Specified Torso Abdomen"
   },
   {
    "team": "MIL",
@@ -601,18 +589,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Ankle"
-  },
-  {
-   "team": "MIL",
-   "player_id": "3134907",
-   "name": "Kyle Kuzma",
-   "espn_status": "Out",
-   "detail": "Not Specified Torso Abdomen",
-   "return_date": "2026-12-31",
-   "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Not Specified Torso Abdomen"
   },
   {
    "team": "MIL",
@@ -906,37 +882,13 @@
    "team": "PHI",
    "player_id": "3917376",
    "name": "Jaylen Brown",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Leg Hamstring",
    "return_date": "2026-12-30",
    "comment": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Leg Hamstring"
-  },
-  {
-   "team": "PHI",
-   "player_id": "3059318",
-   "name": "Joel Embiid",
-   "espn_status": "Day-To-Day",
-   "detail": "Left Leg Ankle",
-   "return_date": "2026-12-29",
-   "comment": "Embiid (ankle) is listed as questionable for Tuesday's game against the Kings.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Left Leg Ankle"
-  },
-  {
-   "team": "PHI",
-   "player_id": "1966",
-   "name": "LeBron James",
-   "espn_status": "Day-To-Day",
-   "detail": "Torso Back",
-   "return_date": "2026-12-29",
-   "comment": "James (back) is listed as questionable for Tuesday's game against the Kings.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Torso Back"
   },
   {
    "team": "PHI",
@@ -988,18 +940,6 @@
   },
   {
    "team": "POR",
-   "player_id": "5105565",
-   "name": "Donovan Clingan",
-   "espn_status": "Day-To-Day",
-   "detail": "Right Leg Ankle",
-   "return_date": "2026-12-29",
-   "comment": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Right Leg Ankle"
-  },
-  {
-   "team": "POR",
    "player_id": "4578893",
    "name": "Vit Krejci",
    "espn_status": "Out",
@@ -1019,6 +959,18 @@
    "return_date": "2027-03-02",
    "comment": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
    "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Knee"
+  },
+  {
+   "team": "SAC",
+   "player_id": "3137259",
+   "name": "Gabe Vincent",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Leg Knee",
+   "return_date": "2026-12-31",
+   "comment": "Vincent (knee) won't return to Tuesday's game against the Sixers after injuring his right knee, Sean Cunningham of Fox 40 Sacramento reports.",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Leg Knee"
   },
@@ -1057,30 +1009,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Achilles"
-  },
-  {
-   "team": "SA",
-   "player_id": "3134916",
-   "name": "Jordan McLaughlin",
-   "espn_status": "Day-To-Day",
-   "detail": "Other Illness",
-   "return_date": "2026-12-29",
-   "comment": "McLaughlin (illness) is questionable for Tuesday's game against the Grizzlies.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Other Illness"
-  },
-  {
-   "team": "SA",
-   "player_id": "5104157",
-   "name": "Victor Wembanyama",
-   "espn_status": "Day-To-Day",
-   "detail": "Left Leg Ankle",
-   "return_date": "2026-12-29",
-   "comment": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Left Leg Ankle"
   },
   {
    "team": "SA",
@@ -1194,25 +1122,13 @@
    "team": "UTAH",
    "player_id": "3102530",
    "name": "Jusuf Nurkic",
-   "espn_status": "Day-To-Day",
+   "espn_status": "Out",
    "detail": "Right Leg Foot",
-   "return_date": "2026-12-30",
-   "comment": "Nurkic (foot) has been ruled out for Sunday's game against the Kings.",
-   "status": "Day-To-Day",
+   "return_date": "2027-01-01",
+   "comment": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks.",
+   "status": "Out",
    "official_status": null,
    "reason": "Right Leg Foot"
-  },
-  {
-   "team": "UTAH",
-   "player_id": "4065663",
-   "name": "Josh Okogie",
-   "espn_status": "Day-To-Day",
-   "detail": "Torso Back",
-   "return_date": "2026-12-30",
-   "comment": "Okogie will not return to Sunday's game against the Kings due to a back injury.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Torso Back"
   },
   {
    "team": "UTAH",
@@ -1753,11 +1669,6 @@
    {
     "player_id": "4432822",
     "name": "Isaac Okoro",
-    "position": "F"
-   },
-   {
-    "player_id": "4397689",
-    "name": "Drew Peterson",
     "position": "F"
    },
    {
@@ -3864,11 +3775,6 @@
     "position": "C"
    },
    {
-    "player_id": "4683736",
-    "name": "Kobe Bufkin",
-    "position": "G"
-   },
-   {
     "player_id": "4683766",
     "name": "Isaiah Collier",
     "position": "G"
@@ -3892,6 +3798,11 @@
     "player_id": "4397077",
     "name": "Jaxson Hayes",
     "position": "C"
+   },
+   {
+    "player_id": "4590360",
+    "name": "Chucky Hepburn",
+    "position": "G"
    },
    {
     "player_id": "4433618",

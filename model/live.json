@@ -139,9 +139,34 @@
    "h1_line": "LAC 67 \u2013 48 IND",
    "markets": [],
    "picks": []
+  },
+  "401910211": {
+   "game_id": "401910211",
+   "date": "2026-12-29",
+   "start_utc": "2026-12-30T00:00Z",
+   "home": "ATL",
+   "away": "CHI",
+   "priced_at": "2026-12-29T20:06:51-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 44.0,
+   "h1_away": 50.0,
+   "pre_2h": 112.12673482639478,
+   "pre_2hm": 2.4346260615516826,
+   "mu_2h": 109.3711191380697,
+   "sd_2h": 13.573398587037346,
+   "mu_2hm": 3.282578669512742,
+   "sd_2hm": 11.001891687746133,
+   "p_home_win": 0.4054559727848036,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "CHI 50 \u2013 44 ATL",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-28",
  "halftime_fitted": true,
- "updated_at": "2026-12-29T20:05:19-05:00"
+ "updated_at": "2026-12-29T20:06:51-05:00"
 }

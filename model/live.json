@@ -308,7 +308,12 @@
    "book": null,
    "h1_line": "WSH 58 \u2013 64 TOR",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 113.0,
+    "away": 100.0
+   },
+   "act_2h": 91.0
   },
   "401910222": {
    "game_id": "401910222",
@@ -359,9 +364,34 @@
    "h1_line": "PHI 58 \u2013 55 PHX",
    "markets": [],
    "picks": []
+  },
+  "401910224": {
+   "game_id": "401910224",
+   "date": "2026-12-30",
+   "start_utc": "2026-12-31T02:00Z",
+   "home": "UTAH",
+   "away": "NY",
+   "priced_at": "2026-12-30T22:16:23-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 57.0,
+   "h1_away": 67.0,
+   "pre_2h": 108.71514682602145,
+   "pre_2hm": 0.20789281197792064,
+   "mu_2h": 108.25343069211218,
+   "sd_2h": 13.550853807717191,
+   "mu_2hm": 0.4855125003582461,
+   "sd_2hm": 11.004206844393556,
+   "p_home_win": 0.19592641715795003,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "NY 67 \u2013 57 UTAH",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-29",
  "halftime_fitted": true,
- "updated_at": "2026-12-30T22:08:49-05:00"
+ "updated_at": "2026-12-30T22:16:23-05:00"
 }

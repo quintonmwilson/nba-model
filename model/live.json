@@ -254,9 +254,34 @@
    "h1_line": "HOU 59 \u2013 60 LAL",
    "markets": [],
    "picks": []
+  },
+  "401910220": {
+   "game_id": "401910220",
+   "date": "2026-12-30",
+   "start_utc": "2026-12-31T00:00Z",
+   "home": "DET",
+   "away": "NO",
+   "priced_at": "2026-12-30T20:15:54-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 54.0,
+   "h1_away": 57.0,
+   "pre_2h": 110.65400180812996,
+   "pre_2hm": 7.565510885877124,
+   "mu_2h": 109.28056383141359,
+   "sd_2h": 13.550853807717191,
+   "mu_2hm": 8.959112568452488,
+   "sd_2hm": 11.004206844393556,
+   "p_home_win": 0.7083196100151282,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "NO 57 \u2013 54 DET",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-29",
  "halftime_fitted": true,
- "updated_at": "2026-12-30T19:30:45-05:00"
+ "updated_at": "2026-12-30T20:15:54-05:00"
 }

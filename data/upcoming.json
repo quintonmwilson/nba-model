@@ -9,9 +9,9 @@
   "away_team": "SA",
   "total_line": 205.5,
   "spread_home": 8.5,
-  "ml_home": 287.0,
-  "ml_away": -359.0,
-  "odds_provider": "DraftKings"
+  "ml_home": 295.0,
+  "ml_away": -372.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910227",
@@ -21,11 +21,11 @@
   "neutral": false,
   "home_team": "ATL",
   "away_team": "MIL",
-  "total_line": 228.5,
+  "total_line": 229.5,
   "spread_home": -10.5,
-  "ml_home": -438.0,
-  "ml_away": 341.0,
-  "odds_provider": "DraftKings"
+  "ml_home": -464.0,
+  "ml_away": 359.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910228",
@@ -39,7 +39,7 @@
   "spread_home": -11.5,
   "ml_home": -539.0,
   "ml_away": 407.0,
-  "odds_provider": "DraftKings"
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910229",
@@ -51,9 +51,9 @@
   "away_team": "ORL",
   "total_line": 217.5,
   "spread_home": -2.5,
-  "ml_home": -142.0,
-  "ml_away": 119.0,
-  "odds_provider": "DraftKings"
+  "ml_home": -129.0,
+  "ml_away": 109.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910230",
@@ -67,7 +67,7 @@
   "spread_home": 2.5,
   "ml_home": 110.0,
   "ml_away": -130.0,
-  "odds_provider": "DraftKings"
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910231",
@@ -81,7 +81,7 @@
   "spread_home": 4.5,
   "ml_home": 164.0,
   "ml_away": -197.0,
-  "odds_provider": "DraftKings"
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910232",
@@ -92,10 +92,10 @@
   "home_team": "NO",
   "away_team": "LAL",
   "total_line": 226.5,
-  "spread_home": 12.5,
-  "ml_home": 479.0,
-  "ml_away": -660.0,
-  "odds_provider": "DraftKings"
+  "spread_home": 10.5,
+  "ml_home": 406.0,
+  "ml_away": -537.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910233",
@@ -105,11 +105,11 @@
   "neutral": false,
   "home_team": "OKC",
   "away_team": "MIA",
-  "total_line": 228.5,
+  "total_line": 226.5,
   "spread_home": -2.5,
   "ml_home": -134.0,
   "ml_away": 113.0,
-  "odds_provider": "DraftKings"
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910234",
@@ -121,9 +121,9 @@
   "away_team": "NY",
   "total_line": 213.5,
   "spread_home": 2.5,
-  "ml_home": 110.0,
-  "ml_away": -130.0,
-  "odds_provider": "DraftKings"
+  "ml_home": 114.0,
+  "ml_away": -135.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910235",

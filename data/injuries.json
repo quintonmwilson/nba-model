@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-31T07:00:50-05:00",
- "official_report": "2026-12-31T07:00:00-05:00",
+ "fetched_at": "2026-12-31T12:01:06-05:00",
+ "official_report": "2026-12-31T12:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -88,6 +88,18 @@
   },
   {
    "team": "CHA",
+   "player_id": "4066218",
+   "name": "Grant Williams",
+   "espn_status": "Out",
+   "detail": "Other Personal",
+   "return_date": "2027-01-02",
+   "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Other Personal"
+  },
+  {
+   "team": "CHA",
    "player_id": "5061575",
    "name": "Kon Knueppel",
    "espn_status": "Out",
@@ -109,6 +121,18 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Groin Groin"
+  },
+  {
+   "team": "CHI",
+   "player_id": "5105555",
+   "name": "Tobe Awaka",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Arm Shoulder",
+   "return_date": "2027-01-01",
+   "comment": "Awaka did not see the floor in Saturday's 115-106 loss to the Pistons.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Arm Shoulder"
   },
   {
    "team": "CHI",
@@ -148,27 +172,27 @@
   },
   {
    "team": "DAL",
-   "player_id": "4683688",
-   "name": "Dereck Lively II",
-   "espn_status": "Out",
-   "detail": "Right Leg Foot",
-   "return_date": "2027-01-01",
-   "comment": "Lively (foot) was assigned to the G League's Texas Legends on Wednesday.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Foot"
-  },
-  {
-   "team": "DAL",
    "player_id": "5041939",
    "name": "Cooper Flagg",
    "espn_status": "Day-To-Day",
    "detail": "Right Arm Arm",
    "return_date": "2027-01-01",
-   "comment": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami.",
+   "comment": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Arm Arm"
+  },
+  {
+   "team": "DAL",
+   "player_id": "4683688",
+   "name": "Dereck Lively II",
+   "espn_status": "Out",
+   "detail": "Right Leg Foot",
+   "return_date": "2027-01-01",
+   "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Foot"
   },
   {
    "team": "DAL",
@@ -433,6 +457,18 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Leg Hamstring"
+  },
+  {
+   "team": "IND",
+   "player_id": "2530530",
+   "name": "T.J. McConnell",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Leg Hamstring",
+   "return_date": "2026-12-31",
+   "comment": "McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Leg Hamstring"
   },
   {
    "team": "IND",
@@ -1213,6 +1249,30 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Knee"
+  },
+  {
+   "team": "UTAH",
+   "player_id": "4590360",
+   "name": "Chucky Hepburn",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Undisclosed",
+   "return_date": "2027-01-02",
+   "comment": "The Raptors waived Hepburn (hamstring) on Monday, per Ryan Wolstat of the Toronto Sun.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Other Undisclosed"
+  },
+  {
+   "team": "UTAH",
+   "player_id": "4433618",
+   "name": "Harrison Ingram",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Undisclosed",
+   "return_date": "2027-01-02",
+   "comment": "Ingram was converted to a two-way contract by the Jazz on Saturday, Keith Smith of Spotrac.com reports.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Other Undisclosed"
   },
   {
    "team": "UTAH",

@@ -1,7 +1,19 @@
 {
- "fetched_at": "2026-12-31T12:01:06-05:00",
- "official_report": "2026-12-31T12:00:00-05:00",
+ "fetched_at": "2026-12-31T18:15:41-05:00",
+ "official_report": "2026-12-31T18:15:00-05:00",
  "players": [
+  {
+   "team": "ATL",
+   "player_id": "3146557",
+   "name": "Jock Landale",
+   "espn_status": "Day-To-Day",
+   "detail": "Left Leg Knee",
+   "return_date": "2027-01-02",
+   "comment": "Landale (knee) has been ruled out for Thursday's game against the Bucks.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Left Leg Knee"
+  },
   {
    "team": "ATL",
    "player_id": "4712863",
@@ -90,11 +102,11 @@
    "team": "CHA",
    "player_id": "4066218",
    "name": "Grant Williams",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Other Personal",
    "return_date": "2027-01-02",
    "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Other Personal"
   },
@@ -172,15 +184,63 @@
   },
   {
    "team": "DAL",
+   "player_id": "5106040",
+   "name": "Tobi Lawal",
+   "espn_status": "Out",
+   "detail": "Right Leg Ankle",
+   "return_date": "2027-01-02",
+   "comment": "Lawal (ankle) has been ruled out for Friday's game against the Rockets.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Ankle"
+  },
+  {
+   "team": "DAL",
    "player_id": "5041939",
    "name": "Cooper Flagg",
    "espn_status": "Day-To-Day",
    "detail": "Right Arm Arm",
    "return_date": "2027-01-01",
-   "comment": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein.",
+   "comment": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Right Arm Arm"
+  },
+  {
+   "team": "DAL",
+   "player_id": "3138160",
+   "name": "Caleb Martin",
+   "espn_status": "Day-To-Day",
+   "detail": "Leg Ankle",
+   "return_date": "2027-01-01",
+   "comment": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Leg Ankle"
+  },
+  {
+   "team": "DAL",
+   "player_id": "4278049",
+   "name": "Daniel Gafford",
+   "espn_status": "Day-To-Day",
+   "detail": "Leg Knee",
+   "return_date": "2027-01-01",
+   "comment": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Leg Knee"
+  },
+  {
+   "team": "DAL",
+   "player_id": "6442",
+   "name": "Kyrie Irving",
+   "espn_status": "Out",
+   "detail": "Left Leg Knee",
+   "return_date": "2027-01-02",
+   "comment": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Left Leg Knee"
   },
   {
    "team": "DAL",
@@ -188,23 +248,11 @@
    "name": "Dereck Lively II",
    "espn_status": "Out",
    "detail": "Right Leg Foot",
-   "return_date": "2027-01-01",
+   "return_date": "2027-01-04",
    "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday.",
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Foot"
-  },
-  {
-   "team": "DAL",
-   "player_id": "5106040",
-   "name": "Tobi Lawal",
-   "espn_status": "Out",
-   "detail": "Right Leg Ankle",
-   "return_date": "2027-01-01",
-   "comment": "Lawal (ankle) has been ruled out for Tuesday's game against the Heat.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Leg Ankle"
   },
   {
    "team": "DAL",
@@ -217,18 +265,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Arm Finger"
-  },
-  {
-   "team": "DAL",
-   "player_id": "6442",
-   "name": "Kyrie Irving",
-   "espn_status": "Out",
-   "detail": "Left Leg Knee",
-   "return_date": "2027-01-01",
-   "comment": "Irving (left knee injury management) is out for Tuesday's game against the Heat.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Knee"
   },
   {
    "team": "DAL",
@@ -340,6 +376,18 @@
   },
   {
    "team": "GS",
+   "player_id": "4709138",
+   "name": "Brandin Podziemski",
+   "espn_status": "Out",
+   "detail": "Torso Oblique",
+   "return_date": "2027-01-15",
+   "comment": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Torso Oblique"
+  },
+  {
+   "team": "GS",
    "player_id": "3134903",
    "name": "Gary Payton II",
    "espn_status": "Day-To-Day",
@@ -376,18 +424,6 @@
   },
   {
    "team": "GS",
-   "player_id": "4709138",
-   "name": "Brandin Podziemski",
-   "espn_status": "Day-To-Day",
-   "detail": "Torso Hip",
-   "return_date": "2027-01-02",
-   "comment": "Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Torso Hip"
-  },
-  {
-   "team": "GS",
    "player_id": "4066436",
    "name": "De'Anthony Melton",
    "espn_status": "Out",
@@ -412,39 +448,15 @@
   },
   {
    "team": "HOU",
-   "player_id": "2991230",
-   "name": "Fred VanVleet",
-   "espn_status": "Day-To-Day",
-   "detail": "Leg Knee",
-   "return_date": "2027-01-01",
-   "comment": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Leg Knee"
-  },
-  {
-   "team": "HOU",
    "player_id": "4433192",
    "name": "Tari Eason",
    "espn_status": "Day-To-Day",
    "detail": "Left Leg Thigh",
    "return_date": "2027-01-01",
-   "comment": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports.",
+   "comment": "Eason (thigh) is listed as questionable for Friday's game against the Rockets.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Left Leg Thigh"
-  },
-  {
-   "team": "HOU",
-   "player_id": "3202",
-   "name": "Kevin Durant",
-   "espn_status": "Day-To-Day",
-   "detail": "Other Rest",
-   "return_date": "2027-01-01",
-   "comment": "Durant (rest) is out for Wednesday's game against the Warriors.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Other Rest"
   },
   {
    "team": "HOU",
@@ -460,15 +472,15 @@
   },
   {
    "team": "IND",
-   "player_id": "2530530",
-   "name": "T.J. McConnell",
-   "espn_status": "Day-To-Day",
-   "detail": "Left Leg Hamstring",
-   "return_date": "2026-12-31",
-   "comment": "McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic.",
-   "status": "Day-To-Day",
+   "player_id": "4592829",
+   "name": "Quenton Jackson",
+   "espn_status": "Out",
+   "detail": "Left Leg Foot",
+   "return_date": "2027-03-22",
+   "comment": "Jackson, who's been sidelined since Dec. 4 with a Jones fracture in his left foot, has developed a blood clot in the same calf, Dustin Dopirak of The Indianapolis Star reports.",
+   "status": "Out",
    "official_status": null,
-   "reason": "Left Leg Hamstring"
+   "reason": "Left Leg Foot"
   },
   {
    "team": "IND",
@@ -481,18 +493,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Left Leg Hamstring"
-  },
-  {
-   "team": "IND",
-   "player_id": "4592829",
-   "name": "Quenton Jackson",
-   "espn_status": "Out",
-   "detail": "Leg Foot",
-   "return_date": "2027-03-02",
-   "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Leg Foot"
   },
   {
    "team": "IND",
@@ -512,35 +512,11 @@
    "name": "Baba Miller",
    "espn_status": "Day-To-Day",
    "detail": "Leg Foot",
-   "return_date": "2026-12-31",
-   "comment": "Miller (right foot injury management) is questionable for Thursday's game against the Cavaliers.",
+   "return_date": "2027-01-01",
+   "comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Leg Foot"
-  },
-  {
-   "team": "LAC",
-   "player_id": "5254165",
-   "name": "Keaton Wagler",
-   "espn_status": "Day-To-Day",
-   "detail": "Arm Shoulder",
-   "return_date": "2026-12-31",
-   "comment": "Wagler (left shoulder soreness) is listed as questionable for Thursday's game against Cleveland, per Ohm Youngmisuk of ESPN.com.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Arm Shoulder"
-  },
-  {
-   "team": "LAC",
-   "player_id": "4396907",
-   "name": "Darius Garland",
-   "espn_status": "Out",
-   "detail": "Left Leg Ankle",
-   "return_date": "2026-12-31",
-   "comment": "Garland (ankle) is questionable for Thursday's game in Cleveland.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Ankle"
   },
   {
    "team": "LAC",
@@ -568,15 +544,27 @@
   },
   {
    "team": "LAL",
-   "player_id": "5113969",
-   "name": "Cameron Carr",
+   "player_id": "4433136",
+   "name": "Walker Kessler",
+   "espn_status": "Out",
+   "detail": "Other Illness",
+   "return_date": "2027-01-02",
+   "comment": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Other Illness"
+  },
+  {
+   "team": "LAL",
+   "player_id": "4702972",
+   "name": "Chris Manon",
    "espn_status": "Day-To-Day",
-   "detail": "Right Torso Hip",
-   "return_date": "2026-12-31",
-   "comment": "Carr (right hip contusion) is listed as probable for Thursday's game against the Pelicans, per Trevor Lane of LakersNation.com.",
+   "detail": "Left Leg Knee",
+   "return_date": "2027-01-03",
+   "comment": "Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento.",
    "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Right Torso Hip"
+   "reason": "Left Leg Knee"
   },
   {
    "team": "MEM",
@@ -663,14 +651,26 @@
    "reason": "Right Leg Knee"
   },
   {
+   "team": "MIA",
+   "player_id": "2528210",
+   "name": "Tim Hardaway Jr.",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Illness",
+   "return_date": "2026-12-31",
+   "comment": "Hardaway (illness) has been downgraded to questionable for Thursday's game at Oklahoma City.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Other Illness"
+  },
+  {
    "team": "MIL",
    "player_id": "4591725",
    "name": "Ryan Rollins",
-   "espn_status": "Out",
+   "espn_status": "Day-To-Day",
    "detail": "Torso Back",
    "return_date": "2027-01-01",
    "comment": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "official_status": null,
    "reason": "Torso Back"
   },
@@ -784,15 +784,27 @@
   },
   {
    "team": "NO",
-   "player_id": "4278104",
-   "name": "Michael Porter Jr.",
+   "player_id": "4277813",
+   "name": "Herbert Jones",
    "espn_status": "Day-To-Day",
-   "detail": "Other Illness",
+   "detail": "Right Leg Ankle",
    "return_date": "2026-12-31",
-   "comment": "Porter (illness) has been ruled out for Wednesday's game against the Pistons.",
+   "comment": "Jones (ankle) is listed as questionable for Thursday's game against the Lakers.",
    "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Other Illness"
+   "reason": "Right Leg Ankle"
+  },
+  {
+   "team": "NO",
+   "player_id": "4395628",
+   "name": "Zion Williamson",
+   "espn_status": "Out",
+   "detail": "Torso Back",
+   "return_date": "2027-01-02",
+   "comment": "Williamson (lower back pain) is out for Thursday's game against the Lakers.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Torso Back"
   },
   {
    "team": "NO",
@@ -801,10 +813,58 @@
    "espn_status": "Day-To-Day",
    "detail": "Other Illness",
    "return_date": "2026-12-31",
-   "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit.",
+   "comment": "Bey (illness) is questionable for Thursday's game against the Lakers.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Other Illness"
+  },
+  {
+   "team": "NO",
+   "player_id": "4278104",
+   "name": "Michael Porter Jr.",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Illness",
+   "return_date": "2026-12-31",
+   "comment": "Porter (illness) is questionable for Thursday's game against the Lakers.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Other Illness"
+  },
+  {
+   "team": "NY",
+   "player_id": "3914044",
+   "name": "Landry Shamet",
+   "espn_status": "Out",
+   "detail": "Right Leg Calf",
+   "return_date": "2027-01-02",
+   "comment": "Shamet (calf) has been ruled out for Thursday's game at Phoenix.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Leg Calf"
+  },
+  {
+   "team": "NY",
+   "player_id": "3934672",
+   "name": "Jalen Brunson",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Head Neck",
+   "return_date": "2026-12-31",
+   "comment": "Brunson (neck) is listed as questionable for Thursday's game against the Suns.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Head Neck"
+  },
+  {
+   "team": "NY",
+   "player_id": "3934719",
+   "name": "OG Anunoby",
+   "espn_status": "Out",
+   "detail": "Leg Toe",
+   "return_date": "2027-01-02",
+   "comment": "Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Leg Toe"
   },
   {
    "team": "NY",
@@ -988,27 +1048,15 @@
   },
   {
    "team": "PHI",
-   "player_id": "1966",
-   "name": "LeBron James",
-   "espn_status": "Day-To-Day",
-   "detail": "Torso Back",
-   "return_date": "2027-01-01",
-   "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Torso Back"
-  },
-  {
-   "team": "PHI",
    "player_id": "3059318",
    "name": "Joel Embiid",
    "espn_status": "Day-To-Day",
-   "detail": "Leg Ankle",
-   "return_date": "2027-01-01",
+   "detail": null,
+   "return_date": null,
    "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
    "status": "Day-To-Day",
    "official_status": null,
-   "reason": "Leg Ankle"
+   "reason": null
   },
   {
    "team": "PHI",
@@ -1096,6 +1144,18 @@
   },
   {
    "team": "SAC",
+   "player_id": "4065732",
+   "name": "De'Andre Hunter",
+   "espn_status": "Out",
+   "detail": "Right Torso Hip",
+   "return_date": "2027-01-02",
+   "comment": "Hunter (right hip soreness) is out for Thursday's game against the Nets.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Torso Hip"
+  },
+  {
+   "team": "SAC",
    "player_id": "4395650",
    "name": "Leaky Black",
    "espn_status": "Out",
@@ -1117,30 +1177,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Right Leg Knee"
-  },
-  {
-   "team": "SAC",
-   "player_id": "4065732",
-   "name": "De'Andre Hunter",
-   "espn_status": "Day-To-Day",
-   "detail": "Right Torso Hip",
-   "return_date": "2026-12-31",
-   "comment": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Right Torso Hip"
-  },
-  {
-   "team": "SAC",
-   "player_id": "4594327",
-   "name": "Keegan Murray",
-   "espn_status": "Out",
-   "detail": "Left Leg Ankle",
-   "return_date": "2026-12-31",
-   "comment": "Murray (ankle) is listed as questionable for Thursday's game against the Nets.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Left Leg Ankle"
   },
   {
    "team": "SAC",
@@ -1204,12 +1240,24 @@
   },
   {
    "team": "TOR",
+   "player_id": "3134908",
+   "name": "Jakob Poeltl",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Torso Ribs",
+   "return_date": "2027-01-01",
+   "comment": "Poeltl (rib) is listed as questionable for Friday's game against the Clippers.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Torso Ribs"
+  },
+  {
+   "team": "TOR",
    "player_id": "4395724",
    "name": "Immanuel Quickley",
    "espn_status": "Day-To-Day",
    "detail": "Arm Finger",
    "return_date": "2027-01-01",
-   "comment": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports.",
+   "comment": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Arm Finger"
@@ -1329,10 +1377,34 @@
    "espn_status": "Day-To-Day",
    "detail": "Head Head",
    "return_date": "2027-01-01",
-   "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
+   "comment": "Riley (head) is listed as questionable for Friday's game against the Spurs.",
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Head Head"
+  },
+  {
+   "team": "WSH",
+   "player_id": "5160992",
+   "name": "Alex Sarr",
+   "espn_status": "Day-To-Day",
+   "detail": "Right Arm Thumb",
+   "return_date": "2027-01-01",
+   "comment": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs.",
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Right Arm Thumb"
+  },
+  {
+   "team": "WSH",
+   "player_id": "5174563",
+   "name": "Kyshawn George",
+   "espn_status": "Out",
+   "detail": "Right Groin Groin",
+   "return_date": "2027-01-03",
+   "comment": "George (right groin strain) is out for Friday's game against the Spurs.",
+   "status": "Out",
+   "official_status": null,
+   "reason": "Right Groin Groin"
   },
   {
    "team": "WSH",
@@ -1345,30 +1417,6 @@
    "status": "Out",
    "official_status": null,
    "reason": "Not Injury Related"
-  },
-  {
-   "team": "WSH",
-   "player_id": "5174563",
-   "name": "Kyshawn George",
-   "espn_status": "Out",
-   "detail": "Right Groin Groin",
-   "return_date": "2027-01-01",
-   "comment": "George (groin) has been ruled out for Wednesday's game against Toronto.",
-   "status": "Out",
-   "official_status": null,
-   "reason": "Right Groin Groin"
-  },
-  {
-   "team": "WSH",
-   "player_id": "5105841",
-   "name": "Felix Okpara",
-   "espn_status": "Day-To-Day",
-   "detail": "Right Leg Foot",
-   "return_date": "2026-12-30",
-   "comment": "Okpara (illness) is available for Friday's game against Toronto.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Right Leg Foot"
   },
   {
    "team": "WSH",

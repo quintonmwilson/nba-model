@@ -278,7 +278,12 @@
    "book": null,
    "h1_line": "NO 57 \u2013 54 DET",
    "markets": [],
-   "picks": []
+   "picks": [],
+   "final": {
+    "home": 115.0,
+    "away": 97.0
+   },
+   "act_2h": 101.0
   },
   "401910221": {
    "game_id": "401910221",
@@ -329,9 +334,34 @@
    "h1_line": "BOS 57 \u2013 51 CHI",
    "markets": [],
    "picks": []
+  },
+  "401910223": {
+   "game_id": "401910223",
+   "date": "2026-12-30",
+   "start_utc": "2026-12-31T02:00Z",
+   "home": "PHX",
+   "away": "PHI",
+   "priced_at": "2026-12-30T22:08:49-05:00",
+   "late": false,
+   "pre_source": "prediction log",
+   "h1_home": 55.0,
+   "h1_away": 58.0,
+   "pre_2h": 108.60217736669848,
+   "pre_2hm": 2.532426299360722,
+   "mu_2h": 107.10292356407592,
+   "sd_2h": 13.550853807717191,
+   "mu_2hm": 3.076691670746068,
+   "sd_2hm": 11.004206844393556,
+   "p_home_win": 0.5057681609247161,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "PHI 58 \u2013 55 PHX",
+   "markets": [],
+   "picks": []
   }
  },
  "model_through": "2026-12-29",
  "halftime_fitted": true,
- "updated_at": "2026-12-30T21:07:06-05:00"
+ "updated_at": "2026-12-30T22:08:49-05:00"
 }

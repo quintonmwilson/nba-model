@@ -1,6 +1,6 @@
 {
- "fetched_at": "2027-01-01T07:01:06-05:00",
- "official_report": "2027-01-01T07:00:00-05:00",
+ "fetched_at": "2027-01-01T12:00:42-05:00",
+ "official_report": "2027-01-01T12:00:00-05:00",
  "players": [
   {
    "team": "ATL",
@@ -184,6 +184,18 @@
   },
   {
    "team": "CLE",
+   "player_id": "5106261",
+   "name": "Ernest Udeh Jr.",
+   "espn_status": "Day-To-Day",
+   "detail": "Other Personal",
+   "return_date": "2027-01-02",
+   "comment": null,
+   "status": "Day-To-Day",
+   "official_status": null,
+   "reason": "Other Personal"
+  },
+  {
+   "team": "CLE",
    "player_id": "4683747",
    "name": "Jaylon Tyson",
    "espn_status": "Out",
@@ -356,7 +368,7 @@
    "name": "Ugonna Onyenso",
    "espn_status": "Day-To-Day",
    "detail": "Leg Knee",
-   "return_date": "2026-12-31",
+   "return_date": "2027-01-02",
    "comment": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
    "status": "Day-To-Day",
    "official_status": null,
@@ -421,18 +433,6 @@
    "status": "Day-To-Day",
    "official_status": null,
    "reason": "Leg Knee"
-  },
-  {
-   "team": "GS",
-   "player_id": "6583",
-   "name": "Anthony Davis",
-   "espn_status": "Day-To-Day",
-   "detail": "Not Injury Related",
-   "return_date": "2027-01-02",
-   "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
-   "status": "Day-To-Day",
-   "official_status": null,
-   "reason": "Not Injury Related"
   },
   {
    "team": "GS",
@@ -1136,7 +1136,7 @@
    "name": "Chris Youngblood",
    "espn_status": "Day-To-Day",
    "detail": "Right Leg Ankle",
-   "return_date": "2026-12-31",
+   "return_date": "2027-01-06",
    "comment": "Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz.",
    "status": "Day-To-Day",
    "official_status": null,
@@ -1244,7 +1244,7 @@
    "name": "Maliq Brown",
    "espn_status": "Day-To-Day",
    "detail": "Left Leg Lower Leg",
-   "return_date": "2026-12-31",
+   "return_date": "2027-01-03",
    "comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
    "status": "Day-To-Day",
    "official_status": null,

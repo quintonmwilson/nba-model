@@ -1,19 +1,5 @@
 [
  {
-  "game_id": "401910235",
-  "game_date": "2027-01-01",
-  "start_utc": "2027-01-01T22:00Z",
-  "game_type": 2,
-  "neutral": false,
-  "home_team": "WSH",
-  "away_team": "SA",
-  "total_line": 217.5,
-  "spread_home": 12.5,
-  "ml_home": 498.0,
-  "ml_away": -690.0,
-  "odds_provider": "DraftKings"
- },
- {
   "game_id": "401910236",
   "game_date": "2027-01-01",
   "start_utc": "2027-01-02T00:30Z",
@@ -21,11 +7,11 @@
   "neutral": false,
   "home_team": "DET",
   "away_team": "ORL",
-  "total_line": 211.5,
-  "spread_home": -7.5,
+  "total_line": 213.5,
+  "spread_home": -6.5,
   "ml_home": -259.0,
   "ml_away": 212.0,
-  "odds_provider": "DraftKings"
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910237",
@@ -35,11 +21,11 @@
   "neutral": false,
   "home_team": "TOR",
   "away_team": "LAC",
-  "total_line": 219.5,
+  "total_line": 218.5,
   "spread_home": -9.5,
-  "ml_home": -405.0,
-  "ml_away": 319.0,
-  "odds_provider": "DraftKings"
+  "ml_home": -392.0,
+  "ml_away": 310.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910238",
@@ -50,10 +36,10 @@
   "home_team": "MIL",
   "away_team": "PHI",
   "total_line": 229.5,
-  "spread_home": 13.5,
-  "ml_home": 503.0,
-  "ml_away": -700.0,
-  "odds_provider": "DraftKings"
+  "spread_home": 11.5,
+  "ml_home": 402.0,
+  "ml_away": -532.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910239",
@@ -65,9 +51,9 @@
   "away_team": "DAL",
   "total_line": 219.5,
   "spread_home": -13.5,
-  "ml_home": -750.0,
-  "ml_away": 531.0,
-  "odds_provider": "DraftKings"
+  "ml_home": -710.0,
+  "ml_away": 510.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910240",
@@ -77,11 +63,11 @@
   "neutral": false,
   "home_team": "UTAH",
   "away_team": "BOS",
-  "total_line": 225.5,
+  "total_line": 223.5,
   "spread_home": 8.5,
-  "ml_home": 278.0,
-  "ml_away": -348.0,
-  "odds_provider": "DraftKings"
+  "ml_home": 261.0,
+  "ml_away": -324.0,
+  "odds_provider": "Draft Kings"
  },
  {
   "game_id": "401910241",

@@ -397,9 +397,39 @@
     "away": 102.0
    },
    "act_2h": 100.0
+  },
+  "401910235": {
+   "game_id": "401910235",
+   "date": "2027-01-01",
+   "start_utc": "2027-01-01T22:00Z",
+   "home": "WSH",
+   "away": "SA",
+   "priced_at": "2027-01-01T19:30:42-05:00",
+   "late": true,
+   "pre_source": "prediction log",
+   "h1_home": 53.0,
+   "h1_away": 62.0,
+   "pre_2h": 107.66644650636273,
+   "pre_2hm": -3.140747251182489,
+   "mu_2h": 106.62291163480816,
+   "sd_2h": 13.60425486927626,
+   "mu_2hm": -3.6332526532949236,
+   "sd_2hm": 10.950548834939552,
+   "p_home_win": 0.12611113620068048,
+   "h2_total_line": null,
+   "h2_spread_home": null,
+   "book": null,
+   "h1_line": "SA 62 \u2013 53 WSH",
+   "markets": [],
+   "picks": [],
+   "final": {
+    "home": 101.0,
+    "away": 120.0
+   },
+   "act_2h": 106.0
   }
  },
  "model_through": "2026-12-31",
  "halftime_fitted": true,
- "updated_at": "2027-01-01T03:54:18-05:00"
+ "updated_at": "2027-01-01T19:30:42-05:00"
 }
